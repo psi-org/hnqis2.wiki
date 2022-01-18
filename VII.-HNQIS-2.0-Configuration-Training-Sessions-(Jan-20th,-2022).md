@@ -80,7 +80,8 @@ Steps:
 
 ### 1. Create a new HNQIS2 program
 To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA navigation bar (gray) under the DHIS2 navigation bar (blue).
-<img>
+
+\<img\>
 
 After clicking the "Add program" program button, a window will prompt you to enter some data, please fill it as described below.
 
@@ -90,11 +91,11 @@ After clicking the "Add program" program button, a window will prompt you to ent
 * **Use competency:** *Yes*
 * Select **any** Health Area
 
-<img>
+\<img\>
 
 Once that's done, click the "Submit" button to save your configurations and then check that your program appears in the programs listing of the PCA.
 
-<img>
+\<img\>
 
 >**NOTE:**
 >
@@ -102,9 +103,9 @@ Once that's done, click the "Submit" button to save your configurations and then
 
 ### 2. Download the Unified Configuration Template
 
+...
 
-
-<img>
+\<img\>
 
 ### 3. Edit the Template
 
@@ -209,16 +210,18 @@ This template uses four type of elements defined by the value selected in the "S
 
 ### 5. Import the Template
 
-<img>
+\<img\>
 
 ### 6. Validate and Save
 
-<img>
+\<img\>
 
 ### 7. Set up program (Run Magic)
 
-<img>
+\<img\>
 
 ### 8. Test the program
 
 * On the server, go to ***Tracker Capture App***
+
+
