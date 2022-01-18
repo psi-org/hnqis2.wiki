@@ -11,7 +11,7 @@ The exercises are distributed in sessions to help you assimilate the concepts. A
 
 The training sessions are detailed and available below:
 - [Session #1: Starting with the Program Config App & HNQIS2]()
-- [Session #2: Updating checklist & Setting Parents Logic]()
+- [Session #2: Updating checklists & Setting Parents Logic]()
 - [Session #3: Customization of HNQIS2 programs (TBD)]()
 
 # Session #1: Starting with the Program Config App & HNQIS2
@@ -51,7 +51,7 @@ The training sessions are detailed and available below:
 * Mario López -> mlopez.h2t
 * Fernando Gómez -> fgomez.h2t
 
-### Participants usernames
+### Participant usernames
 
 | Participant  | Username  |
 |---|---|
@@ -79,7 +79,7 @@ Steps:
 8. Test the program
 
 ### 1. Create a new HNQIS2 program
-To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA navigation bar (gray) under the DHIS2 navigation bar (blue).
+To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA menu bar (gray <span style="color:#f8f8f8">&#9632;</span>) under the DHIS2 menu bar (blue <span style="color:#2c6693">&#9632;</span>).
 
 \<img\>
 
@@ -99,11 +99,39 @@ Once that's done, click the "Submit" button to save your configurations and then
 
 >**NOTE:**
 >
->Make sure that the program you created has exactly two program stages. You can also check later the program configurations in the Maintenance App.
+>Make sure that the program you created has exactly two program stages. We suggest that you check later the program configurations in the Maintenance App so you can identify some of the key components in a HNQIS2 enabled program.
 
 ### 2. Download the Unified Configuration Template
 
-...
+Once you have identified your program in the *List of programs* of the PCA, click on the **>** icon that appears on the far right of your program (next to the program stages count) to access the *List of program stages*.
+
+\<img\>
+
+The program stages listing has the same layout of the programs listing, the main difference is that the stages display a program stage sections count on the far right.
+
+\<img\>
+
+You may also notice that in the PCA menu bar the name of the program appears after **Home**, this is the *Navigation Bar*. You can click on **Home** to return to the programs listing, and it can help you identify which part of the app you're currently in.
+
+After you're familiar with the layout yo can proceed to the Assessment stage of the HNQIS2 program, which you can identify as:
+
+```
+<Program Data Element Prefix>_Assessment
+```
+
+Click on the **>** icon on the far right to access the stage.
+
+>**NOTE:**
+>
+>Currently the PCA only allows you to access stages that contain program stage sections, so in this version you won't be able to access the Action Plan section.
+
+Once you access the Assessment stage you'll notice a much more different layout in the PCA menu bar. The left-most part of the menu bar still displays the navigation bar, while the other side displays a new set of buttons described below:
+
+* **Validate** or **Save & Validate**:
+* **Set up program** (Magic button):
+* **Download Template**:
+* **Import Template**:
+* **Reload**:
 
 \<img\>
 
