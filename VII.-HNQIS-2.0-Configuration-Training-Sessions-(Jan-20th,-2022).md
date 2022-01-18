@@ -10,7 +10,7 @@ You will follow a series of guided exercises that will get you through the basic
 The exercises are distributed in sessions to help you assimilate the concepts. Also, we've taken special care in detailing the steps so you can follow the process by yourself in case you want to take your time to practice later.
 
 The training sessions are detailed and available below:
-- [Session #1: Starting with the Program Config App & HNQIS2]()
+- [Session #1: Starting with the Program Config App & HNQIS2](#session-1-starting-with-the-program-config-app--hnqis2)
 - [Session #2: Updating checklists & Setting Parents Logic]()
 - [Session #3: Customization of HNQIS2 programs (TBD)]()
 
