@@ -13,3 +13,212 @@ The training sessions are detailed and available below:
 - [Session #1: Starting with the Program Config App & HNQIS2]()
 - [Session #2: Updating checklist & Setting Parents Logic]()
 - [Session #3: Customization of HNQIS2 programs (TBD)]()
+
+# Session #1: Starting with the Program Config App & HNQIS2
+
+## Objectives
+
+- To check the available features of the "Program Config App" on its v1.0 and also learn how to use them.
+- To create a new HNQIS2 program using the PCA.
+- To download and edit an existing checklist offline by using the Unified Configuration Template.
+- To import an Excel file containing the UFT and check that all the changes are displayed in the PCA.
+- To build scoring and assignment program rules through the "Set up program" button (Magic Button).
+
+## Agenda
+
+* Welcome & Introduction (RM) [10 min]
+* Quick overview of the Unified Configuration Template (ML) [5 min]
+* Overview of the Program Config App (FG) [5 min]
+* Instructions for the Guided Exercises (ML) [5 min]
+* Guided Exercise: Creating a new checklist (ML & FG) [40 min]
+* Q&A (ML & FG) [15 min]
+* Closure (RM) [10 min]
+
+## Instructions
+### Work Environment
+
+**Work server:** [https://236dev.psi-mis.org](https://236dev.psi-mis.org)
+
+**Username:** *\<First letter of your name\>\<Your last name\>*.h2t
+
+**Password:** H2Training2022
+
+>**NOTE:**
+>
+>Please make sure you change your password when you Log In for the first time.
+
+**Examples of some usernames:**
+* Mario López -> mlopez.h2t
+* Fernando Gómez -> fgomez.h2t
+
+### Participants usernames
+
+| Participant  | Username  |
+|---|---|
+|Aleck Dhliwayo | adhiliwayo.h2t|
+|Amber Sheets | asheets.h2t|
+|Cristina Lussiana | clussiana.h2t|
+|Herald Luwizghie | hluwizghie.h2t|
+|James Omutsani | jomutsani.h2t|
+|Leslie Bidi | lbidi.h2t|
+|Luigi Nunez | lnunez.h2t|
+|Rodolfo Melia | rmelia.h2t|
+|Ruth Mwende | rmwende.h2t|
+|Victor Mutoma | vmutoma.h2t|
+
+
+## Guided Exercise: Creating a new checklist 
+Steps:
+1. Create a new HNQIS2 program
+2. Download the Unified Configuration Template
+3. Edit the Template
+4. Save changes
+5. Import the Template
+6. Validate and Save
+7. Set up program (Run Magic)
+8. Test the program
+
+### 1. Create a new HNQIS2 program
+To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA navigation bar (gray) under the DHIS2 navigation bar (blue).
+<img>
+
+After clicking the "Add program" program button, a window will prompt you to enter some data, please fill it as described below.
+
+* **Prefix:** HNQIS2 *\<username\>*
+* **Name:** Training1 HNQIS2 *\<username\>*
+* **Short Name:** Training1 HNQIS2 *\<username\>*
+* **Use competency:** *Yes*
+* Select **any** Health Area
+
+<img>
+
+Once that's done, click the "Submit" button to save your configurations and then check that your program appears in the programs listing of the PCA.
+
+<img>
+
+>**NOTE:**
+>
+>Make sure that the program you created has exactly two program stages. You can also check later the program configurations in the Maintenance App.
+
+### 2. Download the Unified Configuration Template
+
+
+
+<img>
+
+### 3. Edit the Template
+
+This template uses four type of elements defined by the value selected in the "Structure" column. The possible values are listed below:
+
+* **Section:** Every row under a section corresponds to that section until a new one is found.
+
+* **question:** The row will be treated as a question.
+
+* **label:** The row will be treated as a label.
+
+* **score:** The row will be treated as a score.
+
+#### **Steps to complete the checklist in the Excel file**
+
+1. Change the "Default" section name to:
+    
+    ```
+    General Information
+    ```
+2. Add a label under "General Information" with the following text:
+    
+    ```
+    For this test assessment you will be able to experience the main eatures of HNQIS 2.0. Please provide the requested information.
+    ```
+    > **NOTE:**
+    >
+    > Value type for labels is ***LONG_TEXT***
+
+3. Next, we will add two questions to the checklist considering some requirements:
+    * An *open* "TEXT" question with the following text:  
+        
+        ```
+        Name of the evaluator
+        ```
+        Add a Compositive Indicator of **1.1** to this question.
+
+        > **NOTE:**
+        >
+        > Remember to set the Value Type as ***TEXT*** and make sure that there is no Option Set selected.
+
+    * A mandatory (compulsory) "TEXT" question with the Option Set "HNQIS - RealSimulated" and the text:
+        
+        ```
+        Is this a Real or Simulated assessment?
+        ```
+        Add a Compositive Indicator of **1.2** to this question.
+
+        > **NOTE:**
+        > * For the ***Compulsory*** column, you can decide wether your questions will be required or not during the assessment. Select "Yes" to make a question mandatory or select "No" (or leave it blank) otherwise.
+        >
+        > * ***Feedback Text*** and ***Description*** columns are free text fields that can be filled when required but are not required.
+
+
+4. In some cases, questions in a checklist need to be grouped into different sections so users can identify to which topic the questions belongs to. Let's add a new section with the name:
+
+    ```
+    Facility Evaluation
+    ```
+
+5. Now, let's add some questions to the ***Facility Evaluation*** section:
+    * A critical and compulsory question with the option set "HNQIS - Yes1No0" with the following text:
+        
+        ```
+        Performs a correct trash disposal according to biological guidelines?
+        ```
+        - Use "HNQIS - YesNo" as legend for this question.
+        - Add a Compositive Indicator of **2.1** to this question.
+        - Use *1* for both Numerator and Denominator.
+  
+    </br>
+    
+    * A critical but non-compulsory question with the option set "HNQIS - Yes1No0" that reads as:
+        
+        ```
+        Explains the interpretation of results with reference for the client
+        ```
+        - Use "HNQIS - YesNo" as legend for this question.
+        - Add a Compositive Indicator of **2.2** to this question.
+        - Use *1* for both Numerator and Denominator.
+
+    </br>
+    
+    * A non-critical and non-compulsory question with the option set "HNQIS - Yes1No0" that reads as:
+        
+        ```
+        Demonstrates confidence and professionalism?
+        ```
+        - Use "HNQIS - YesNo" as legend for this question.
+        - Add a Compositive Indicator of **2.3** to this question.
+        - Use *1* for both Numerator and Denominator.
+
+        </br>
+    
+        > **NOTE:**
+        >
+        > When using option set in a question, be sure that question's value type matches the option set's one. For instance, in this exercise "HNQIS - Yes1No0" has "NUMBER" as Value Type.
+
+### 4. Save changes
+
+- After editing the Excel file **do not forget to save**.
+
+### 5. Import the Template
+
+<img>
+
+### 6. Validate and Save
+
+<img>
+
+### 7. Set up program (Run Magic)
+
+<img>
+
+### 8. Test the program
+
+* On the server, go to ***Tracker Capture App***
