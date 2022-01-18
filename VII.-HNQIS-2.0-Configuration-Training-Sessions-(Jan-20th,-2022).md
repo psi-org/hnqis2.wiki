@@ -65,6 +65,9 @@ The training sessions are detailed and available below:
 |Rodolfo Melia | rmelia.h2t|
 |Ruth Mwende | rmwende.h2t|
 |Victor Mutoma | vmutoma.h2t|
+|Abdi Ali Abdi| aabdi.h2t|
+|Adam Qodax | aqodax.h2t |
+|Frackson Shaba| fshaba.h2t|
 
 
 ## Guided Exercise: Creating a new checklist 
@@ -127,11 +130,21 @@ Click on the **>** icon on the far right to access the stage.
 
 Once you access the Assessment stage you'll notice a much more different layout in the PCA menu bar. The left-most part of the menu bar still displays the navigation bar, while the other side displays a new set of buttons described below:
 
-* **Validate** or **Save & Validate**:
-* **Set up program** (Magic button):
-* **Download Template**:
-* **Import Template**:
-* **Reload**:
+* **Validate** or **Save & Validate**: This button will initally display "Validate", but if you make any changes the button will change to "Save & Validate". This button validates all the *metadata in the server* (hence the **Save** when changes are made) used by the program, displaying any errors in a "Validation Errors" section.
+* **Set up program** (Magic button): This button generates all the Program Rules logic configured in the Program and Data Elements. This button is only enabled after the validation has passed.
+* **Download Template**: Exports the program configurations into the Excel Template and downloads the file.
+* **Import Template**: Allows to upload an Excel Template to import configurations into the server.
+* **Reload**: Reloads the content of the PCA.
+
+\<img\>
+
+The sections are rendered in a similar way as the programs and stages, but we'll explore that part later.
+
+To download the template of our new program let's click on the "Download Template" button and open the downloaded file.
+
+>**NOTE:**
+>
+>You'll notice that two files are downloaded, this is a small bug in the current version of the PCA. Both files are exactly the same, so you can delete one of those.
 
 \<img\>
 
