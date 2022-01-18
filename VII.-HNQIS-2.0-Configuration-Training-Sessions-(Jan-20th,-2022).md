@@ -265,13 +265,14 @@ This template uses four type of elements defined by the value selected in the "S
     
     You may have noticed that our scores in this example are all integer values (1 and 2), and the questions that contribute to those scores are a sequence nested into the score value (2.1, 2.2, 2.3, etc.). You can create a score of for a potential third and fourth sections with the value 3.1 and another for 3.2, and both sections would contribute to a score of 3 **(you aren't limited to integer scores)**. And you can even keep nesting scores as much as you like!
 
-    Questions that contribute to the score 3.1 would follow a sequence like 3.1.1, 3.1.2, 3.1.3, and so on.
+    Questions that contribute to the score 3.1 would follow a sequence like 3.1.1, 3.1.2, 3.1.3, and so on. The same applies to score 3.2, where questions would follow a sequence of 3.2.1, 3.2.2, 3.2.3, etc.
 
     > **NOTE:**
-    > * The questions sequence must be continuous, this means that there cannot exist any gaps in the Compositive Indicators. For example: the sequence [ 2.1, 2.2, 2.4 ] is wrong, because 2.3 is missing.
+    > * The Compositive Indicators sequence must be continuous, this means that **there cannot exist any gaps in the Compositive Indicators**. For example: the sequence [ 2.1, 2.2, 2.4 ] is wrong, because 2.3 is missing.
     >
     > * If you want a section to appear in the **Feedback** of an Assessment a score for that section must exist. **Even if there are no scored questions in that section!**
 
+    And after all that work, we're done with our configurations and should be able to proceed with the next step!
 
 ### 4. Save changes
 
