@@ -41,7 +41,7 @@ The training sessions are detailed and available below:
 
 **Username:** *\<First letter of your name\>\<Your last name\>*.h2t
 
-**Password:** H2Training2022
+**Password:** H2Training2022.
 
 >**NOTE:**
 >
@@ -79,7 +79,7 @@ Steps:
 5. Import the Template
 6. Validate and Save
 7. Set up program (Run Magic)
-8. Test the program
+8. Assign Org Units & Test the program
 
 ### 1. Create a new HNQIS2 program
 To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA menu bar (gray ![#f8f8f8](https://via.placeholder.com/15/f8f8f8/000000?text=+)) under the DHIS2 menu bar (blue ![#2c6693](https://via.placeholder.com/15/2c6693/000000?text=+)).
@@ -201,7 +201,7 @@ This template uses four type of elements defined by the value selected in the "S
         > * ***Feedback Text*** and ***Description*** columns are free text fields that can be filled when required but are not required.
 
 
-4. In some cases, questions in a checklist need to be grouped into different sections so users can identify to which topic the questions belongs to. Let's add a new section with the name:
+4. In some cases, questions in a checklist need to be grouped into different sections so users can identify to which topic the questions belong to. Let's add a new section with the name:
 
     ```
     Facility Evaluation
@@ -215,35 +215,35 @@ This template uses four type of elements defined by the value selected in the "S
         ```
         - Use "HNQIS - YesNo" as legend for this question.
         - Add a Compositive Indicator of **2.1** to this question.
-        - Use *1* for both Numerator and Denominator.
+        - Use **1** for both Numerator and Denominator.
   
     </br>
     
-    * A critical but non-compulsory question with the option set "HNQIS - Yes1No0" that reads as:
+    * A critical but non-compulsory question with the option set "HNQIS - Yes1No0" with the following text:
         
         ```
         Explains the interpretation of results with reference for the client
         ```
         - Use "HNQIS - YesNo" as legend for this question.
         - Add a Compositive Indicator of **2.2** to this question.
-        - Use *1* for both Numerator and Denominator.
+        - Use **1** for both Numerator and Denominator.
 
     </br>
     
-    * A non-critical and non-compulsory question with the option set "HNQIS - Yes1No0" that reads as:
+    * A non-critical and non-compulsory question with the option set "HNQIS - Yes1No0" with the following text:
         
         ```
         Demonstrates confidence and professionalism?
         ```
         - Use "HNQIS - YesNo" as legend for this question.
         - Add a Compositive Indicator of **2.3** to this question.
-        - Use *1* for both Numerator and Denominator.
+        - Use **1** for both Numerator and Denominator.
 
         </br>
 
         > **NOTE:**
         >
-        > When using an Option Set in a question, make sure that the question's Value Type matches the Option Set's. For instance, in this exercise "HNQIS - Yes1No0" has "NUMBER" as Value Type.
+        > When using an Option Set in a question, make sure that the question's Value Type matches the Option Set's. For instance, in this exercise "HNQIS - Yes1No0" has "NUMBER" as Value Type. In the future we plan to add a feature to automate this step.
 
 ### 4. Save changes
 
@@ -261,7 +261,7 @@ This template uses four type of elements defined by the value selected in the "S
 
 \<img\>
 
-### 8. Test the program
+### 8. Assign Org Units & Test the program
 
 * On the server, go to ***Tracker Capture App***
 
