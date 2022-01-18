@@ -167,7 +167,7 @@ This template uses four type of elements defined by the value selected in the "S
     ```
     General Information
     ```
-2. Add a label under "General Information" with the following text:
+2. Add a ***label*** under "General Information" with the following text:
     
     ```
     For this test assessment you will be able to experience the main eatures of HNQIS 2.0. Please provide the requested information.
@@ -177,7 +177,7 @@ This template uses four type of elements defined by the value selected in the "S
     > Value type for labels is ***LONG_TEXT***
 
 3. Next, we will add two questions to the checklist considering some requirements:
-    * An *open* "TEXT" question with the following text:  
+    * An *open* "TEXT" ***question*** with the following text:  
         
         ```
         Name of the evaluator
@@ -188,7 +188,7 @@ This template uses four type of elements defined by the value selected in the "S
         >
         > Remember to set the Value Type as ***TEXT*** and make sure that there is no Option Set selected.
 
-    * A mandatory (compulsory) "TEXT" question with the Option Set "HNQIS - RealSimulated" and the text:
+    * A mandatory (compulsory) "TEXT" ***question*** with the Option Set "HNQIS - RealSimulated" and the text:
         
         ```
         Is this a Real or Simulated assessment?
@@ -201,14 +201,14 @@ This template uses four type of elements defined by the value selected in the "S
         > * ***Feedback Text*** and ***Description*** columns are free text fields that can be filled when required but are not required.
 
 
-4. In some cases, questions in a checklist need to be grouped into different sections so users can identify to which topic the questions belong to. Let's add a new section with the name:
+4. In some cases, questions in a checklist need to be grouped into different sections so users can identify to which topic the questions belong to. Let's add a new ***Section*** with the name:
 
     ```
     Facility Evaluation
     ```
 
 5. Now, let's add some questions to the ***Facility Evaluation*** section:
-    * A critical and compulsory question with the option set "HNQIS - Yes1No0" with the following text:
+    * A critical and compulsory ***question*** with the option set "HNQIS - Yes1No0" with the following text:
         
         ```
         Performs a correct trash disposal according to biological guidelines?
@@ -219,7 +219,7 @@ This template uses four type of elements defined by the value selected in the "S
   
     </br>
     
-    * A critical but non-compulsory question with the option set "HNQIS - Yes1No0" with the following text:
+    * A critical but non-compulsory ***question*** with the option set "HNQIS - Yes1No0" with the following text:
         
         ```
         Explains the interpretation of results with reference for the client
@@ -230,7 +230,7 @@ This template uses four type of elements defined by the value selected in the "S
 
     </br>
     
-    * A non-critical and non-compulsory question with the option set "HNQIS - Yes1No0" with the following text:
+    * A non-critical and non-compulsory ***question*** with the option set "HNQIS - Yes1No0" with the following text:
         
         ```
         Demonstrates confidence and professionalism?
@@ -244,6 +244,34 @@ This template uses four type of elements defined by the value selected in the "S
         > **NOTE:**
         >
         > When using an Option Set in a question, make sure that the question's Value Type matches the Option Set's. For instance, in this exercise "HNQIS - Yes1No0" has "NUMBER" as Value Type. In the future we plan to add a feature to automate this step.
+
+6. Now we have to add the final touches to our first HNQIS2 checklist. Lets proceed to the "Scores" section and we will add two scores (one for each section we created). Make sure you configure both as described:
+
+    * In the first row under "Scores" select ***score*** in the **Structure column**, and add the following text:
+        
+        ```
+        General Information
+        ```
+    
+        Add a Compositive Indicator of **1** to this score.
+
+    * In the next row under select ***score*** in once again, and add the following text:
+        
+        ```
+        Facility Evaluation
+        ```
+    
+        Add a Compositive Indicator of **2** to this score.
+    
+    You may have noticed that our scores in this example are all integer values (1 and 2), and the questions that contribute to those scores are a sequence nested into the score value (2.1, 2.2, 2.3, etc.). You can create a score of for a potential third and fourth sections with the value 3.1 and another for 3.2, and both sections would contribute to a score of 3 **(you aren't limited to integer scores)**. And you can even keep nesting scores as much as you like!
+
+    Questions that contribute to the score 3.1 would follow a sequence like 3.1.1, 3.1.2, 3.1.3, and so on.
+
+    > **NOTE:**
+    > * The questions sequence must be continuous, this means that there cannot exist any gaps in the Compositive Indicators. For example: the sequence [ 2.1, 2.2, 2.4 ] is wrong, because 2.3 is missing.
+    >
+    > * If you want a section to appear in the **Feedback** of an Assessment a score for that section must exist. **Even if there are no scored questions in that section!**
+
 
 ### 4. Save changes
 
