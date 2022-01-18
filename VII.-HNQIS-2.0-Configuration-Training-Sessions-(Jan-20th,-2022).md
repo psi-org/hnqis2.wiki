@@ -198,10 +198,10 @@ This template uses four type of elements defined by the value selected in the "S
         - Use *1* for both Numerator and Denominator.
 
         </br>
-    
+
         > **NOTE:**
         >
-        > When using option set in a question, be sure that question's value type matches the option set's one. For instance, in this exercise "HNQIS - Yes1No0" has "NUMBER" as Value Type.
+        > When using an Option Set in a question, make sure that the question's Value Type matches the Option Set's. For instance, in this exercise "HNQIS - Yes1No0" has "NUMBER" as Value Type.
 
 ### 4. Save changes
 
