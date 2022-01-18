@@ -79,7 +79,7 @@ Steps:
 8. Test the program
 
 ### 1. Create a new HNQIS2 program
-To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA menu bar (gray ![#f8f8f8](https://via.placeholder.com/15/f03c15/000000?text=+)) under the DHIS2 menu bar (blue ![#2c6693](https://via.placeholder.com/15/f03c15/000000?text=+)).
+To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA menu bar (gray ![#f8f8f8](https://via.placeholder.com/15/f8f8f8/000000?text=+)) under the DHIS2 menu bar (blue ![#2c6693](https://via.placeholder.com/15/2c6693/000000?text=+)).
 
 \<img\>
 
