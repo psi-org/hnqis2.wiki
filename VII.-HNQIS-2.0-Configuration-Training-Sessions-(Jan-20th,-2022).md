@@ -249,6 +249,8 @@ This template uses four type of elements defined by the value selected in the "S
 
 - After editing the Excel file **do not forget to save**.
 
+    > **Pro Tip:** We recommend that you save regularily when working on any file so you don't lose any progress. Life can be mean sometimes!
+
 ### 5. Import the Template
 
 \<img\>
