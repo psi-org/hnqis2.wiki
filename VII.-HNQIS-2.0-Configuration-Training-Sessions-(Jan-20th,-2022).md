@@ -4,7 +4,7 @@
 Welcome to the HNQIS 2.0 Configuration Training. We hope you find the sessions of great use!
 This training consists of multiple sessions that focus on various aspects of the HNQIS 2.0 programs configuration and setup.
 
-## Training structure
+## Training plan
 You will follow a series of guided exercises that will teach you the basics of HNQIS2 programs and let you create new programs in no time!
 
 The training sessions are detailed and available below:
