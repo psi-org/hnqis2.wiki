@@ -273,9 +273,13 @@ This template uses four type of elements defined by the value selected in the "S
     >
     > * If you want a section to appear in the **Feedback** of an Assessment a score for that section must exist. **Even if there are no scored questions in that section!**
 
-7. Lastly, drag the formula in **cell A3** of your worksheet up until you reach the last row used in **column A** (should be row 18 for this exercise).
+7. Lastly, drag the formula in **cell A3** of your worksheet up until you reach the last row used in **column A** (should be row 18 for this exercise). This step is necessary to generate a *Variable Name* (referred to as **Parent Name**) for each question.
 
-    And after all that work, we're done with our configurations and should be able to proceed with the next step!
+    > **NOTE:**
+    >
+    > We consider it a good practice to copy the formula all the way to the last row used even if the scores don't have a **Parent Name**.
+
+And after all that work, we're done with our configurations and should be able to proceed with the next step!
 
 ### 4. Save changes
 
