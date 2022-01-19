@@ -250,7 +250,8 @@ This template uses four type of elements defined by the value selected in the "S
         General Information
         ```
     
-        Add a Compositive Indicator of **1** to this score.
+        - Add a Compositive Indicator of **1** to this score.
+        - Select "NUMBER" in the Value Type column.
 
     * In the next row under select ***score*** in once again, and add the following text:
         
@@ -258,7 +259,10 @@ This template uses four type of elements defined by the value selected in the "S
         Facility Evaluation
         ```
     
-        Add a Compositive Indicator of **2** to this score.
+        - Add a Compositive Indicator of **2** to this score.
+        - Select "NUMBER" in the Value Type column.
+
+    </br>
     
     You may have noticed that our scores in this example are all integer values (1 and 2), and the questions that contribute to those scores are a sequence nested into the score value (2.1, 2.2, 2.3, etc.). You can create a score of for a potential third and fourth sections with the value 3.1 and another for 3.2, and both sections would contribute to a score of 3 **(you aren't limited to integer scores)**. And you can even keep nesting scores as much as you like!
 
