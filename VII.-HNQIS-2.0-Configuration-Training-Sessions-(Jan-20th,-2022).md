@@ -2,7 +2,7 @@
 
 ## Introduction
 Welcome to the HNQIS 2.0 Configuration Training. We hope you find the sessions of great use!
-This training consists of multiple sessions that focus on various aspects of the HNQIS 2.0 programs configuration and setup.
+This training consists of multiple sessions that focus on the HNQIS 2.0 programs configuration and setup.
 
 ## Training plan
 You will follow a series of guided exercises that will get you through the basics of HNQIS2 programs and let you create new programs in no time!
@@ -18,12 +18,9 @@ The training sessions are detailed and available below:
 
 ## Objectives
 
-- To check the available features of the "Program Config App" on its v1.0 and also learn how to use them.
-- To create a new HNQIS2 program using the PCA.
-- To download and edit an existing checklist offline by using the Unified Configuration Template.
-- To import an Excel file containing the UFT and check that all the changes are displayed in the PCA.
-- To build scoring and assignment program rules through the "Set up program" button (Magic Button).
-
+- To check the available features of the "Program Config App" on its v1.0 so all the participants will be able to use those features in HNQIS checklist configurations.
+- To describe the usage of the Unified Configuration Template for building and making changes of HNQIS2 enabled programs hosted in DHIS2 servers.
+  
 ## Agenda
 
 * Welcome & Introduction (RM) [10 min]
@@ -55,9 +52,13 @@ The training sessions are detailed and available below:
 
 | Participant  | Username  |
 |---|---|
+|Abdi Ali Abdi| aabdi.h2t|
+|Adam Qodax | aqodax.h2t |
 |Aleck Dhliwayo | adhiliwayo.h2t|
 |Amber Sheets | asheets.h2t|
+|Ana María Espinoza| aespinoza.h2t|
 |Cristina Lussiana | clussiana.h2t|
+|Frackson Shaba| fshaba.h2t|
 |Herald Luwizghie | hluwizghie.h2t|
 |James Omutsani | jomutsani.h2t|
 |Leslie Bidi | lbidi.h2t|
@@ -65,10 +66,6 @@ The training sessions are detailed and available below:
 |Rodolfo Melia | rmelia.h2t|
 |Ruth Mwende | rmwende.h2t|
 |Victor Mutoma | vmutoma.h2t|
-|Abdi Ali Abdi| aabdi.h2t|
-|Adam Qodax | aqodax.h2t |
-|Frackson Shaba| fshaba.h2t|
-
 
 ## Guided Exercise: Creating a new checklist 
 Steps:
