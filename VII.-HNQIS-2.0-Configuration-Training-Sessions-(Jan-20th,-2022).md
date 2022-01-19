@@ -273,6 +273,8 @@ This template uses four type of elements defined by the value selected in the "S
     >
     > * If you want a section to appear in the **Feedback** of an Assessment a score for that section must exist. **Even if there are no scored questions in that section!**
 
+7. Lastly, drag the formula in **cell A3** of your worksheet up until you reach the last row used in **column A** (should be row 18 for this exercise).
+
     And after all that work, we're done with our configurations and should be able to proceed with the next step!
 
 ### 4. Save changes
