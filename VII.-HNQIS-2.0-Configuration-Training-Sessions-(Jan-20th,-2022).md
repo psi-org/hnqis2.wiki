@@ -127,7 +127,7 @@ Click on the **>** icon on the far right to access the stage.
 
 Once you access the Assessment stage you'll notice a much more different layout in the PCA menu bar. The left-most part of the menu bar still displays the navigation bar, while the other side displays a new set of buttons described below:
 
-* **Validate** or **Save & Validate**: This button will initally display "Validate", but if you make any changes the button will change to "Save & Validate". This button validates all the *metadata in the server* (hence the **Save** when changes are made) used by the program, displaying any errors in a "Validation Errors" section.
+* **Validate** or **Validate & Save**: This button will initally display "Validate", but if you make any changes the button will change to "Validate & Save". This button validates all the *metadata in the server* (hence the **Save** when changes are made) used by the program, displaying any errors in a "Validation Errors" section.
 * **Set up program** (Magic button): This button generates all the Program Rules logic configured in the Program and Data Elements. This button is only enabled after the validation has passed.
 * **Download Template**: Exports the program configurations into the Excel Template and downloads the file.
 * **Import Template**: Allows to upload an Excel Template to import configurations into the server.
@@ -307,18 +307,59 @@ You can expand and collapse the sections to check the contents of each one, the 
 
 > **NOTE:**
 >
-> If you remove Data Elements from the program when importing a Template, a new *temporary section* named ***Removed*** will appear. There you're able to check every Data Element that will be removed when you click on **Save & Validate**.
+> If you remove Data Elements from the program when importing a Template, a new *temporary section* named ***Removed*** will appear. There you're able to check every Data Element that will be removed when you click on **Validate & Save**.
 
 ### 6. Validate and Save
 
+After you've checked that all the imported changes are correct, the configurations are ready to be validated and saved in the current server.    
+
+Following the exercise, now you should **click on "Validate & Save"* and the app will start a two steps process:
+
+1. The uploaded content will be validated to ensure that all the configurations correct in order to preserve its integrity. To check the validations that are executed please check [**PCA Validations**](#).    
+  After validations have been executed, there will be two possible scenarios:
+    - **Validation passed:** there are no errors in the configurations and the metadata is ready to be saved. In this case we continue with the next step.
+    - **Validation errors:** there may be one or more errors in the current configurations. A new *temporary section* will be displayed indicating which elements contain errors. In this case we have to fix our configurations and try again.   
+    
+    \<img\>
+
+2. If all validations passed, a button labeled ***Save*** will be displayed, clicking it will store the date into the server.
+
+\<img\>   
+ 
+Once you click the **Save** button, the saving process will start and the changes will be stored in the server.  
+
+If all the changes are successfully saved, you will see a new window with a success message. Otherwise an error message will be shown.
+
 \<img\>
 
+> **NOTE:**
+>
+> Every time you access to the program stage sections listing, the **"Validate & Save"** button will contain the text **"Validate"**. This is because the validation must be executed every time the page is loaded to make sure that the configurations are correct before proceeding to the next step.
+
 ### 7. Set up program (Run Magic)
+
+Once the program configurations have been validated and saved, the **"Set up program"** button becomes enabled.  
+  
+Now let's **click on "Set up program"** to build the related program rules. This action will create the following components:
+* Scores calculation
+* Hide/Show Logic
+* Labels text assignment
+* Mandatory fields behavior
+* Competency Class assignment*
+
+\* Competency Class program rules will be created only if the user selected to use this feature for the current checklist.
+
+Once you click the **"Set up program"** button, a window will be displayed on screen indicating the status of the process. Once then the process is finished, you can close the window and continue with the next step.
 
 \<img\>
 
 ### 8. Assign Org Units & Test the program
 
-* On the server, go to ***Tracker Capture App***
+The last step before we can check the program in the **Tracker Capture App** is to assgin the program to an Org Unit. In the future the Program Config App will be able to assign Org Units without requiring the Maintenance App, but at the moment the feature is not implemented.
 
+After assigning an Org Unit you should be able to test your configurations from both the **Tracker Capture App** and the **Android Capture Application**.
 
+# Session #2: Updating checklists & Setting Parents Logic
+ ```
+ (WIP)...
+ ```
