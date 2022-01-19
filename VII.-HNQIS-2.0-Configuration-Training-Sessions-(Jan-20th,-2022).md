@@ -251,16 +251,16 @@ This template uses four type of elements defined by the value selected in the "S
         ```
     
         - Add a Compositive Indicator of **1** to this score.
-        - Select "NUMBER" in the Value Type column.
+        - Select ***NUMBER*** in the Value Type column.
 
-    * In the next row under select ***score*** in once again, and add the following text:
+    * In the next row under select ***score*** once again, and add the following text:
         
         ```
         Facility Evaluation
         ```
     
         - Add a Compositive Indicator of **2** to this score.
-        - Select "NUMBER" in the Value Type column.
+        - Select ***NUMBER*** in the Value Type column.
 
     </br>
     
