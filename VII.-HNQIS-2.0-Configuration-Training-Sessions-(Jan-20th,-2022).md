@@ -167,7 +167,7 @@ This template uses four type of elements defined by the value selected in the "S
 2. Add a ***label*** under "General Information" with the following text:
     
     ```
-    For this test assessment you will be able to experience the main eatures of HNQIS 2.0. Please provide the requested information.
+    For this test assessment you will be able to experience the main features of HNQIS 2.0. Please provide the requested information.
     ```
     > **NOTE:**
     >
