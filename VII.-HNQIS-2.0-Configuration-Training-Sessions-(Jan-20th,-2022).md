@@ -279,7 +279,7 @@ After editing the Excel file **do not forget to save**.
 
 ### 5. Import the Template
 
-The next step is to commit our changes to the DHIS2 server, to do this we need to upload our edited file to the PCA. Let's **click on the "Import Template"** button located in the right side of the PCA menu bar.
+The next step is to commit our changes to the DHIS2 server, to do this we need to upload our edited file to the PCA. Let's **click on the "Import Template" button** located in the right side of the PCA menu bar.
 
 \<img\>
 
@@ -300,6 +300,14 @@ The summary will display the number of new/updated/removed questions, sections a
 Now **click on "Close"** to check the preview of your configuration before saving your changes in the server.
 
 \<img\>
+
+You can expand and collapse the sections to check the contents of each one, the question on each section should be labeled as ***new***, ***updated*** or ***removed***. Also, **each section should display a count of the Data Elements and specify how many of those are new or have been updated**.
+
+\<img\>
+
+> **NOTE:**
+>
+> If you remove Data Elements from the program when importing a Template, a new *temporary section* named ***Removed*** will appear. There you're able to check every Data Element that will be removed when you click on **Save & Validate**.
 
 ### 6. Validate and Save
 
