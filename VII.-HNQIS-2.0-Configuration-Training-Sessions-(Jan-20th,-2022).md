@@ -99,7 +99,7 @@ Once that's done, click the "Submit" button to save your configurations and then
 
 >**NOTE:**
 >
->Make sure that the program you created has exactly two program stages. We suggest that you check later the program configurations in the Maintenance App so you can identify some of the key components in a HNQIS2 enabled program.
+>Make sure that the program you created has exactly two program stages. We also suggest that you check later the program configurations in the Maintenance App so you can identify some of the key components in a HNQIS2 enabled program.
 
 ### 2. Download the Unified Configuration Template
 
@@ -273,11 +273,31 @@ This template uses four type of elements defined by the value selected in the "S
 
 ### 4. Save changes
 
-- After editing the Excel file **do not forget to save**.
+After editing the Excel file **do not forget to save**.
 
-    > **Pro Tip:** We recommend that you save regularily when working on any file so you don't lose any progress. Life can be mean sometimes!
+> **Pro Tip:** We recommend that you save regularily when working on any file so you don't lose any progress. Life can be mean sometimes!
 
 ### 5. Import the Template
+
+The next step is to commit our changes to the DHIS2 server, to do this we need to upload our edited file to the PCA. Let's **click on the "Import Template"** button located in the right side of the PCA menu bar.
+
+\<img\>
+
+A window will appear requesting us to select a configuration file. Let's **click on "Choose File"** to open the File Explorer of our Operating System and **select our edited template**.
+
+\<img\>
+
+After selecting a file we have to **click on "Import"** which will read the file and display a preview and a summary of our changes before we store our configurations in the server.
+
+\<img\>
+
+The summary will display the number of new/updated/removed questions, sections and scores, so please make sure that the summary matches your intended configurations before proceeding.
+
+> **NOTE:**
+>
+> If you find yourself stuck in any of the steps in the **Import Status** try to reload the page to check if your session is still active.
+
+Now **click on "Close"** to check the preview of your configuration before saving your changes in the server.
 
 \<img\>
 
