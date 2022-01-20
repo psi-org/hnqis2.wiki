@@ -141,11 +141,11 @@ The sections are rendered in a similar way as the programs and stages, but we'll
 
 To download the template of our new program let's **click on the "Download Template" button** and open the downloaded file.
 
+![img_ts1_7](https://drive.google.com/uc?export=view&id=1thFf1afJVpS0CxCyvPqNOhv5cAduXwsw)
+
 >**NOTE:**
 >
 >You'll notice that two files are downloaded, this is a small bug in the current version of the PCA. Both files are exactly the same, so you can delete one of those.
-
-![img_ts1_7](https://drive.google.com/uc?export=view&id=1thFf1afJVpS0CxCyvPqNOhv5cAduXwsw)
 
 ### 3. Edit the Template
 
