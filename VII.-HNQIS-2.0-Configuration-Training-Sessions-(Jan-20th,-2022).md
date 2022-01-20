@@ -83,7 +83,7 @@ This guide consists of 8 steps to help you create a new HNQIS2 enabled program. 
 ### 1. Create a new HNQIS2 program
 To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA menu bar (gray ![#f8f8f8](https://via.placeholder.com/15/f8f8f8/000000?text=+)) under the DHIS2 menu bar (blue ![#2c6693](https://via.placeholder.com/15/2c6693/000000?text=+)).
 
-\<img_ts1_1\>
+![img_ts1_1](https://drive.google.com/uc?export=view&id=1pLYkNwXMpkegmNalw1FmBGqqkMl_7Ynl)
 
 **After clicking the "Add program" button**, a window will prompt you to enter some data, please fill it as described below.
 
@@ -93,11 +93,11 @@ To create a new program with the necessary configurations for HNQIS2 you have to
 * **Use competency:** *Yes*
 * Select **any** Health Area
 
-\<img_ts1_2\>
+![img_ts1_2](https://drive.google.com/uc?export=view&id=1quDDRuk35-WjUE04t7Hr-5iUaJuqFmn6)
 
 Once that's done, **click the "Submit"** button to save your configurations and then check that your program appears in the programs listing of the PCA.
 
-\<img_ts1_3\>
+![img_ts1_3](https://drive.google.com/uc?export=view&id=1eyqdhAYh64FIFhGTwY7D8eUL5pP1zYao)
 
 >**NOTE:**
 >
@@ -107,11 +107,11 @@ Once that's done, **click the "Submit"** button to save your configurations and 
 
 Once you have identified your program in the *List of programs* of the PCA, **click on the > icon** that appears on the far right of your program (next to the program stages count) to access the *List of program stages*.
 
-\<img_ts1_4\>
+![img_ts1_4](https://drive.google.com/uc?export=view&id=1-EZtJPTB7bOnBYkK0cV5-1V2zH2VplHi)
 
 The program stages listing has the same layout of the programs listing, the main difference is that the stages display a program stage sections count on the far right.
 
-\<img_ts1_5\>
+![img_ts1_5](https://drive.google.com/uc?export=view&id=1sxv6WSQayMKdjNyKS20322xJvKUdU1E_)
 
 You may also notice that in the PCA menu bar the name of the program appears after **Home**, this is the *Navigation Bar*. You can click on **Home** to return to the programs listing, and it can help you identify which part of the app you're currently in.
 
