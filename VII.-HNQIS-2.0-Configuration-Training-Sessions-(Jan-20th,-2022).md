@@ -21,16 +21,6 @@ The training sessions are detailed and available below:
 - To check the available features of the "Program Config App" on its v1.0 so all the participants will be able to use those features in HNQIS checklist configurations.
 - To describe the usage of the Unified Configuration Template for building and making changes of HNQIS2 enabled programs hosted in DHIS2 servers.
   
-## Agenda
-
-* Welcome & Introduction (RM) [10 min]
-* Quick overview of the Unified Configuration Template (ML) [5 min]
-* Overview of the Program Config App (FG) [5 min]
-* Instructions for the Guided Exercises (ML) [5 min]
-* Guided Exercise: Creating a new checklist (ML & FG) [40 min]
-* Q&A (ML & FG) [15 min]
-* Closure (RM) [10 min]
-
 ## Instructions
 ### Work Environment
 
