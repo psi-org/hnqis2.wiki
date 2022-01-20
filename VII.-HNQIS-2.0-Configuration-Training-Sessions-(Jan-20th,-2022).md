@@ -386,6 +386,9 @@ The last step before we can check the program in the **Tracker Capture App** is 
 
 After assigning an Org Unit you should be able to test your configurations from both the **Tracker Capture App** and the **Android Capture Application**.
 
+## Training Session #1 Feedback
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc7hQVUL3bW76I3rRteYawLOczH-TkyMT62obO76oS0fgZApA/viewform?embedded=true" width="640" height="1565" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+
 # Session #2: Updating checklists & Setting Parents Logic
  ```
  (WIP)...
