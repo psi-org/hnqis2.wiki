@@ -135,7 +135,7 @@ Once you access the Assessment stage you'll notice a much more different layout 
 * **Import Template**: Allows to upload an Excel Template to import configurations into the server.
 * **Reload**: Reloads the content of the PCA.
 
-\<img_ts1_6\>
+![img_ts1_6](https://drive.google.com/uc?export=view&id=1mRXr0B7jCHuzqy_IPMiCRL8amvFtVtsm)
 
 The sections are rendered in a similar way as the programs and stages, but we'll explore that part later.
 
@@ -145,7 +145,7 @@ To download the template of our new program let's **click on the "Download Templ
 >
 >You'll notice that two files are downloaded, this is a small bug in the current version of the PCA. Both files are exactly the same, so you can delete one of those.
 
-\<img_ts1_7\>
+![img_ts1_7](https://drive.google.com/uc?export=view&id=1thFf1afJVpS0CxCyvPqNOhv5cAduXwsw)
 
 ### 3. Edit the Template
 
@@ -159,7 +159,7 @@ This template uses four type of elements defined by the value selected in the "S
 
 * **score:** The row will be treated as a score.
 
-\<img_ts1_8\>
+![img_ts1_8](https://drive.google.com/uc?export=view&id=1JCvn9tKYvc0_P5UNqTbpnXrU6a4duFdi)
 
 #### **Steps to complete the checklist in the Excel file**
 
@@ -292,7 +292,7 @@ This template uses four type of elements defined by the value selected in the "S
 
 It should end up looking like this:
 
-\<img_ts1_9\>
+![img_ts1_9](https://drive.google.com/uc?export=view&id=1bSLTcTtR0qrdJyX8RspPAa7o8dUfZMDh)
 
 And after all that work, we're done with our configurations and should be able to proceed with the next step!
 
@@ -306,15 +306,15 @@ After editing the Excel file **do not forget to save**.
 
 The next step is to commit our changes to the DHIS2 server, to do this we need to upload our edited file to the PCA. Let's **click on the "Import Template" button** located in the right side of the PCA menu bar.
 
-\<img_ts1_10\>
+![img_ts1_10](https://drive.google.com/uc?export=view&id=1ep8_cRYOJz_ZVUn9ZBMjcG2yPUQIpg4j)
 
 A window will appear requesting us to select a configuration file. Let's **click on "Choose File"** to open the File Explorer of our Operating System and **select our edited template**.
 
-\<img_ts1_11\>
+![img_ts1_11](https://drive.google.com/uc?export=view&id=178pk92XIx18zEMVLr--2p8JCtiyQCrEZ)
 
 After selecting a file we have to **click on "Import"** which will read the file and display a preview and a summary of our changes before we store our configurations in the server.
 
-\<img_ts1_12\>
+![img_ts1_12](https://drive.google.com/uc?export=view&id=10zFoKXODy6I4ET8M38H1QAtPemIk198-)
 
 The summary will display the number of new/updated/removed questions, sections and scores, so please make sure that the summary matches your intended configurations before proceeding.
 
@@ -328,7 +328,7 @@ You can expand and collapse the sections to check the contents of each one by **
 
 The question on each section should be labeled as ***new***, ***updated*** or ***removed***. Also, **each section should display a count of the Data Elements and specify how many of those are new or have been updated**.
 
-\<img_ts1_13\>
+![img_ts1_13](https://drive.google.com/uc?export=view&id=17BPzAdyjwvLvctzI8sXJiW7MudN6M35e)
 
 > **NOTE:**
 >
@@ -347,13 +347,15 @@ Following the exercise, now you should **click on "Validate & Save"** and the ap
 
 2. If all validations passed, a button labeled ***Save*** will be displayed in the window, **clicking it will store the data into the server**.
 
-\<img_ts1_14\>   
+![img_ts1_14](https://drive.google.com/uc?export=view&id=1zPvpKrbcc93W7NrpgfmyUi7r6SntYWPn)
  
 Once you click the **Save** button, the saving process will start and the changes will be stored in the server.  
 
-If all the changes are successfully saved, you will see a new window with a success message. Otherwise an error message will be shown. This will also remove the tags that appeared on each Data Element and Section.
+If all the changes are successfully saved, you will see a new window with a success message. Otherwise an error message will be shown. 
 
-\<img_ts1_15\>
+After the changes are saved, the tags that appeared on each Data Element and Section will be removed.
+
+![img_ts1_15](https://drive.google.com/uc?export=view&id=1cGmwxIvQOngm0LpARY5kgvcKma-0F_CO)
 
 > **NOTE:**
 >
@@ -363,7 +365,7 @@ If all the changes are successfully saved, you will see a new window with a succ
 
 Once the program configurations have been validated and saved, the **"Set up program"** button becomes enabled.  
 
-\<img_ts1_16\>
+![img_ts1_16](https://drive.google.com/uc?export=view&id=1QdKYib27FZxQ3dwEIXy3uz_uzMfqjCgF)
   
 Now let's **click on "Set up program"** to build the related program rules. This action will create the following components:
 * Scores calculation
@@ -376,7 +378,7 @@ Now let's **click on "Set up program"** to build the related program rules. This
 
 Once you click the **"Set up program"** button, a window will be displayed on screen indicating the status of the process. Once the process is finished, you can close the window and continue with the next step.
 
-\<img_ts1_17\>
+![img_ts1_17](https://drive.google.com/uc?export=view&id=1g36zw2PiGcSqe3POBGPbGhXT0BI7-36q)
 
 ### 8. Assign Org Units & Test the program
 
