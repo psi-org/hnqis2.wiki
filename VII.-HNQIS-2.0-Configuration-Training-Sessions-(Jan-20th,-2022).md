@@ -67,25 +67,27 @@ The training sessions are detailed and available below:
 |Ruth Mwende | rmwende.h2t|
 |Victor Mutoma | vmutoma.h2t|
 
-## Guided Exercise: Creating a new checklist 
-Steps:
-1. Create a new HNQIS2 program
-2. Download the Unified Configuration Template
-3. Edit the Template
-4. Save changes
-5. Import the Template
-6. Validate and Save
-7. Set up program (Run Magic)
-8. Assign Org Units & Test the program
+## Guided Exercise: Creating a new checklist
+To start working on this excercise access to the **Program Config App** from your *Apps Menu*.
+
+This guide consists of 8 steps to help you create a new HNQIS2 enabled program. The steps are the following:
+1. [Create a new HNQIS2 program](#1-create-a-new-hnqis2-program)
+2. [Download the Unified Configuration Template](#2-download-the-unified-configuration-template)
+3. [Edit the Template](#3-edit-the-template)
+4. [Save changes](#4-save-changes)
+5. [Import the Template](#5-import-the-template)
+6. [Validate and Save](#6-validate-and-save)
+7. [Set up program (Run Magic)](#7-set-up-program-run-magic)
+8. [Assign Org Units & Test the program](#8-assign-org-units--test-the-program)
 
 ### 1. Create a new HNQIS2 program
 To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA menu bar (gray ![#f8f8f8](https://via.placeholder.com/15/f8f8f8/000000?text=+)) under the DHIS2 menu bar (blue ![#2c6693](https://via.placeholder.com/15/2c6693/000000?text=+)).
 
 \<img\>
 
-After clicking the "Add program" program button, a window will prompt you to enter some data, please fill it as described below.
+**After clicking the "Add program" button**, a window will prompt you to enter some data, please fill it as described below.
 
-* **Prefix:** HNQIS2 *\<username\>*
+* **Program Data Element Prefix:** HNQIS2 *\<username\>*
 * **Name:** Training1 HNQIS2 *\<username\>*
 * **Short Name:** Training1 HNQIS2 *\<username\>*
 * **Use competency:** *Yes*
@@ -93,7 +95,7 @@ After clicking the "Add program" program button, a window will prompt you to ent
 
 \<img\>
 
-Once that's done, click the "Submit" button to save your configurations and then check that your program appears in the programs listing of the PCA.
+Once that's done, **click the "Submit"** button to save your configurations and then check that your program appears in the programs listing of the PCA.
 
 \<img\>
 
@@ -103,7 +105,7 @@ Once that's done, click the "Submit" button to save your configurations and then
 
 ### 2. Download the Unified Configuration Template
 
-Once you have identified your program in the *List of programs* of the PCA, click on the **>** icon that appears on the far right of your program (next to the program stages count) to access the *List of program stages*.
+Once you have identified your program in the *List of programs* of the PCA, **click on the > icon** that appears on the far right of your program (next to the program stages count) to access the *List of program stages*.
 
 \<img\>
 
@@ -119,7 +121,7 @@ After you're familiar with the layout yo can proceed to the Assessment stage of 
 <Program Data Element Prefix>_Assessment
 ```
 
-Click on the **>** icon on the far right to access the stage.
+**Click on the > icon** on the far right to access the stage.
 
 >**NOTE:**
 >
@@ -137,7 +139,7 @@ Once you access the Assessment stage you'll notice a much more different layout 
 
 The sections are rendered in a similar way as the programs and stages, but we'll explore that part later.
 
-To download the template of our new program let's click on the "Download Template" button and open the downloaded file.
+To download the template of our new program let's **click on the "Download Template" button** and open the downloaded file.
 
 >**NOTE:**
 >
@@ -151,9 +153,9 @@ This template uses four type of elements defined by the value selected in the "S
 
 * **Section:** Every row under a section corresponds to that section until a new one is found.
 
-* **question:** The row will be treated as a question.
-
 * **label:** The row will be treated as a label.
+
+* **question:** The row will be treated as a question.
 
 * **score:** The row will be treated as a score.
 
@@ -171,9 +173,11 @@ This template uses four type of elements defined by the value selected in the "S
     ```
     > **NOTE:**
     >
-    > Value type for labels is ***LONG_TEXT***
+    > Remember to select ***label*** in the **Structure** column. Consider that the Value Type for labels is ***LONG_TEXT***.
+    
+    You may have noticed that the **Value Type** column was highlighted in red as soon as you selected ***label***. This is the representation of validation errors in the Template, you will be able to check a list of all those validations in the HNQIS2 General Wiki in the future.
 
-3. Next, we will add two questions to the checklist considering some requirements:
+3. Next, we will **add two questions right after the label we just created** considering the following requirements:
     * An *open* "TEXT" ***question*** with the following text:  
         
         ```
@@ -203,6 +207,11 @@ This template uses four type of elements defined by the value selected in the "S
     ```
     Facility Evaluation
     ```
+    Make sure that this section is right after the ***General Information*** section and that you're not replacing the ***Scores*** section.
+
+    > **NOTE:**
+    >
+    > The ***Scores*** section should not be modified. We also recommend keeping it after every other section in the checklist.
 
 5. Now, let's add some questions to the ***Facility Evaluation*** section:
     * A critical and compulsory ***question*** with the option set "HNQIS - Yes1No0" with the following text:
@@ -242,7 +251,7 @@ This template uses four type of elements defined by the value selected in the "S
         >
         > When using an Option Set in a question, make sure that the question's Value Type matches the Option Set's. For instance, in this exercise "HNQIS - Yes1No0" has "NUMBER" as Value Type. In the future we plan to add a feature to automate this step.
 
-6. Now we have to add the final touches to our first HNQIS2 checklist. Lets proceed to the "Scores" section and we will add two scores (one for each section we created). Make sure you configure both as described:
+6. Now we have to add the final touches to our first HNQIS2 checklist. Let's proceed to the "Scores" section and we will add two scores (one for each section we created). Make sure you configure both as described:
 
     * In the first row under "Scores" select ***score*** in the **Structure column**, and add the following text:
         
@@ -253,7 +262,7 @@ This template uses four type of elements defined by the value selected in the "S
         - Add a Compositive Indicator of **1** to this score.
         - Select ***NUMBER*** in the Value Type column.
 
-    * In the next row under select ***score*** once again, and add the following text:
+    * In the next row select ***score*** once again, and add the following text:
         
         ```
         Facility Evaluation
@@ -273,7 +282,7 @@ This template uses four type of elements defined by the value selected in the "S
     >
     > * If you want a section to appear in the **Feedback** of an Assessment a score for that section must exist. **Even if there are no scored questions in that section!**
 
-7. Lastly, drag the formula in **cell A3** of your worksheet up until you reach the last row used in **column A** (should be row 18 for this exercise). This step is necessary to generate a *Variable Name* (referred to as **Parent Name**) for each question.
+7. Lastly, drag the formula in **cell A3** of your worksheet up until you reach the last row used in **column A** (should be row 13 for this exercise). This step is necessary to generate a *Variable Name* (referred to as **Parent Name**) for each question.
 
     > **NOTE:**
     >
@@ -311,7 +320,9 @@ Now **click on "Close"** to check the preview of your configuration before savin
 
 \<img\>
 
-You can expand and collapse the sections to check the contents of each one, the question on each section should be labeled as ***new***, ***updated*** or ***removed***. Also, **each section should display a count of the Data Elements and specify how many of those are new or have been updated**.
+You can expand and collapse the sections to check the contents of each one by **clicking on the ˅ icon on the far right of each section**.
+
+The question on each section should be labeled as ***new***, ***updated*** or ***removed***. Also, **each section should display a count of the Data Elements and specify how many of those are new or have been updated**.
 
 \<img\>
 
@@ -323,16 +334,16 @@ You can expand and collapse the sections to check the contents of each one, the 
 
 After you've checked that all the imported changes are correct, the configurations are ready to be validated and saved in the current server.    
 
-Following the exercise, now you should **click on "Validate & Save"* and the app will start a two steps process:
+Following the exercise, now you should **click on "Validate & Save"** and the app will display a new window and start a two steps process:
 
-1. The uploaded content will be validated to ensure that all the configurations correct in order to preserve its integrity. To check the validations that are executed please check [**PCA Validations**](#).    
+1. The uploaded content will be validated to ensure that all the configurations correct, in order to preserve its integrity. To check the validations that are executed please check [**PCA Validations**](#).    
   After validations have been executed, there will be two possible scenarios:
     - **Validation passed:** there are no errors in the configurations and the metadata is ready to be saved. In this case we continue with the next step.
     - **Validation errors:** there may be one or more errors in the current configurations. A new *temporary section* will be displayed indicating which elements contain errors. In this case we have to fix our configurations and try again.   
     
     \<img\>
 
-2. If all validations passed, a button labeled ***Save*** will be displayed, clicking it will store the date into the server.
+2. If all validations passed, a button labeled ***Save*** will be displayed in the window, **clicking it will store the data into the server**.
 
 \<img\>   
  
@@ -359,7 +370,7 @@ Now let's **click on "Set up program"** to build the related program rules. This
 
 \* Competency Class program rules will be created only if the user selected to use this feature for the current checklist.
 
-Once you click the **"Set up program"** button, a window will be displayed on screen indicating the status of the process. Once then the process is finished, you can close the window and continue with the next step.
+Once you click the **"Set up program"** button, a window will be displayed on screen indicating the status of the process. Once the process is finished, you can close the window and continue with the next step.
 
 \<img\>
 
@@ -370,6 +381,11 @@ The last step before we can check the program in the **Tracker Capture App** is 
 After assigning an Org Unit you should be able to test your configurations from both the **Tracker Capture App** and the **Android Capture Application**.
 
 # Session #2: Updating checklists & Setting Parents Logic
+ ```
+ (WIP)...
+ ```
+
+# Session #3: Customization of HNQIS2 programs (TBD)
  ```
  (WIP)...
  ```
