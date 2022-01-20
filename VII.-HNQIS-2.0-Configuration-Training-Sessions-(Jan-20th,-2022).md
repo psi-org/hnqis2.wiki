@@ -83,7 +83,7 @@ This guide consists of 8 steps to help you create a new HNQIS2 enabled program. 
 ### 1. Create a new HNQIS2 program
 To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA menu bar (gray ![#f8f8f8](https://via.placeholder.com/15/f8f8f8/000000?text=+)) under the DHIS2 menu bar (blue ![#2c6693](https://via.placeholder.com/15/2c6693/000000?text=+)).
 
-\<img\>
+\<img_ts1_1\>
 
 **After clicking the "Add program" button**, a window will prompt you to enter some data, please fill it as described below.
 
@@ -93,11 +93,11 @@ To create a new program with the necessary configurations for HNQIS2 you have to
 * **Use competency:** *Yes*
 * Select **any** Health Area
 
-\<img\>
+\<img_ts1_2\>
 
 Once that's done, **click the "Submit"** button to save your configurations and then check that your program appears in the programs listing of the PCA.
 
-\<img\>
+\<img_ts1_3\>
 
 >**NOTE:**
 >
@@ -107,11 +107,11 @@ Once that's done, **click the "Submit"** button to save your configurations and 
 
 Once you have identified your program in the *List of programs* of the PCA, **click on the > icon** that appears on the far right of your program (next to the program stages count) to access the *List of program stages*.
 
-\<img\>
+\<img_ts1_4\>
 
 The program stages listing has the same layout of the programs listing, the main difference is that the stages display a program stage sections count on the far right.
 
-\<img\>
+\<img_ts1_5\>
 
 You may also notice that in the PCA menu bar the name of the program appears after **Home**, this is the *Navigation Bar*. You can click on **Home** to return to the programs listing, and it can help you identify which part of the app you're currently in.
 
@@ -135,7 +135,7 @@ Once you access the Assessment stage you'll notice a much more different layout 
 * **Import Template**: Allows to upload an Excel Template to import configurations into the server.
 * **Reload**: Reloads the content of the PCA.
 
-\<img\>
+\<img_ts1_6\>
 
 The sections are rendered in a similar way as the programs and stages, but we'll explore that part later.
 
@@ -145,7 +145,7 @@ To download the template of our new program let's **click on the "Download Templ
 >
 >You'll notice that two files are downloaded, this is a small bug in the current version of the PCA. Both files are exactly the same, so you can delete one of those.
 
-\<img\>
+\<img_ts1_7\>
 
 ### 3. Edit the Template
 
@@ -159,9 +159,11 @@ This template uses four type of elements defined by the value selected in the "S
 
 * **score:** The row will be treated as a score.
 
+\<img_ts1_8\>
+
 #### **Steps to complete the checklist in the Excel file**
 
-1. Change the "Default" section name to:
+1. Make sure you're working on the **Template tab** in the Excel file. Then change the "Default" section name to:
     
     ```
     General Information
@@ -288,6 +290,10 @@ This template uses four type of elements defined by the value selected in the "S
     >
     > We consider it a good practice to copy the formula all the way to the last row used even if the scores don't have a **Parent Name**.
 
+It should end up looking like this:
+
+\<img_ts1_9\>
+
 And after all that work, we're done with our configurations and should be able to proceed with the next step!
 
 ### 4. Save changes
@@ -300,15 +306,15 @@ After editing the Excel file **do not forget to save**.
 
 The next step is to commit our changes to the DHIS2 server, to do this we need to upload our edited file to the PCA. Let's **click on the "Import Template" button** located in the right side of the PCA menu bar.
 
-\<img\>
+\<img_ts1_10\>
 
 A window will appear requesting us to select a configuration file. Let's **click on "Choose File"** to open the File Explorer of our Operating System and **select our edited template**.
 
-\<img\>
+\<img_ts1_11\>
 
 After selecting a file we have to **click on "Import"** which will read the file and display a preview and a summary of our changes before we store our configurations in the server.
 
-\<img\>
+\<img_ts1_12\>
 
 The summary will display the number of new/updated/removed questions, sections and scores, so please make sure that the summary matches your intended configurations before proceeding.
 
@@ -318,13 +324,11 @@ The summary will display the number of new/updated/removed questions, sections a
 
 Now **click on "Close"** to check the preview of your configuration before saving your changes in the server.
 
-\<img\>
-
 You can expand and collapse the sections to check the contents of each one by **clicking on the ˅ icon on the far right of each section**.
 
 The question on each section should be labeled as ***new***, ***updated*** or ***removed***. Also, **each section should display a count of the Data Elements and specify how many of those are new or have been updated**.
 
-\<img\>
+\<img_ts1_13\>
 
 > **NOTE:**
 >
@@ -340,18 +344,16 @@ Following the exercise, now you should **click on "Validate & Save"** and the ap
   After validations have been executed, there will be two possible scenarios:
     - **Validation passed:** there are no errors in the configurations and the metadata is ready to be saved. In this case we continue with the next step.
     - **Validation errors:** there may be one or more errors in the current configurations. A new *temporary section* will be displayed indicating which elements contain errors. In this case we have to fix our configurations and try again.   
-    
-    \<img\>
 
 2. If all validations passed, a button labeled ***Save*** will be displayed in the window, **clicking it will store the data into the server**.
 
-\<img\>   
+\<img_ts1_14\>   
  
 Once you click the **Save** button, the saving process will start and the changes will be stored in the server.  
 
-If all the changes are successfully saved, you will see a new window with a success message. Otherwise an error message will be shown.
+If all the changes are successfully saved, you will see a new window with a success message. Otherwise an error message will be shown. This will also remove the tags that appeared on each Data Element and Section.
 
-\<img\>
+\<img_ts1_15\>
 
 > **NOTE:**
 >
@@ -360,6 +362,8 @@ If all the changes are successfully saved, you will see a new window with a succ
 ### 7. Set up program (Run Magic)
 
 Once the program configurations have been validated and saved, the **"Set up program"** button becomes enabled.  
+
+\<img_ts1_16\>
   
 Now let's **click on "Set up program"** to build the related program rules. This action will create the following components:
 * Scores calculation
@@ -372,7 +376,7 @@ Now let's **click on "Set up program"** to build the related program rules. This
 
 Once you click the **"Set up program"** button, a window will be displayed on screen indicating the status of the process. Once the process is finished, you can close the window and continue with the next step.
 
-\<img\>
+\<img_ts1_17\>
 
 ### 8. Assign Org Units & Test the program
 
