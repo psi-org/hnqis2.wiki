@@ -177,7 +177,7 @@ This template uses four type of elements defined by the value selected in the "S
     >
     > Remember to select ***label*** in the **Structure** column. You're not required to select a Value Type for labels.
     
-    You may have noticed that the **Value Type** column was highlighted in red as soon as you selected ***label***. This is the representation of validation errors in the Template, you will be able to check a list of all those validations in the HNQIS2 General Wiki in the future.
+    You may have noticed that the **Form name** column was highlighted in red as soon as you selected ***label***. This is the representation of validation errors in the Template, you will be able to check a list of all those validations in the HNQIS2 General Wiki in the future.
 
 3. Next, we will **add two questions right after the label we just created** considering the following requirements:
     * An *open* "TEXT" ***question*** with the following text:  
