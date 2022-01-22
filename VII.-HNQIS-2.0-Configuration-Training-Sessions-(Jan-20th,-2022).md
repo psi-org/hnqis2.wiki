@@ -21,6 +21,16 @@ The training sessions are detailed and available below:
 - To check the available features of the "Program Config App" on its v1.0 so all the participants will be able to use those features in HNQIS checklist configurations.
 - To describe the usage of the Unified Configuration Template for building and making changes of HNQIS2 enabled programs hosted in DHIS2 servers.
   
+## Agenda
+
+* Welcome & Introduction (RM) [10 min]
+* Quick overview of the Unified Configuration Template (ML) [5 min]
+* Overview of the Program Config App (FG) [5 min]
+* Instructions for the Guided Exercises (ML) [5 min]
+* Guided Exercise: Creating a new checklist (ML & FG) [40 min]
+* Q&A (ML & FG) [15 min]
+* Closure (RM) [10 min]
+
 ## Instructions
 ### Work Environment
 
@@ -165,7 +175,7 @@ This template uses four type of elements defined by the value selected in the "S
     ```
     > **NOTE:**
     >
-    > Remember to select ***label*** in the **Structure** column. Consider that the Value Type for labels is ***LONG_TEXT***.
+    > Remember to select ***label*** in the **Structure** column. You're not required to select a Value Type for labels.
     
     You may have noticed that the **Value Type** column was highlighted in red as soon as you selected ***label***. This is the representation of validation errors in the Template, you will be able to check a list of all those validations in the HNQIS2 General Wiki in the future.
 
@@ -251,8 +261,8 @@ This template uses four type of elements defined by the value selected in the "S
         General Information
         ```
     
-        - Add a Compositive Indicator of **1** to this score.
-        - Select ***NUMBER*** in the Value Type column.
+        Add a Compositive Indicator of **1** to this score.
+
 
     * In the next row select ***score*** once again, and add the following text:
         
@@ -260,8 +270,11 @@ This template uses four type of elements defined by the value selected in the "S
         Facility Evaluation
         ```
     
-        - Add a Compositive Indicator of **2** to this score.
-        - Select ***NUMBER*** in the Value Type column.
+        Add a Compositive Indicator of **2** to this score.
+    
+    > **NOTE:**
+    >
+    > When defining scores you're only required to specify a Name and a Compositive Indicator.
 
     </br>
     
