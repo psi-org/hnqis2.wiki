@@ -84,7 +84,7 @@ This guide consists of 8 steps to help you create a new HNQIS2 enabled program. 
 ### 1. Create a new HNQIS2 program
 To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA menu bar (gray ![#f8f8f8](https://via.placeholder.com/15/f8f8f8/000000?text=+)) under the DHIS2 menu bar (blue ![#2c6693](https://via.placeholder.com/15/2c6693/000000?text=+)).
 
-![img_ts1_1](https://drive.google.com/uc?export=view&id=1pLYkNwXMpkegmNalw1FmBGqqkMl_7Ynl)
+!.[img_ts1_1](https://drive.google.com/uc?export=view&id=1pLYkNwXMpkegmNalw1FmBGqqkMl_7Ynl)
 
 **After clicking the "Add program" button**, a window will prompt you to enter some data, please fill it as described below.
 
@@ -94,11 +94,11 @@ To create a new program with the necessary configurations for HNQIS2 you have to
 * **Use competency:** *Yes*
 * Select **any** Health Area
 
-![img_ts1_2](https://drive.google.com/uc?export=view&id=1quDDRuk35-WjUE04t7Hr-5iUaJuqFmn6)
+!.[img_ts1_2](https://drive.google.com/uc?export=view&id=1quDDRuk35-WjUE04t7Hr-5iUaJuqFmn6)
 
 Once that's done, **click the "Submit"** button to save your configurations and then check that your program appears in the programs listing of the PCA.
 
-![img_ts1_3](https://drive.google.com/uc?export=view&id=1eyqdhAYh64FIFhGTwY7D8eUL5pP1zYao)
+!.[img_ts1_3](https://drive.google.com/uc?export=view&id=1eyqdhAYh64FIFhGTwY7D8eUL5pP1zYao)
 
 >**NOTE:**
 >
@@ -108,11 +108,11 @@ Once that's done, **click the "Submit"** button to save your configurations and 
 
 Once you have identified your program in the *List of programs* of the PCA, **click on the > icon** that appears on the far right of your program (next to the program stages count) to access the *List of program stages*.
 
-![img_ts1_4](https://drive.google.com/uc?export=view&id=1-EZtJPTB7bOnBYkK0cV5-1V2zH2VplHi)
+!.[img_ts1_4](https://drive.google.com/uc?export=view&id=1-EZtJPTB7bOnBYkK0cV5-1V2zH2VplHi)
 
 The program stages listing has the same layout of the programs listing, the main difference is that the stages display a program stage sections count on the far right.
 
-![img_ts1_5](https://drive.google.com/uc?export=view&id=1sxv6WSQayMKdjNyKS20322xJvKUdU1E_)
+!.[img_ts1_5](https://drive.google.com/uc?export=view&id=1sxv6WSQayMKdjNyKS20322xJvKUdU1E_)
 
 You may also notice that in the PCA menu bar the name of the program appears after **Home**, this is the *Navigation Bar*. You can click on **Home** to return to the programs listing, and it can help you identify which part of the app you're currently in.
 
@@ -136,13 +136,13 @@ Once you access the Assessment stage you'll notice a much more different layout 
 * **Import Template**: Allows to upload an Excel Template to import configurations into the server.
 * **Reload**: Reloads the content of the PCA.
 
-![img_ts1_6](https://drive.google.com/uc?export=view&id=1mRXr0B7jCHuzqy_IPMiCRL8amvFtVtsm)
+!.[img_ts1_6](https://drive.google.com/uc?export=view&id=1mRXr0B7jCHuzqy_IPMiCRL8amvFtVtsm)
 
 The sections are rendered in a similar way as the programs and stages, but we'll explore that part later.
 
 To download the template of our new program let's **click on the "Download Template" button** and open the downloaded file.
 
-![img_ts1_7](https://drive.google.com/uc?export=view&id=1thFf1afJVpS0CxCyvPqNOhv5cAduXwsw)
+!.[img_ts1_7](https://drive.google.com/uc?export=view&id=1thFf1afJVpS0CxCyvPqNOhv5cAduXwsw)
 
 >**NOTE:**
 >
@@ -160,7 +160,7 @@ This template uses four type of elements defined by the value selected in the "S
 
 * **score:** The row will be treated as a score.
 
-![img_ts1_8](https://drive.google.com/uc?export=view&id=1JCvn9tKYvc0_P5UNqTbpnXrU6a4duFdi)
+!.[img_ts1_8](https://drive.google.com/uc?export=view&id=1JCvn9tKYvc0_P5UNqTbpnXrU6a4duFdi)
 
 #### **Steps to complete the checklist in the Excel file**
 
@@ -296,7 +296,7 @@ This template uses four type of elements defined by the value selected in the "S
 
 It should end up looking like this:
 
-![img_ts1_9](https://drive.google.com/uc?export=view&id=1bSLTcTtR0qrdJyX8RspPAa7o8dUfZMDh)
+!.[img_ts1_9](https://drive.google.com/uc?export=view&id=1bSLTcTtR0qrdJyX8RspPAa7o8dUfZMDh)
 
 And after all that work, we're done with our configurations and should be able to proceed with the next step!
 
@@ -310,15 +310,15 @@ After editing the Excel file **do not forget to save**.
 
 The next step is to commit our changes to the DHIS2 server, to do this we need to upload our edited file to the PCA. Let's **click on the "Import Template" button** located in the right side of the PCA menu bar.
 
-![img_ts1_10](https://drive.google.com/uc?export=view&id=1ep8_cRYOJz_ZVUn9ZBMjcG2yPUQIpg4j)
+!.[img_ts1_10](https://drive.google.com/uc?export=view&id=1ep8_cRYOJz_ZVUn9ZBMjcG2yPUQIpg4j)
 
 A window will appear requesting us to select a configuration file. Let's **click on "Choose File"** to open the File Explorer of our Operating System and **select our edited template**.
 
-![img_ts1_11](https://drive.google.com/uc?export=view&id=178pk92XIx18zEMVLr--2p8JCtiyQCrEZ)
+!.[img_ts1_11](https://drive.google.com/uc?export=view&id=178pk92XIx18zEMVLr--2p8JCtiyQCrEZ)
 
 After selecting a file we have to **click on "Import"** which will read the file and display a preview and a summary of our changes before we store our configurations in the server.
 
-![img_ts1_12](https://drive.google.com/uc?export=view&id=10zFoKXODy6I4ET8M38H1QAtPemIk198-)
+!.[img_ts1_12](https://drive.google.com/uc?export=view&id=10zFoKXODy6I4ET8M38H1QAtPemIk198-)
 
 The summary will display the number of new/updated/removed questions, sections and scores, so please make sure that the summary matches your intended configurations before proceeding.
 
@@ -332,7 +332,7 @@ You can expand and collapse the sections to check the contents of each one by **
 
 The question on each section should be labeled as ***new***, ***updated*** or ***removed***. Also, **each section should display a count of the Data Elements and specify how many of those are new or have been updated**.
 
-![img_ts1_13](https://drive.google.com/uc?export=view&id=17BPzAdyjwvLvctzI8sXJiW7MudN6M35e)
+!.[img_ts1_13](https://drive.google.com/uc?export=view&id=17BPzAdyjwvLvctzI8sXJiW7MudN6M35e)
 
 > **NOTE:**
 >
@@ -351,7 +351,7 @@ Following the exercise, now you should **click on "Validate & Save"** and the ap
 
 2. If all validations passed, a button labeled ***Save*** will be displayed in the window, **clicking it will store the data into the server**.
 
-![img_ts1_14](https://drive.google.com/uc?export=view&id=1zPvpKrbcc93W7NrpgfmyUi7r6SntYWPn)
+!.[img_ts1_14](https://drive.google.com/uc?export=view&id=1zPvpKrbcc93W7NrpgfmyUi7r6SntYWPn)
  
 Once you click the **Save** button, the saving process will start and the changes will be stored in the server.  
 
@@ -359,7 +359,7 @@ If all the changes are successfully saved, you will see a new window with a succ
 
 After the changes are saved, the tags that appeared on each Data Element and Section will be removed.
 
-![img_ts1_15](https://drive.google.com/uc?export=view&id=1cGmwxIvQOngm0LpARY5kgvcKma-0F_CO)
+!.[img_ts1_15](https://drive.google.com/uc?export=view&id=1cGmwxIvQOngm0LpARY5kgvcKma-0F_CO)
 
 > **NOTE:**
 >
@@ -369,7 +369,7 @@ After the changes are saved, the tags that appeared on each Data Element and Sec
 
 Once the program configurations have been validated and saved, the **"Set up program"** button becomes enabled.  
 
-![img_ts1_16](https://drive.google.com/uc?export=view&id=1QdKYib27FZxQ3dwEIXy3uz_uzMfqjCgF)
+!.[img_ts1_16](https://drive.google.com/uc?export=view&id=1QdKYib27FZxQ3dwEIXy3uz_uzMfqjCgF)
   
 Now let's **click on "Set up program"** to build the related program rules. This action will create the following components:
 * Scores calculation
@@ -382,7 +382,7 @@ Now let's **click on "Set up program"** to build the related program rules. This
 
 Once you click the **"Set up program"** button, a window will be displayed on screen indicating the status of the process. Once the process is finished, you can close the window and continue with the next step.
 
-![img_ts1_17](https://drive.google.com/uc?export=view&id=1g36zw2PiGcSqe3POBGPbGhXT0BI7-36q)
+!.[img_ts1_17](https://drive.google.com/uc?export=view&id=1g36zw2PiGcSqe3POBGPbGhXT0BI7-36q)
 
 ### 8. Assign Org Units & Test the program
 
@@ -456,18 +456,18 @@ Once you've found your program, navigate through the app until you reach your pr
 
 This guide consists of 6 steps to help you update a HNQIS2 enabled program both from the import of a template. The steps are the following:
 
-- [1. Download the Unified Configuration Template]()
-- [2. Remove a compontent in the Template]()
-- [3. Modify components in the Template]()
-- [4. Add components in the Template]()
-- [5. Import the Template]()
-- [6. Validate, Save, Set up & Test the program]()
+1. [Download the Unified Configuration Template]()
+2. [Remove a compontent in the Template]()
+3. [Modify components in the Template]()
+4. [Add components in the Template]()
+5. [Import the Template]()
+6. [Validate, Save, Set up & Test the program]()
 
 ### 1. Download the Unified Configuration Template
 
 Just like in the previous session, to download the template of your program let's **click on the "Download Template" button** and then open the downloaded file.
 
-![img_ts1_7](https://drive.google.com/uc?export=view&id=1thFf1afJVpS0CxCyvPqNOhv5cAduXwsw)
+!.[img_ts1_7](https://drive.google.com/uc?export=view&id=1thFf1afJVpS0CxCyvPqNOhv5cAduXwsw)
 
 >**NOTE:**
 >
@@ -550,7 +550,7 @@ Remember to **save your changes**.
 
 ### 4. Add components in the Template
 
-Lastly, let's a non-critical but compulsory ***question*** right before the **Scores** section with the following text:
+Lastly, let's add non-critical but compulsory ***question*** right before the **Scores** section with the following text:
 
 ```
 Has nurse tester undergone a proficiency test in the past 12 months?
@@ -605,9 +605,9 @@ Finally, we can **test the program using the Tracker Capture App or the Android 
 Once you've completed the previous exercise you can proceed with the update process using the Program Config App.
 
 For this exercise you'll have to follow these steps:
-- [1. Reorder components (Sections & Questions)]()
-- [2. Edit Data Elements]()
-- [3. Set up & Test the program]()
+1. [Reorder components (Sections & Questions)]()
+2. [Edit Data Elements]()
+3. [Set up & Test the program]()
 
 # Session #3: Parents Hide/Show Logic
  ```
