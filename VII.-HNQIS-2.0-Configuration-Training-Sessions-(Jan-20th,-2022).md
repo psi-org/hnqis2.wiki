@@ -11,8 +11,8 @@ The exercises are distributed in sessions to help you assimilate the concepts. A
 
 The training sessions are detailed and available below:
 - [Session #1: Starting with the Program Config App & HNQIS2](#session-1-starting-with-the-program-config-app--hnqis2)
-- [Session #2: Updating checklists & Setting Parents Logic]()
-- [Session #3: Customization of HNQIS2 programs (TBD)]()
+- [Session #2: Updating checklists](#session-2-updating-checklists)
+- [Session #3: Parents Hide/Show Logic](#session-3-parents-hideshow-logic)
 
 # Session #1: Starting with the Program Config App & HNQIS2
 
@@ -71,14 +71,15 @@ The training sessions are detailed and available below:
 To start working on this excercise access to the **Program Config App** from your *Apps Menu*.
 
 This guide consists of 8 steps to help you create a new HNQIS2 enabled program. The steps are the following:
-1. [Create a new HNQIS2 program](#1-create-a-new-hnqis2-program)
-2. [Download the Unified Configuration Template](#2-download-the-unified-configuration-template)
-3. [Edit the Template](#3-edit-the-template)
-4. [Save changes](#4-save-changes)
-5. [Import the Template](#5-import-the-template)
-6. [Validate and Save](#6-validate-and-save)
-7. [Set up program (Run Magic)](#7-set-up-program-run-magic)
-8. [Assign Org Units & Test the program](#8-assign-org-units--test-the-program)
+
+- [1. Create a new HNQIS2 program](#1-create-a-new-hnqis2-program)
+- [2. Download the Unified Configuration Template](#2-download-the-unified-configuration-template)
+- [3. Edit the Template](#3-edit-the-template)
+- [4. Save changes](#4-save-changes)
+- [5. Import the Template](#5-import-the-template)
+- [6. Validate and Save](#6-validate-and-save)
+- [7. Set up program (Run Magic)](#7-set-up-program-run-magic)
+- [8. Assign Org Units & Test the program](#8-assign-org-units--test-the-program)
 
 ### 1. Create a new HNQIS2 program
 To create a new program with the necessary configurations for HNQIS2 you have to click on the "Add Program" button in the PCA menu bar (gray ![#f8f8f8](https://via.placeholder.com/15/f8f8f8/000000?text=+)) under the DHIS2 menu bar (blue ![#2c6693](https://via.placeholder.com/15/2c6693/000000?text=+)).
@@ -401,12 +402,214 @@ This will help us improve for future sessions.
 
 Thank you for being part of this project!
 
-# Session #2: Updating checklists & Setting Parents Logic
- ```
- (WIP)...
- ```
+# Session #2: Updating checklists
 
-# Session #3: Customization of HNQIS2 programs (TBD)
+## Objectives
+
+- To identify the checklist updating possibilities that the Program Config App offers so the participants will be able to add, update and remove components from their checklists in future implementations.
+- To further demonstrate the usage of other Unified Configuration Template features not shown previously so the participants have full knowledge of the tools at their disposal.
+- To experiment with the interactions of the Program Config App and DHIS2 servers so the participants will understand clearly how to properly apply their changes.
+  
+## Agenda
+
+* Welcome (RM) [5 min]
+* Brief recap (FG) [10 min]
+* Instructions for the Guided Exercises (ML) [5 min]
+* Guided Exercise: Updating an existing checklist using the Unified Configuration Template [35 min]
+* Guided Exercise:  Updating an existing checklist using the Program Config App [15 min]
+* Q&A (ML & FG) [10 min]
+* Closure (RM) [5 min]
+
+## Instructions
+### Work Environment
+
+**Work server:** [https://236dev.psi-mis.org](https://236dev.psi-mis.org)
+
+**Username:** *\<First letter of your name\>\<Your last name\>*.h2t
+
+**Password:** *\<The one you defined in the previous session\>*
+
+### Reminder of all participants usernames
+
+| Participant  | Username  |
+|---|---|
+|Abdi Ali Abdi| aabdi.h2t|
+|Adam Qodax | aqodax.h2t |
+|Aleck Dhliwayo | adhiliwayo.h2t|
+|Amber Sheets | asheets.h2t|
+|Ana María Espinoza| aespinoza.h2t|
+|Cristina Lussiana | clussiana.h2t|
+|Frackson Shaba| fshaba.h2t|
+|Herald Luwizghie | hluwizghie.h2t|
+|James Omutsani | jomutsani.h2t|
+|Leslie Bidi | lbidi.h2t|
+|Luigi Nunez | lnunez.h2t|
+|Rodolfo Melia | rmelia.h2t|
+|Ruth Mwende | rmwende.h2t|
+|Victor Mutoma | vmutoma.h2t|
+
+## Guided Exercise: Updating an existing checklist using the Unified Configuration Template
+
+For this exercise we will continue working on the program we created in the last session. **Let's access the Program Confg App** and find our Training Program. Remember that your program name should follow the format **Training1 HNQIS2 *\<username\>***.
+
+Once you've found your program, navigate through the app until you reach your program's Assessment section and you can see the checklist we created.
+
+This guide consists of 6 steps to help you update a HNQIS2 enabled program both from the import of a template. The steps are the following:
+
+- [1. Download the Unified Configuration Template]()
+- [2. Remove a compontent in the Template]()
+- [3. Modify components in the Template]()
+- [4. Add components in the Template]()
+- [5. Import the Template]()
+- [6. Validate, Save, Set up & Test the program]()
+
+### 1. Download the Unified Configuration Template
+
+Just like in the previous session, to download the template of your program let's **click on the "Download Template" button** and then open the downloaded file.
+
+![img_ts1_7](https://drive.google.com/uc?export=view&id=1thFf1afJVpS0CxCyvPqNOhv5cAduXwsw)
+
+>**NOTE:**
+>
+>Remember that there is a bug that downloads two templates. Both files are exactly the same, so you can delete any of those.
+
+Now let's **open the updated template** (the one that you just downloaded).
+
+### 2. Remove a compontent in the Template
+
+To remove a component in the template you simply have to **delete the whole row containing the desired component**.
+
+In this exercise we will delete the question containing the text:
+```
+Is this a Real or Simulated assessment?
+```
+You can identify it by checking that the **Parent Name** of the question is ***_S1Q3***. To remove it **delete row 6**, which should be the row containing that question in this exercise.
+
+!.[img_ts2_1](https://drive.google.com/uc?export=view&id=)
+
+>**NOTE:**
+>
+>Make sure that you are deleting the whole row and not just a range of cells. You can delete a complete row by right-clicking it and selecting **Delete**.
+
+After that, make sure you **save your file** so you don't lose any progress if anything happens.
+
+>**NOTE:**
+>
+>When you're working on any checklist, you can remove as many components as you want (including sections). Remember that **all the Data Elements must be contained inside of a section**.
+
+### 3. Modify components in the Template
+
+Now, to update any component you simply have to edit the contents of any cell. In this exercise we will change the text of the *label* with **Parent name** ***_S1Q1*** from:
+
+```
+For this test assessment you will be able to experience the main features of HNQIS 2.0. Please provide the requested information.
+```
+
+To:
+
+```
+Please provide all the requested information.
+```
+
+Also, for **ALL** the questions in the **Facility Evaluation** section do the following:
+* Change both Numerator and Denominator from **1** to **2**.
+* Add the legend "HNQIS - YesNo" (In case it is missing).
+
+Next, we'll set the Feedback Text and Description (leave empty if not specified) for each of those questions in the **Facility Evaluation** section as follows:
+* For question ***_S2Q1*** (Row 7):
+    
+    **Description**
+
+    ```
+    Make sure that you're evaluating using the most recent biological guidelines. This question is critical.
+    ```
+
+* For question ***_S2Q2*** (Row 8):
+
+    **Feedback Text**
+    
+    ```
+    This way the client will remember what one line on either the control or test area mean and what two lines or no line mean. They must also be able to determine what to do after getting either result.
+    ```
+
+    **Description**
+
+    ```
+    This question is critical.
+    ```
+    
+* For question ***_S2Q3*** (Row 9):
+
+    **Description**
+
+    ```
+    Evaluate accordingly with the profile provided. This question is non-critical.
+    ```
+
+Remember to **save your changes**.
+
+### 4. Add components in the Template
+
+Lastly, let's a non-critical but compulsory ***question*** right before the **Scores** section with the following text:
+
+```
+Has nurse tester undergone a proficiency test in the past 12 months?
+```
+- Use the option set "HNQIS - Yes1No0" (Value Type **NUMBER**).
+- Use "HNQIS - YesNo" as legend for this question.
+- Add a Compositive Indicator of **2.4** to this question.
+- Add a Description with the following text:
+
+    ```
+    Answering "Yes" to this question enables a new set of questions.
+    ```
+
+Let's **add a new Section** before the **Scores** section with the text:
+
+```
+Proficiency testing
+```
+
+Then lets create non-critical and non-compulsory *open* ***DATE question*** in that new section with the following text:
+
+```
+When did the nurse tester undergo proficiency testing?
+```
+
+Remember to drag the formula in **cell A9** of your worksheet up until you reach the last row used in **column A** (should be row 15 for this exercise).
+
+After applying all the changes you should end up having a configuration like this:
+
+!.[img_ts2_2](https://drive.google.com/uc?export=view&id=)
+
+Now we're done with the checklist update, **save your changes** and proceed with the next step.
+
+### 5. Import the Template
+
+Import the template following the same steps described in [Session #1](#5-import-the-template).
+
+### 6. Validate, Save, Set up & Test the program
+
+After checking that the configurations are correct, remember to **click on "Validate & Save"**. In the new window, if all the validations pass then **click on "Save"** and then close the window.
+
+Now **click on "Set up program"** to re-generate the program rules.
+
+>**NOTE:**
+>
+>Keep in mind that if you run into any issues in any of these steps, **reloading the app may solve most of the issues**.
+
+Finally, we can **test the program using the Tracker Capture App or the Android Capture App**.
+
+## Guided Exercise: Updating an existing checklist using the Program Config App
+
+Once you've completed the previous exercise you can proceed with the update process using the Program Config App.
+
+For this exercise you'll have to follow these steps:
+- [1. Reorder components (Sections & Questions)]()
+- [2. Edit Data Elements]()
+- [3. Set up & Test the program]()
+
+# Session #3: Parents Hide/Show Logic
  ```
  (WIP)...
  ```
