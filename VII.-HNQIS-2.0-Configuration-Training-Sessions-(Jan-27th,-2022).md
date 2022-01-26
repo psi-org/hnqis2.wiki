@@ -456,12 +456,12 @@ Once you've found your program, navigate through the app until you reach your pr
 
 This guide consists of 6 steps to help you update a HNQIS2 enabled program both from the import of a template. The steps are the following:
 
-1. [Download the Unified Configuration Template]()
-2. [Remove a compontent in the Template]()
-3. [Modify components in the Template]()
-4. [Add components in the Template]()
-5. [Import the Template]()
-6. [Validate, Save, Set up & Test the program]()
+1. [Download the Unified Configuration Template](#1-download-the-unified-configuration-template)
+2. [Remove a compontent in the Template](#2-remove-a-compontent-in-the-template)
+3. [Modify components in the Template](#3-modify-components-in-the-template)
+4. [Add components in the Template](#4-add-components-in-the-template)
+5. [Import the Template](#5-import-the-template-1)
+6. [Validate, Save, Set up & Test the program](#6-validate-save-set-up--test-the-program)
 
 ### 1. Download the Unified Configuration Template
 
@@ -614,9 +614,9 @@ Finally, we can **test the program using the Tracker Capture App or the Android 
 Once you've completed the previous exercise you can proceed with the update process using the Program Config App.
 
 For this exercise you'll have to follow these steps:
-1. [Reorder components (Sections & Questions)]()
-2. [Edit Data Elements]()
-3. [Set up & Test the program]()
+1. [Reorder components (Sections & Questions)](#1-reorder-components-sections--questions)
+2. [Edit Data Elements](#2-edit-data-elements)
+3. [Set up & Test the program](#3-set-up--test-the-program)
 
 ### 1. Reorder components (Sections & Questions)
 
