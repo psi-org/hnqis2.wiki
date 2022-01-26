@@ -684,6 +684,9 @@ After you're done with the changes, make sure you **click the "Save" button** at
 
 To reflect the changes made you'll have to **reload the Program Config App**, then **click on "Validate"**, then **click on "Save"** and finally **click on the "Set up program" button**.
 
+Then you can check your changes in the Tracker Capture App or the Android Capture App.
+In the next session we will dive deeper in the creation of Hide/Show rules for checklists.
+
 # Session #3: Parents Hide/Show Logic
  ```
  (WIP)...
