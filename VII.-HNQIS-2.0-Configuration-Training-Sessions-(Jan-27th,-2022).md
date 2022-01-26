@@ -676,7 +676,7 @@ You can change several configurations of every question from the Maintenance App
 
 >**IMPORTANT NOTE:**
 >
->Many of the configurations are made in the **HNQIS2 Metadata** Attribute, and are stored in *JSON format*. We don't recommend changing any values directly from this Attribute as this may severily impact the operations of the Program Config App. 
+>Many of the configurations are made in the **HNQIS2 Metadata** Attribute, and are stored in *JSON format*. We don't recommend changing any values directly from this Attribute as this may severely impact the operations of the Program Config App. 
 
 After you're done with the changes, make sure you **click the "Save" button** at the bottom of the page. Then you'll be redirected to the Maintenance App, you can close this Tab and return to the Program Config App.
 
