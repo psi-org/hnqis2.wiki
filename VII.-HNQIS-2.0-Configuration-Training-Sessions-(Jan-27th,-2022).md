@@ -485,7 +485,7 @@ Is this a Real or Simulated assessment?
 ```
 You can identify it by checking that the **Parent Name** of the question is ***_S1Q3***. To remove it **delete row 6**, which should be the row containing that question in this exercise.
 
-!.[img_ts2_1](https://drive.google.com/uc?export=view&id=11xXjhIt9OvliMOLL2H2kCjbpDqBM150W)
+![img_ts2_1](https://drive.google.com/uc?export=view&id=11xXjhIt9OvliMOLL2H2kCjbpDqBM150W)
 
 >**NOTE:**
 >
@@ -585,7 +585,7 @@ Remember to drag the formula in **cell A9** of your worksheet up until you reach
 
 After applying all the changes you should end up having a configuration like this:
 
-!.[img_ts2_2](https://drive.google.com/uc?export=view&id=1LgAc3zD_73QAh04VAIwSU5GG0YXv3VDR)
+![img_ts2_2](https://drive.google.com/uc?export=view&id=1LgAc3zD_73QAh04VAIwSU5GG0YXv3VDR)
 
 Now we're done with the checklist update, **save your changes** and proceed with the next step.
 
@@ -595,7 +595,7 @@ Import the template following the same steps described in [Session #1](#5-import
 
 After importing, you'll notice that a new *Temporary Section* named **Removed** appeared at the top. This section contains all the questions that will be removed from the program after saving the changes. Currently it should contain exactly 1 Data Element.
 
-!.[img_ts2_3](https://drive.google.com/uc?export=view&id=1l8VY4eqhiGGvWfD-pZyuxPi84mKWXYws)
+![img_ts2_3](https://drive.google.com/uc?export=view&id=1l8VY4eqhiGGvWfD-pZyuxPi84mKWXYws)
 
 ### 6. Validate, Save, Set up & Test the program
 
@@ -603,7 +603,7 @@ After checking that the configurations are correct, remember to **click on "Vali
 
 The structure of the checklist should now look like this:
 
-!.[img_ts2_4](https://drive.google.com/uc?export=view&id=1x4sgjjF36bgudtNs7bTKiXjVditVXy1b)
+![img_ts2_4](https://drive.google.com/uc?export=view&id=1x4sgjjF36bgudtNs7bTKiXjVditVXy1b)
 
 Now **click on "Set up program"** to re-generate the program rules.
 
@@ -630,11 +630,11 @@ For instance, you're able to reorder the components of your checklists (question
 
 For this little excercise we will temporarily reorder our sections. Start by left-clicking and holding the **=** icon in the ***General Information*** section.
 
-!.[img_ts2_5](https://drive.google.com/uc?export=view&id=1ReuE1tdHiGY6UmX3HdyZCBxxvBd1bZ8X)
+![img_ts2_5](https://drive.google.com/uc?export=view&id=1ReuE1tdHiGY6UmX3HdyZCBxxvBd1bZ8X)
 
 Then, while still holding your mouse's left-click, move the section after the ***Facility Evaluation*** section. The result should look like this:
 
-!.[img_ts2_6](https://drive.google.com/uc?export=view&id=1TRE8070hXubk04RKBjfsbkLdbU9w4Roq)
+![img_ts2_6](https://drive.google.com/uc?export=view&id=1TRE8070hXubk04RKBjfsbkLdbU9w4Roq)
 
 This change hasn't yet been saved in the server, to do so you will need to click the "Validate & Save" button, but first let's reorder our questions in the **General Information** section. **Expand the section by clicking on the ˅ icon** on the far-right.
 
@@ -644,7 +644,7 @@ This change hasn't yet been saved in the server, to do so you will need to click
 
 Then, shift the position of **Name of the evaluator** and **Please provide all the requested information** in the same way you moved the **General Information** section. The result should look like this:
 
-!.[img_ts2_7](https://drive.google.com/uc?export=view&id=18_Bp4ZeMjCFsm-Swn5hFEHe9tFs-UOlb)
+![img_ts2_7](https://drive.google.com/uc?export=view&id=18_Bp4ZeMjCFsm-Swn5hFEHe9tFs-UOlb)
 
 Now, if you want your changes to be applied you should **click on the "Validate & Save" button**. Also, after the changes are applied don't forget to **rebuild your program rules by clicking the "Set up program" button**.
 
@@ -652,7 +652,7 @@ You can check that your changes have been applied by reloading the app, or by te
 
 **However**, this is not the structure that we want in our program, so let's return our checklist to the original order. If you didn't save your changes you can reload the app and the changes will be discarded, but if you saved the changes reorder your program so it looks like this:
 
-!.[img_ts2_4](https://drive.google.com/uc?export=view&id=1x4sgjjF36bgudtNs7bTKiXjVditVXy1b)
+![img_ts2_4](https://drive.google.com/uc?export=view&id=1x4sgjjF36bgudtNs7bTKiXjVditVXy1b)
 
 Then **click on "Validate & Save"** and then **click on "Set up program"**.
 
@@ -668,7 +668,7 @@ When did the nurse tester undergo proficiency testing? [REVIEW LATER]
 
 You can open the Data Element in DHIS2 by clicking the icon on the far-right of the question. 
 
-!.[img_ts2_8](https://drive.google.com/uc?export=view&id=1Rnnhzb_bXjfV106pFwBmnN8KNwMpkR7z)
+![img_ts2_8](https://drive.google.com/uc?export=view&id=1Rnnhzb_bXjfV106pFwBmnN8KNwMpkR7z)
 
 This will open a new Tab with the *Maintenance Page* for that specific Data Element, now let's change the **Form Name** of the Data Element to:
 
@@ -678,7 +678,7 @@ When did the nurse tester undergo proficiency testing?
 
 Which should look like this:
 
-!.[img_ts2_9](https://drive.google.com/uc?export=view&id=1LXaMQEy36kmcGsvzN9Y8z6r7xSUC3OyP)
+![img_ts2_9](https://drive.google.com/uc?export=view&id=1LXaMQEy36kmcGsvzN9Y8z6r7xSUC3OyP)
 
 You can change several configurations of every question from the Maintenance App, not just the *Form Name* of the Data Element. This can be used in case you made a mistake in one or two questions so you don't have to download the Template, make the changes and upload it once again.
 
@@ -688,7 +688,7 @@ You can change several configurations of every question from the Maintenance App
 
 After you're done with the changes, make sure you **click the "Save" button** at the bottom of the page. Then you'll be redirected to the Maintenance App, you can close this Tab and return to the Program Config App.
 
-!.[img_ts2_10](https://drive.google.com/uc?export=view&id=1XTMskMKyeugd4Hw2N02VDdvFSMgeyXGA)
+![img_ts2_10](https://drive.google.com/uc?export=view&id=1XTMskMKyeugd4Hw2N02VDdvFSMgeyXGA)
 
 ### 3. Set up & Test the program
 
@@ -696,7 +696,7 @@ To reflect the changes made you'll have to **reload the Program Config App**, th
 
 After all the process, the result should look like this:
 
-!.[img_ts2_11](https://drive.google.com/uc?export=view&id=1csM5sVnCRqPc6jijZkNZKUfheoe9O4tx)
+![img_ts2_11](https://drive.google.com/uc?export=view&id=1csM5sVnCRqPc6jijZkNZKUfheoe9O4tx)
 
 Then you can check your changes in the Tracker Capture App or the Android Capture App.
 In the next session we will dive deeper in the creation of Hide/Show rules for checklists.
