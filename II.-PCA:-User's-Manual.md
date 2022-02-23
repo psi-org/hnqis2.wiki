@@ -34,7 +34,7 @@ The user manual section purpose is to clarify the way this actions are going to 
 
 The program stages listing has the same layout of the programs listing, the main difference is that the stages display a program stage sections count on the far right.
 
-<img src="https://drive.google.com/uc?export=view&id=1sxv6WSQayMKdjNyKS20322xJvKUdU1E_" width="680" height="320">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Program%20stages.png" width="720" height="240">
 
 
 You may also notice that in the PCA menu bar the name of the program appears after **Home**, this is the *Navigation Bar*. You can click on **Home** to return to the programs listing, and it can help you identify which part of the app you're currently in.
@@ -51,12 +51,18 @@ After you're familiar with the layout yo can proceed to the Assessment stage of 
 >
 >Currently the PCA only allows you to access stages that contain program stage sections, so in this version you won't be able to access the Action Plan section.
 
-# Program Stage View
+# <a name="ProgramStageView"> Program Stage View </a>
+
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/assessment%20stages.jpeg" width="720" height="240">
 
 ## Assesment's sections
-
+* The big red rectangle of the image above displays the sections for the previously selected program stage in the order that are going to be displayed when the program is running.
 ### Sections for Questions
+* The section order can be easily modify you just have to follow the next steps.
 
+     1. Choose the section you want to move.
+     2. Hold your left click press and drag the section to the new position.
+ 
 ### Scores
 
 ### Critical steps calculation
