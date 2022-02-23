@@ -1,7 +1,7 @@
 # Table of content
 * <a href="#About"> About</a>
 * <a href="#Navi"> Navigating through the app </a>
-* <a href="#Home Screen"> Home Screen </a>
+* <a href="#HS"> Home Screen </a>
 * <a href="#PDV"> Program Details View </a> 
 * <a href="#PSV"> Program Stage View </a>
 
@@ -14,7 +14,7 @@ The user manual section purpose is to clarify the way this actions are going to 
 
 
 
-# <a name="Home Screen"> Home Screen  </a>
+# <a name="HS"> Home Screen  </a>
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Navigating%20through%20the%20app.jpeg" width="680" height="240">
 
