@@ -64,16 +64,27 @@ After you're familiar with the layout yo can proceed to the Assessment stage of 
      2. Hold your left click press and drag the section to the new position.
  
 ### Scores
-
+* The Scores section is contained by the orange rectangle and should not be modified. Is highly recommend keeping it after every other section in the checklist.
 ### Critical steps calculation
+* The critical steps calculation always will contain 3 Data elements : 
+     1. Critical Steps.
+     2. Non-critical Steps.
+     3. Competency Class.
 
+The value assigned to them will be calculated as his name indicates by some program rules.
 ## Editing assesment
-
+* At this time if you are on the section for program stage screen your will be able to modify the section´s order and DE´s order
+* If the user needs to modify the content of any DE. Easily can click on the Right button and maintenance app will open to modify the selected DE.
+* If the user made some changes that doesn´t look as expected. Quick reload button ( #5 in the purple rectangle) is the most effective way to get back the original program status.
 ## Validating data
-
+* Validate or Validate & Save(#1 in the purple rectangle): This button will initally display "Validate", but if you make any changes the button will change to "Validate & Save". This button validates all the metadata in the server (hence the Save when changes are made) used by the program, displaying any errors in a "Validation Errors" section.
 ## Saving changes
-
+* When the user is having issues with some program he will be able to restart it by a program rules recalculation
+* Click on Validate and then the set up program will be enabled.
+* The "save" option for the validation button will be enabled when the user had realize any change in the program.
 ## Recalculate scoring rules
+Set up program (**Magic button** #2 in purple rectangle): This button generates all the Program Rules logic configured in the Program and Data Elements. This button is only enabled after the validation has passed.
+* Usually this one will be the last step when the user tries to modify any program.
 
 ## Using Excel templates
 
