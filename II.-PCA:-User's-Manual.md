@@ -1,9 +1,9 @@
 # Table of content
 * <a href="#About"> About</a>
 * <a href="Navi"> Navigating through the app </a>
-* <a href="Home"> Home Screen </a>
-* <a href="ProgramDetailsView"> Program Details View </a> 
-* <a href="PorgramStageView"> Program Stage View </a>
+* <a href="Home Screen"> Home Screen </a>
+* <a href="PDV"> Program Details View </a> 
+* <a href="PSV"> Program Stage View </a>
 
 
 # <a name="About"> About </a>
@@ -14,7 +14,7 @@ The user manual section purpose is to clarify the way this actions are going to 
 
 
 
-# <a name="Home"> Home Screen  </a>
+# <a name="Home Screen"> Home Screen  </a>
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Navigating%20through%20the%20app.jpeg" width="680" height="240">
 
@@ -28,7 +28,7 @@ The user manual section purpose is to clarify the way this actions are going to 
 * When the user enters to the Config Web App by default will see a program list of all the "HNQIS2" programs existing on DHIS as we can see in the big red rectangle of the image above.
 ## Pagination
 * The yellow rectangle contains a useful optionset that allows the user to select how many programs wants to dislpay by page.
-# <a name="ProgramDetailsView"> Program Deatails View </a>
+# <a name="PDV"> Program Deatails View </a>
 
 ## Program Stages in selected program
 
@@ -51,7 +51,7 @@ After you're familiar with the layout yo can proceed to the Assessment stage of 
 >
 >Currently the PCA only allows you to access stages that contain program stage sections, so in this version you won't be able to access the Action Plan section.
 
-# <a name="ProgramStageView"> Program Stage View </a>
+# <a name="PSV"> Program Stage View </a>
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/assessment%20stages.jpeg" width="720" height="240">
 
