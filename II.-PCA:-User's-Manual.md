@@ -1,9 +1,9 @@
 # Table of content
 * <a href="#About"> About</a>
-* <a href="Navi"> Navigating through the app </a>
-* <a href="Home Screen"> Home Screen </a>
-* <a href="PDV"> Program Details View </a> 
-* <a href="PSV"> Program Stage View </a>
+* <a href="#Navi"> Navigating through the app </a>
+* <a href="#Home Screen"> Home Screen </a>
+* <a href="#PDV"> Program Details View </a> 
+* <a href="#PSV"> Program Stage View </a>
 
 
 # <a name="About"> About </a>
