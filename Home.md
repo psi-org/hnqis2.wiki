@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/psi-org/dhis2-android-fork/main/Images/Logo.png" width="150" height="140">
+
 # Table of content
 
 * Android User Manual
