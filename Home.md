@@ -37,6 +37,14 @@ Learn how the PCA manages errors and warnings in the different screens and actio
 This manual is intended to display a step by step guide on how to use the PSI's Android Fork App to use an HNQIS program configuration. Learn how to create an assessment, review the feedback, send the assessment to the server and more.
 
 # About HNQIS
+Health Network Quality Improvement System (HNQIS) started as a custom android based mobile application developed by Population Services International intended to improve client Quality of Care outcomes.The tool, made up of checklists, is currently used by Quality Assurance Officers to conduct skills assessments for different health area service providers during mentorships and measures proficiencies in respective skills areas and highlight missed critical steps. 
+
+**HNQIS 1.6**
+This custom android app works based on four modules
+* **Plan**: This module helps the supervisor to know to whom and when a visit needs to be made.
+* **Assess**: Displays a series of yes/no questions to assess the facility
+* **Monitor**: Monitoring of action plans to quickly see where efforts should be focused
+* **Improve**: Identifies failed questions and critical gaps, standardizes feedback scripts in line with PSI global guidelines,and auto populates Action Plans that are shareable through email, SMS, etc.
 
 # Transition from HNQIS 1.6 to 2.0
 Enabling out-of-the-box DHIS2 can support health service quality improvement by providing face-to-face coaching between health providers and health supervisors. This enables behavior change while allowing Ministries of Health (MoHs) to collect and analyze data in real-time, making it easier to reallocate resources effectively—which leads to better health outcomes at scale. Until now, out-of-the-box DHIS2 couldn’t perform this trick alone. 
