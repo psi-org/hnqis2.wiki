@@ -51,3 +51,6 @@ Built entirely in DHIS2 and available to all DHIS2 users worldwide, HNQIS 2.0 ai
 |2. Supportive supervision visits do not offer real-time scoring and on-site tailored feedback.|<ul><li>Collects and analyzes data in real-time, making supervision visits easier, more efficient and effective than paper-based solutions.</li><li>Provides immediate on-site tailored feedback to improve providers’ quality of health service provision</li></ul>|
 |3. Supportive supervision visits are resource-intensive and difficult to sustain.|Better targets resources, resulting in a greater return of investment to increase quality of service provision at scale|
 |4. Data from supportive supervision visits are not available in the HMIS.|<ul><li>Ensures all data collected is available in DHIS2 and analyzed in tables to support health system managers’ decision-making </li><li>Ensures that data from supportive supervision visits can be overlaid with other data sources (i.e. patient volumes, availability of health commodities, etc.) </li></ul>|
+
+***
+Sheets, A. (2021, September 15). How HNQIS 2.0 improves quality of care through real-time analysis. Retrieved March 3, 2022, from PSI: https://www.psi.org/2021/09/how-hnqis-2-0-improves-quality-of-care-through-real-time-analysis/
