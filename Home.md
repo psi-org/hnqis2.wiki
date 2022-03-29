@@ -1,19 +1,16 @@
-
-
-
-
-
 # About HNQIS
-Health Network Quality Improvement System (HNQIS) started as a custom android based mobile application developed by Population Services International intended to improve client Quality of Care outcomes.The tool, made up of checklists, is currently used by Quality Assurance Officers to conduct skills assessments for different health area service providers during mentorships and measures proficiencies in respective skills areas and highlight missed critical steps. 
+Health Network Quality Improvement System (HNQIS) is a quality assessment methodology intended to improve client Quality of Care outcomes, HNQIS allows organizations to assess, monitor and provide feedback to health providers in the public and private sector. HNQIS uses DHIS2 technology to capture, store and analyse data. HNQIS is developed and maintained by Population Services International (PSI).
 
-**HNQIS 1.6**
-This custom android app works based on four modules
-* **Plan**: This module helps the supervisor to know to whom and when a visit needs to be made.
-* **Assess**: Displays a series of yes/no questions to assess the facility
-* **Monitor**: Monitoring of action plans to quickly see where efforts should be focused
-* **Improve**: Identifies failed questions and critical gaps, standardizes feedback scripts in line with PSI global guidelines,and auto populates Action Plans that are shareable through email, SMS, etc.
+The tool is made up of checklists and build-in feedback mechanism. It is currently used by Quality Assurance Officers of various non-profits and Ministry of Health (MoH) teams to conduct skills assessments for different health area service providers during mentorships and measures proficiencies in respective skills areas and highlight missed critical steps. 
 
-# Transition from HNQIS 1.6 to 2.0
+**HNQIS 1.X**
+HNQIS was initially developed in 2015 as a custom android application that uses DHIS2 events to store data. The custom android app is based on four modules:
+* **Plan**: helps the supervisor to prioritize to whom and when a visit should be made.
+* **Assess**: displays a customizable set of questions to assess the provider / facility.
+* **Improve**: identifies failed questions and critical gaps, standardizes feedback scripts in line with organizational global guidelines, and allows creation of Action Plans that are shareable through email, WA or SMS.
+* **Monitor**: monitoring of facilities' and provider's performance assigned to the supervisor officer to help in the targeting of efforts.
+
+**HNQIS 2.X**
 Enabling out-of-the-box DHIS2 can support health service quality improvement by providing face-to-face coaching between health providers and health supervisors. This enables behavior change while allowing Ministries of Health (MoHs) to collect and analyze data in real-time, making it easier to reallocate resources effectively—which leads to better health outcomes at scale. Until now, out-of-the-box DHIS2 couldn’t perform this trick alone. 
 
 PSI in partnership with the University of Oslo is developing a tool that makes this possible. Building on lessons learned from use of the Health Network Quality Improvement System (HNQIS) custom Android app (in the public and private health sectors), PSI has built HNQIS 2.0. This new tool enables out-of-the-box DHIS2 to cost-effectively improve quality of healthcare. It does this by allowing Quality Assurance Officers (QAOs) to assess and improve providers’ knowledge and skills in health service provision, plan supportive supervision visits where and when they are most needed, and monitor quality trends over time. In addition, thanks to DHIS2 analytics capabilities, health system managers will be able to identify common and recurring gaps of health service provision and geographic priority areas of intervention—informing their decision-making processes. 
