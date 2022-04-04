@@ -26,14 +26,30 @@ The user manual section purpose is to clarify the way this actions are going to 
 * Blue rectangle is the "Home button" that allows the user to come back to this page from any other app stage.
 
 ## Program Listing
-* When the user enters to the Config Web App by default will see a program list of all the "HNQIS2" programs existing on DHIS as we can see in the big red rectangle of the image above. Each program has a menu that contains three additional features: Edit Program, Export JSON Metadata and Delete Program.
+* When the user enters to the Config Web App by default will see a program list of all the "HNQIS2" programs existing on DHIS as we can see in the big red rectangle of the image above.
+
+* Each program has a menu that contains three additional features: Edit Program, Export JSON Metadata and Delete Program. That menu can be opened by clicking on the three dots icon on the right of each program.
+
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Programs%20menu.png" width="720" height="240">
 
 ### Edit Program
+Feature not yet implemented.
 
 ### Export JSON Metadata
-a
+The Program Config App, since version 1.3.0, allows you to export any programs you have access to. This export downloads every necessary configuration for the program to be imported on any server (even if the server is a new installation). To download the program's metadata click on the "Export JSON Metadata" option in the program menu.
+
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20in%20menu.png" width="720" height="240">
+
+After selecting the option a small window will appear generating the necessary files:
+
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20file%20generation.png" width="720" height="240">
+
+When the process is done you'll be notified that your file is ready. You'll be able to download your file by clicking "Download Now" or cancel the process by clicking "Close".
+
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Download%20ready.png" width="720" height="240">
 
 ### Delete Program
+Feature not yet implemented.
 
 ## Pagination
 * The yellow rectangle contains a useful optionset that allows the user to select how many programs wants to dislpay by page.
