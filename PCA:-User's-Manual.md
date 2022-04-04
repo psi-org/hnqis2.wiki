@@ -26,7 +26,15 @@ The user manual section purpose is to clarify the way this actions are going to 
 * Blue rectangle is the "Home button" that allows the user to come back to this page from any other app stage.
 
 ## Program Listing
-* When the user enters to the Config Web App by default will see a program list of all the "HNQIS2" programs existing on DHIS as we can see in the big red rectangle of the image above.
+* When the user enters to the Config Web App by default will see a program list of all the "HNQIS2" programs existing on DHIS as we can see in the big red rectangle of the image above. Each program has a menu that contains three additional features: Edit Program, Export JSON Metadata and Delete Program.
+
+### Edit Program
+
+### Export JSON Metadata
+a
+
+### Delete Program
+
 ## Pagination
 * The yellow rectangle contains a useful optionset that allows the user to select how many programs wants to dislpay by page.
 # <a name="PDV"> Program Deatails View </a>
