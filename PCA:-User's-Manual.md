@@ -52,7 +52,7 @@ After clicking "Download Now", the file will be downloaded using your browser as
 
 Now you're ready to import it on any server! Remember that the program is exported without any Organisation Units or User Groups assigned, so everything will have public access by default.
 
-**IMPORTANT:** Don't forget to assign any sharing options on the Program, Data Elements, Tracked Entity, etc. on the destination server. This includes checking if the users have capture and view access.
+>**IMPORTANT:** Don't forget to assign any sharing options on the Program, Data Elements, Tracked Entity, etc. on the destination server. This includes checking if the users have capture and view access.
 
 ### Delete Program
 Feature not yet implemented.
