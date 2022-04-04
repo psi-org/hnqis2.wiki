@@ -30,7 +30,7 @@ The user manual section purpose is to clarify the way this actions are going to 
 
 * Each program has a menu that contains three additional features: Edit Program, Export JSON Metadata and Delete Program. That menu can be opened by clicking on the three dots icon on the right of each program.
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Programs%20menu.png" width="720" height="auto">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Programs%20menu.png">
 
 ### Edit Program
 Feature not yet implemented.
@@ -42,11 +42,11 @@ The Program Config App, since version 1.3.0, allows you to export any programs y
 
 After selecting the option a small window will appear generating the necessary files:
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20file%20generation.png" width="720" height="auto">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20file%20generation.png">
 
 When the process is done you'll be notified that your file is ready. You'll be able to download your file by clicking "Download Now" or cancel the process by clicking "Close".
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Download%20ready.png" width="720" height="auto">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Download%20ready.png">
 
 After clicking "Download Now", the file will be downloaded using your browser as ***\<your program name\>.json***.
 
