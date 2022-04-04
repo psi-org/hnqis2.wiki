@@ -38,7 +38,7 @@ Feature not yet implemented.
 ### Export JSON Metadata
 The Program Config App, since version 1.3.0, allows you to export any programs you have access to. This export downloads every necessary configuration for the program to be imported on any server (even if the server is a new installation). To download the program's metadata click on the "Export JSON Metadata" option in the program menu.
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20in%20menu.png" width="720" height="auto">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20in%20menu.png">
 
 After selecting the option a small window will appear generating the necessary files:
 
