@@ -48,7 +48,7 @@ When the process is done you'll be notified that your file is ready. You'll be a
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Download%20ready.png" width="720" height="auto">
 
-After clicking "Download Now", the file will be downloaded using your browser. The file will be named *<your program name>.json*.
+After clicking "Download Now", the file will be downloaded using your browser as ***\<your program name\>.json***.
 
 Now you're ready to import it on any server! Remember that the program is exported without any Organisation Units or User Groups assigned, so everything will be public.
 
