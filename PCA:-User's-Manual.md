@@ -33,7 +33,7 @@ The user manual section purpose is to clarify the way this actions are going to 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Programs%20menu.png">
 
 ### Edit Program
-Feature not yet implemented.
+Feature not implemented yet.
 
 ### Export JSON Metadata
 The Program Config App, since version 1.3.0, allows you to export any programs you have access to. This export downloads every necessary configuration for the program to be imported on any server (even if the server is a new installation). To download the program's metadata click on the "Export JSON Metadata" option in the program menu.
@@ -55,7 +55,7 @@ Now you're ready to import it on any server! Remember that the program is export
 >**IMPORTANT:** Don't forget to assign any sharing options on the Program, Data Elements, Tracked Entity, etc. on the destination server. This includes checking if the users have capture and view access.
 
 ### Delete Program
-Feature not yet implemented.
+Feature not implemented yet.
 
 ## Pagination
 * The yellow rectangle contains a useful optionset that allows the user to select how many programs wants to dislpay by page.
