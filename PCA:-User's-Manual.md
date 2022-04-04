@@ -38,15 +38,21 @@ Feature not yet implemented.
 ### Export JSON Metadata
 The Program Config App, since version 1.3.0, allows you to export any programs you have access to. This export downloads every necessary configuration for the program to be imported on any server (even if the server is a new installation). To download the program's metadata click on the "Export JSON Metadata" option in the program menu.
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20in%20menu.png" width="720" height="240">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20in%20menu.png" width="720" height="480">
 
 After selecting the option a small window will appear generating the necessary files:
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20file%20generation.png" width="720" height="240">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20file%20generation.png" width="720" height="480">
 
 When the process is done you'll be notified that your file is ready. You'll be able to download your file by clicking "Download Now" or cancel the process by clicking "Close".
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Download%20ready.png" width="720" height="240">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Download%20ready.png" width="720" height="480">
+
+After clicking "Download Now", the file will be downloaded using your browser. The file will be named *<your program name>.json*.
+
+Now you're ready to import it on any server! Remember that the program is exported without any Organisation Units or User Groups assigned, so everything will be public.
+
+**IMPORTANT:** Don't forget to assign any sharing options on the Program, Data Elements, Tracked Entity, etc. on the destination server.
 
 ### Delete Program
 Feature not yet implemented.
