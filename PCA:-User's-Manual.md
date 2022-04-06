@@ -8,9 +8,9 @@
 
 
 # <a name="About"> About </a>
-The Program Config App is about to replace the old way to create, update and delete HNQIS programs from DHIS servers. 
+The Program Config App allows users to create, update and delete HNQIS programs from within a DHIS instance. As of April 2022, not all functions are available. This page is updated frequently.
 
-The user manual section purpose is to clarify the way this actions are going to be possible. 
+The user manual documents the functionality available on this app. 
 # <a name="Navi"> Navigating through the app </a>
 
 
@@ -22,7 +22,7 @@ The user manual section purpose is to clarify the way this actions are going to 
 
 * In the green rectangle user will find a control menu to navigate between pages also will be able to visualize the number of programs that are being displayed on the current page.
 
-* Orange rectanlge al the right top is going to allow the user to add a new program directly from the app.
+* Orange rectangle al the right top is going to allow the user to add a new program directly from the app.
 * Blue rectangle is the "Home button" that allows the user to come back to this page from any other app stage.
 
 ## Program Listing
@@ -35,22 +35,22 @@ The user manual section purpose is to clarify the way this actions are going to 
 ### Edit Program
 Feature not implemented yet.
 
-### Export JSON Metadata
-The Program Config App, since version 1.3.0, allows you to export any programs you have access to. This export downloads every necessary configuration for the program to be imported on any server (even if the server is a new installation). To download the program's metadata click on the "Export JSON Metadata" option in the program menu.
+### Export JSON Metadata (from v1.3.0)
+Allows you to export in a single Json file any listed program. It downloads every necessary metadata for the program to be imported into another DHIS2 server (even if the server doesn't have HNQIS2 base metadata). To download the program's metadata click on the "Export JSON Metadata" option in the program menu.
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20in%20menu.png">
 
-After selecting the option a small window will appear generating the necessary files:
+After selecting the option a small window will appear for generating the necessary file:
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20file%20generation.png">
 
-When the process is done you'll be notified that your file is ready. You'll be able to download your file by clicking "Download Now" or cancel the process by clicking "Close".
+When the process is done you'll be notified. You'll be able to download your file by clicking "Download Now" or cancel the process by clicking "Close".
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Download%20ready.png">
 
 After clicking "Download Now", the file will be downloaded using your browser as ***\<your program name\>*.json**.
 
-Now you're ready to import it on any server! Remember that the program is exported without any Organisation Units or User Groups assigned, so everything will have public access by default.
+Now you can import the file on any server. The program is exported without any Organisation Units or User Groups assigned, so when inmported on the target server everything will have public access by default.
 
 >**IMPORTANT:** Don't forget to assign any sharing options on the Program, Data Elements, Tracked Entity, etc. on the destination server. This includes checking if the users have capture and view access.
 
