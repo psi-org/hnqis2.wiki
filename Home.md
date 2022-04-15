@@ -26,20 +26,17 @@ HNQIS 1.X only runs in Android, and cannot used DHIS2 capture app. Analytics are
 ## HNQIS 2.0
 **HNQIS 2.X**
 Building on lessons learned from use of the previous version, HNQIS 2 has been redeveloped using the DHIS2 tracker data model, and has made the need to use of a custom app optional. Instead HNQIS 2 can now use either the web-based tracker capture app or the standard DHIS2 android app. Optionally, a for of DHIS2 android app add functionality for providing the feedback functionality.
-
-
-
  
 # Wiki's Content
 This wiki contains technical details and user guides for the use of HNQIS on DHIS version 2.36 to 2.38. This includes the optional use of PSI's Android DHIS2 Fork App.
 
-**HNQIS 2 Technical Guide*
+**HNQIS 2 Technical Guide**
 
-This manual contains information about the requirements your configuration must met in order to used in the PSI's Android Fork App. Learn about the metadata, configuration process, HNQIS specific elements, and a step by step guide to configure your programs.
+Technical requirements that a configuration must met in order to be use the Program Configuration App, or the extended feedback feature for PSI fork Android app.
 
 **HNQIS 2 User Manual**
 
-Step by step guide on how to use HNQIS program configuration using DHIS web tracker capture, DHIS2 standard Android app or PSI's fork Android app. Learn how to create an assessment, review the feedback, monitor progress and send the assessment to the server.
+Step by step guide on how to use HNQIS program configurations in DHIS web tracker-capture, DHIS2 standard Android app or PSI's fork Android app. Learn how to create an assessment, review the feedback, monitor progress and send the assessment to the server.
 
 **PCA Release History**
 
