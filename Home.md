@@ -4,6 +4,16 @@ Health Network Quality Improvement System (HNQIS) is a quality assessment method
 A HNQIS implementation is made up of quality checklists with build-in feedback and monitoring mechanism. It is currently used by Quality Assurance Officers of various non-profits and Ministry of Health (MoH) teams to conduct skills assessments across different health areas, allowing to measure proficiencies and adherence to procedures, while at the same time informs supervisors areas to focus mentorships and skills development or reinforcement.  This enables behavior change while allowing organizations or MoHs to collect and analyze data in real-time, making it easier to reallocate resources effectively—which leads to better health outcomes at scale.
 
 
+|**Challenge**| ** HNQIS ** |
+|-------------|-------------|
+|1. Quality assurance systems take a long time to improve health outcomes; this delays achievement of SDG targets.|Supports quality improvement of healthcare in a cost-effective manner, at scale |
+|2. Supportive supervision visits do not offer real-time scoring and on-site tailored feedback.|<ul><li>Collects and analyzes data in real-time, making supervision visits easier, more efficient and effective than paper-based solutions.</li><li>Provides immediate on-site tailored feedback to improve providers’ quality of health service provision</li></ul>|
+|3. Supportive supervision visits are resource-intensive and difficult to sustain.|Better targets resources, resulting in a greater return of investment to increase quality of service provision at scale|
+|4. Data from supportive supervision visits are not available in the HMIS.|<ul><li>Ensures all data collected is available in DHIS2 and analyzed in tables to support health system managers’ decision-making </li><li>Ensures that data from supportive supervision visits can be overlaid with other data sources (i.e. patient volumes, availability of health commodities, etc.) </li></ul>|
+
+
+
+# HNQIS versions
 **HNQIS 1.X**
 HNQIS was initially developed in 2015 as a custom android application using DHIS2 events data model to store data. The app has four modules:
 * **Plan**: helps the supervisor to prioritize to whom and when a visit should be made.
@@ -19,17 +29,6 @@ Building on lessons learned from use of the previous version, HNQIS 2 has been r
 
 
  
-
-
-|**Challenge**|**HNQIS 2.0**|
-|-------------|-------------|
-|1. Quality assurance systems take a long time to improve health outcomes; this delays achievement of SDG targets.|Supports quality improvement of healthcare in a cost-effective manner, at scale |
-|2. Supportive supervision visits do not offer real-time scoring and on-site tailored feedback.|<ul><li>Collects and analyzes data in real-time, making supervision visits easier, more efficient and effective than paper-based solutions.</li><li>Provides immediate on-site tailored feedback to improve providers’ quality of health service provision</li></ul>|
-|3. Supportive supervision visits are resource-intensive and difficult to sustain.|Better targets resources, resulting in a greater return of investment to increase quality of service provision at scale|
-|4. Data from supportive supervision visits are not available in the HMIS.|<ul><li>Ensures all data collected is available in DHIS2 and analyzed in tables to support health system managers’ decision-making </li><li>Ensures that data from supportive supervision visits can be overlaid with other data sources (i.e. patient volumes, availability of health commodities, etc.) </li></ul>|
-
-
-
 # Wiki's Content
 This repository contains the main technical and user guides for the correct configuration and use of the PSI's Android Fork App for HNQIS.
 
