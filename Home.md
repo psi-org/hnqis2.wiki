@@ -33,26 +33,26 @@ Building on lessons learned from use of the previous version, HNQIS 2 has been r
 # Wiki's Content
 This wiki contains technical details and user guides for the use of HNQIS on DHIS version 2.36 to 2.38. This includes the optional use of PSI's Android DHIS2 Fork App.
 
-**HNQIS 2 Configuration Manual**
+**HNQIS 2 Technical Guide*
 
 This manual contains information about the requirements your configuration must met in order to used in the PSI's Android Fork App. Learn about the metadata, configuration process, HNQIS specific elements, and a step by step guide to configure your programs.
 
-**Excel Template**
+**HNQIS 2 User Manual**
 
-Learn how to use the excel template to create your assessments forms, indicating the fields, sections, child/parent questions; also define criticality and mandatory components. 
+Step by step guide on how to use HNQIS program configuration using DHIS web tracker capture, DHIS2 standard Android app or PSI's fork Android app. Learn how to create an assessment, review the feedback, monitor progress and send the assessment to the server.
 
-**PCA User's Manual**
+**PCA Release History**
 
-The Program Config App (PCA) is new tool with the objective to create, edit, update HNQIS programs directly in the server. Currently it uses the Excel template as the main input and has a limited amount of functions. In the future it is expected that the tool will replace completely the Excel template, facilitating the creation of new forms. In this guide, learn how to navigate through the app, edit, update, validate and import a list.
+Release history for the Program Config App
 
 **PCA Technical Manual**
 
-The technical Manual's main objective is to display all the requirements, set up files and validations used in the PCA. Learn about the different components and actions PCA allows and how it handles the errors.
+Documentation on the different features and actions PCA allows, as well as requirements and validations used in the PCA.
 
-**Validation Errors&Warnings**
+**PCA: Template (Excel)**
 
-Learn how the PCA manages errors and warnings in the different screens and actions.
+Using PCA excel template to create HNQIS 2 assessments setups.
 
-**Android User Manual**
+**PCA User's Manual**
 
-This manual is intended to display a step by step guide on how to use the PSI's Android Fork App to use an HNQIS program configuration. Learn how to create an assessment, review the feedback, send the assessment to the server and more.
+Create and edit HNQIS programs or any DHIS2 Program directly in the server: how to navigate through the app, edit, update, validate and import  and export metadata.
