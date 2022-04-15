@@ -6,11 +6,9 @@ A HNQIS implementation is made up of quality checklists with build-in feedback a
 
 |**Challenge**|  **HNQIS**  |
 |-------------|-------------|
-|1. Quality assurance systems take a long time to improve health outcomes; this delays achievement of SDG targets.
-|Collects and analyzes data in real-time, making supervision visits easier, more efficient and effective than paper-based solutions.|
+|1. Quality assurance systems take a long time to improve health outcomes; this delays achievement of SDG targets.|Collects and analyzes data in real-time, making supervision visits easier, more efficient and effective than paper-based solutions.|
 
-|2. Supportive supervision visits do not offer real-time scoring and on-site tailored feedback.
-|Provides immediate on-site tailored feedback to improve providers’ quality of health service provision.|
+|2. Supportive supervision visits do not offer real-time scoring and on-site tailored feedback.|Provides immediate on-site tailored feedback to improve providers’ quality of health service provision.|
 
 |3. Supportive supervision visits are resource-intensive and difficult to sustain.|Better targets resources, resulting in a greater return of investment to increase quality of service provision at scale|
 
