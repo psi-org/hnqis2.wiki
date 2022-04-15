@@ -11,9 +11,8 @@ A HNQIS implementation is made up of quality checklists with build-in feedback a
 |3. Supportive supervision visits are resource-intensive and difficult to sustain.|Better targets resources, resulting in a greater return of investment to increase quality of service provision at scale|
 |4. Data from supportive supervision visits are not available in the HMIS.|<ul><li>Ensures all data collected is available in DHIS2 and analyzed in tables to support health system managers’ decision-making </li><li>Ensures that data from supportive supervision visits can be overlaid with other data sources (i.e. patient volumes, availability of health commodities, etc.) </li></ul>|
 
-
-
 # HNQIS versions
+## HNQIS 1.X
 **HNQIS 1.X**
 HNQIS was initially developed in 2015 as a custom android application using DHIS2 events data model to store data. The app has four modules:
 * **Plan**: helps the supervisor to prioritize to whom and when a visit should be made.
@@ -23,6 +22,7 @@ HNQIS was initially developed in 2015 as a custom android application using DHIS
 
 HNQIS 1.X only runs in Android, and cannot used DHIS2 capture app. Analytics are done using various custom scripts and rendered in DHIS2 dashboard. Full documentation for HNQIS is available as a PDF manual here. [@NANCY @MAURICIO LINK to PDF version of the H1 manual]
 
+## HNQIS 2.0
 **HNQIS 2.X**
 Building on lessons learned from use of the previous version, HNQIS 2 has been redeveloped using the DHIS2 tracker data model, and has made the need to use of a custom app optional. Instead HNQIS 2 can now use either the web-based tracker capture app or the standard DHIS2 android app. Optionally, a for of DHIS2 android app add functionality for providing the feedback functionality.
 
@@ -30,7 +30,7 @@ Building on lessons learned from use of the previous version, HNQIS 2 has been r
 
  
 # Wiki's Content
-This repository contains the main technical and user guides for the correct configuration and use of the PSI's Android Fork App for HNQIS.
+This wiki contains technical details and user guides for the use of HNQIS on DHIS version 2.36 to 2.38. This includes the optional use of PSI's Android DHIS2 Fork App.
 
 **HNQIS 2 Configuration Manual**
 
