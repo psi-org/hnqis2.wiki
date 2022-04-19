@@ -117,6 +117,7 @@ The value assigned to them will be calculated as his name indicates by some prog
 Set up program (**Magic button** #2 in purple rectangle): This button generates all the Program Rules logic configured in the Program and Data Elements. This button is only enabled after the validation has passed.
 * Usually this one will be the last step when the user tries to modify any program.
 
-
+## Excel template
+For HNQIS2 programs creation and editing you are going to need the excel template. You can find more information about it on this section [Excel template](https://github.com/psi-org/hnqis2/wiki/PCA:-Template-(Excel))
 
 # FAQ
