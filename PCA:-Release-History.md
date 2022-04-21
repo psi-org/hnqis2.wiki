@@ -1,46 +1,37 @@
 # Program Config App Version History
 
-## v1.0.0
-> Release date  *January 12th, 2022* 
+## v1.4.0
+> Release date: ***TBA***
 
-### ***Features***
-- Home screen as a Program listing (HNQIS Programs only) 
-- Program Stage Listing for selected program 
-- Section/Data Elements listing for Assessment Stage
-- Drag and Drop Functionality
-  - Reordering sections
-  - Reordering data elements within the same section
-  - Drag and drop data element between sections
-- Validations applied
-  - On Excel file while editing
-  - Web Validations when saving changes
-- Persist changes after reordering sections/data elements (save to dhis2 instance)
-- Program Rules building automation (program rules related to scoring processes on HNQIS2 Programs)
+### ***Features (TBC/TBD)***
+- Editing of any DHIS2 program (no just HNQIS)
+- display of associated program rules (no editing)
 
-### ***Bug Fixes***
-- N/A
+## v1.3.0
+> Release date: ***TBA***
 
-### ***Download***
-[Program Config App v1.0.0](#)
+### ***Key Features***
+- Program export - JSON format, including core HNQIS2 metadata.
+- In-app data element management (DHIS2 + HNQIS2 metadata).
+- In-app data stage section management.
 
-
-## v1.1.0
-> Release date: February 17th, 2022
-
-### ***Features***
-
-- Excel template download filled with current assesment’s data
-- Import Excel template and display new content/values
-- Improved error display for validations and processing
-  -  A new section will appear detailing the errors that caused the "Process ended with errors message"
-- Added a validation in both the Excel Template and the Config App for the Form Names length (Minimum of 2 and Maximum of 220 charaters).
-- Added a [C] to the end of the Form Names when a question is critical, this is used to identify which questions are configured as such when the users are working with the checklists.
+### ***Detailed Features***
+- in-app section management: creation, editing, removing of program sections (WIP)
+- In-app data element management (DHIS2 core attributes & HNQIS2 attributes): Creation, editing, adding existing ones, removal of data elements from program (WIP)
+- Programs JSON file export functionality: Uses core export api, but removes sharing, and adds legends into a single JSON file. This allows to import a HNQIS program into any DHIS2 server.
+- Upgraded UI to Material Design
+- The PROGRAM_TYPE attribute is now assigned dynamically based on servers configuration
+- Added action notifications to improve UX
+- New validations included:
+  - Feedback Order gaps
+  - Duplicated Feedback Orders
 
 ### ***Bug Fixes***
-- N/A
+- Removed [C] from critical questions form name when downloading templates
+- Fixed Legends assignment when downloading Excel templates and updating programs
 
 ### ***Download***
-[Program Config App v1.1.0](#)
+Program Config App v1.3.0 _(Coming Soon)_
 
 ## v1.2.0
 > Release date: February 21st, 2022
@@ -71,28 +62,49 @@
 ### ***Download***
 [Program Config App v1.2.1](#)
 
-## v1.3.0
-> Release date: ***TBA***
+
+
+
+## v1.1.0
+> Release date: February 17th, 2022
 
 ### ***Features***
-- Upgraded UI to Material Design
-- The PROGRAM_TYPE attribute is now assigned dynamically based on servers configuration
-- New validations included:
-  - Feedback Order gaps
-  - Duplicated Feedback Orders
-- Added action notifications to improve UX
-- Programs JSON file export functionality (ready to be imported in any server, includes basic HNQIS2 metadata)
-- In-app data element editor (DHIS2 + HNQIS2 fields)
-- Existing data elements can now be added to program sections (WIP)
-- Data elements can now be created and added to program sections (WIP)
-- Option for removing data elements from program (WIP)
-- Implemented in-app section editing (WIP)
-- Option for adding new sections (WIP)
-- Option for removing program sections (WIP)
+
+- Excel template download filled with current assesment’s data
+- Import Excel template and display new content/values
+- Improved error display for validations and processing
+  -  A new section will appear detailing the errors that caused the "Process ended with errors message"
+- Added a validation in both the Excel Template and the Config App for the Form Names length (Minimum of 2 and Maximum of 220 charaters).
+- Added a [C] to the end of the Form Names when a question is critical, this is used to identify which questions are configured as such when the users are working with the checklists.
 
 ### ***Bug Fixes***
-- Removed [C] from critical questions form name when downloading templates
-- Fixed Legends assignment when downloading Excel templates and updating programs
+- N/A
 
 ### ***Download***
-Program Config App v1.3.0 _(Coming Soon)_
+[Program Config App v1.1.0](#)
+
+
+
+## v1.0.0
+> Release date  *January 12th, 2022* 
+
+### ***Features***
+- Home screen as a Program listing (HNQIS Programs only) 
+- Program Stage Listing for selected program 
+- Section/Data Elements listing for Assessment Stage
+- Drag and Drop Functionality
+  - Reordering sections
+  - Reordering data elements within the same section
+  - Drag and drop data element between sections
+- Validations applied
+  - On Excel file while editing
+  - Web Validations when saving changes
+- Persist changes after reordering sections/data elements (save to dhis2 instance)
+- Program Rules building automation (program rules related to scoring processes on HNQIS2 Programs)
+
+### ***Bug Fixes***
+- N/A
+
+### ***Download***
+[Program Config App v1.0.0](#)
+
