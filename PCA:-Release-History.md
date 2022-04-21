@@ -1,4 +1,4 @@
-# PCA Version History (Fernando)
+# Program Config App Version History
 
 ## v1.0.0
 > Release date  *January 12th, 2022* 
@@ -17,7 +17,7 @@
 - Persist changes after reordering sections/data elements (save to dhis2 instance)
 - Program Rules building automation (program rules related to scoring processes on HNQIS2 Programs)
 
-### ***Bug Fixing***
+### ***Bug Fixes***
 - N/A
 
 ### ***Download***
@@ -36,7 +36,7 @@
 - Added a validation in both the Excel Template and the Config App for the Form Names length (Minimum of 2 and Maximum of 220 charaters).
 - Added a [C] to the end of the Form Names when a question is critical, this is used to identify which questions are configured as such when the users are working with the checklists.
 
-### ***Bug Fixing***
+### ***Bug Fixes***
 - N/A
 
 ### ***Download***
@@ -52,7 +52,7 @@
 - New progress indicators are displayed when Setting Up program
 
 
-### ***Bug Fixing***
+### ***Bug Fixes***
 - Fixed an issue with the program rules that caused errors when creating an Action Plan event in the HNQIS2 programs
 - The download template now downloads only 1 copy of the excel file
 - Parent names now are updated correctly when reordering questions/sections in the Program Config App
@@ -64,7 +64,7 @@
 ## v1.2.1 (PATCH)
 > Release date: April 18th, 2022
 
-### ***Bug Fixing***
+### ***Bug Fixes***
 - Minor fixes while downloading Excel templates. `(Disabled paging option on API request)`
 - Fixed Create New Program UI.
 
@@ -90,7 +90,7 @@
 - Option for adding new sections (WIP)
 - Option for removing program sections (WIP)
 
-### ***Bug Fixing***
+### ***Bug Fixes***
 - Removed [C] from critical questions form name when downloading templates
 - Fixed Legends assignment when downloading Excel templates and updating programs
 
