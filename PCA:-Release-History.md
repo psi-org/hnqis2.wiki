@@ -4,10 +4,11 @@
 > Release date: ***TBA*** (estimated early June)
 
 ### ***Features (TBC/TBD)***
-- Editing of any DHIS2 program (no just HNQIS)
+- Editing of any DHIS2 programs (tracker or events) - no just HNQIS
 - display of associated program rules (no editing)
 - Import and convert HNQIS 1.6 list
-- Generate Prg Indicators and AO for Android Local Analytics
+- Local Analytics: Generate Prg Indicators and AO for Android Local Analytics
+- Global Analytics: Predictors? Prg Indicators? Datasets?
 
 ## v1.3.0
 > Release date: ***TBA*** (estimated early May)
