@@ -33,6 +33,19 @@
 ### ***Download***
 Program Config App v1.3.0 _(Coming Soon)_
 
+
+## v1.2.1 (PATCH)
+> Release date: April 18th, 2022
+
+### ***Bug Fixes***
+- Minor fixes while downloading Excel templates. `(Disabled paging option on API request)`
+- Fixed Create New Program UI.
+
+### ***Download***
+[Program Config App v1.2.1](#)
+
+
+
 ## v1.2.0
 > Release date: February 21st, 2022
 
@@ -51,18 +64,6 @@ Program Config App v1.3.0 _(Coming Soon)_
 
 ### ***Download***
 [Program Config App v1.2.0](#)
-
-## v1.2.1 (PATCH)
-> Release date: April 18th, 2022
-
-### ***Bug Fixes***
-- Minor fixes while downloading Excel templates. `(Disabled paging option on API request)`
-- Fixed Create New Program UI.
-
-### ***Download***
-[Program Config App v1.2.1](#)
-
-
 
 
 ## v1.1.0
