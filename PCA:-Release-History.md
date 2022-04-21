@@ -1,14 +1,14 @@
 # Program Config App Version History
 
 ## v1.4.0
-> Release date: ***TBA***
+> Release date: ***TBA*** (estimated early June)
 
 ### ***Features (TBC/TBD)***
 - Editing of any DHIS2 program (no just HNQIS)
 - display of associated program rules (no editing)
 
 ## v1.3.0
-> Release date: ***TBA***
+> Release date: ***TBA*** (estimated early May)
 
 ### ***Key Features***
 - Program export - JSON format, including core HNQIS2 metadata.
