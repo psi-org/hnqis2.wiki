@@ -1,6 +1,6 @@
 # Program Config App Version History
 
-## v1.4.0
+## v1.4.0, 1.5.X...
 > Release date: ***TBA*** (estimated early June)
 
 ### ***Features (TBC/TBD)***
