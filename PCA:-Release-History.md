@@ -9,6 +9,7 @@
 - Import and convert HNQIS 1.6 list
 - Local Analytics: Generate Prg Indicators and AO for Android Local Analytics
 - Global Analytics: Predictors? Prg Indicators? Datasets?
+- Matomo analytcis
 
 ## v1.3.0
 > Release date: ***TBA*** (estimated early May)
