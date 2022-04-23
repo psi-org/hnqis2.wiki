@@ -1,4 +1,4 @@
-# Android "Actions" (Mauricio) **Eliminar**
+
 ## <a name="top" > Content </a>
 
 In the User manual section you will find: 
