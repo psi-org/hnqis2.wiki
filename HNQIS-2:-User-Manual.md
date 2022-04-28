@@ -1,4 +1,3 @@
-
 ## <a name="top" > Content </a>
 
 In the User manual section you will find: 
@@ -86,6 +85,34 @@ Here you can find a detailed guide about adding a new assessment on the hnqis2 a
 
 <a href="#top"> Go to the top </a>
 
-# Local Analytics (Jonathan)
+# Local Analytics
+
+## Home
+
+## Analytics Page
+
+* Sections: visualization groups, visualization pane 
+
+## Visualization groups
+
+* Missing screenshot
+
+## Visualization pane
+
+### Chart Options
+
+* View as Table
+* Period Filter
+* OrgUnit Filter
+
+### Table Options
+
+* View as Bar
+* View as Line
+* View as Value
+* Period Filter
+* OrgUnit Filter
+
+
 From 2.5 versions
 Link to setup (HNQIS2 analytics chapter)
