@@ -91,19 +91,19 @@ Here you can find a detailed guide about adding a new assessment on the hnqis2 a
 
 Going back to the home when you find the list of programs, you also will find at the bottom a button to display the analytics page.
 
-`H2 Analytics - Home`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Home.png" alt="H2 Analytics - Home" width="180px" height= "380px">
 
 ## Analytics Page
 
 On the analytics page, it is possible to find the different groups of visualization at the top and below this the visualization section
 
-`H2 Analytics - Analytics Page`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Analytics%20Page.png" alt="H2 Analytics - Analytics Page" width="180px" height= "380px">
 
 ### Chart Options
 
 When the three dots at the upper right side of a chart is clicked a menu will be displayed showing three options:
 
-`H2 Analytics - Chart Options`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Chart%20Options.png" alt="H2 Analytics - Chart Options" width="180px" height= "380px">
 
 * View as Table: this option converts the chart into a table showing the same data.
 
