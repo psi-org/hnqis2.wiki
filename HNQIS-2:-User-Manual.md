@@ -93,11 +93,15 @@ Going back to the home when you find the list of programs, you also will find at
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Home.png" alt="Analytics - Home" width="200px" height= "380px">
 
+<a href="#top"> Go to the top </a>
+
 ## Analytics Page
 
 On the analytics page, it is possible to find the different groups of visualization at the top and below this the visualization section
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Analytics%20Page.png" alt="Analytics Page" width="200px" height= "380px">
+
+<a href="#top"> Go to the top </a>
 
 ### Chart Options
 
@@ -116,6 +120,8 @@ When the three dots at the upper right side of a chart is clicked a menu will be
 * OrgUnit Filter: this option allows to filter the chart by an specific organization unit.
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Chart%20Options%20-%20OrgUnit%20Filter.png" alt="Chart Options - OrgUnit Filter" width="200px" height= "380px">
+
+<a href="#top"> Go to the top </a>
 
 ### Table Options
 
@@ -143,6 +149,7 @@ When the three dots at the upper right side of a table is clicked a menu will be
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Table%20Options%20-%20OrgUnit%20Filter.png" alt="Table Options - OrgUnit Filter" width="200px" height= "380px">
 
+<a href="#top"> Go to the top </a>
 
 From 2.5 versions
 Link to setup (HNQIS2 analytics chapter)
