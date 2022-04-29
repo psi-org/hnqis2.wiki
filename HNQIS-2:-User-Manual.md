@@ -89,21 +89,33 @@ Here you can find a detailed guide about adding a new assessment on the hnqis2 a
 
 ## Home
 
+Going back to the home when you find the list of programs, you also will find at the bottom a button to display the analytics page.
+
+`H2 Analytics - Home`
+
 ## Analytics Page
 
-* Sections: visualization groups, visualization pane 
+On the analytics page, it is possible to find the different groups of visualization at the top and below this the visualization section
 
-## Visualization groups
-
-* Missing screenshot
-
-## Visualization pane
+`H2 Analytics - Analytics Page`
 
 ### Chart Options
 
-* View as Table
-* Period Filter
-* OrgUnit Filter
+When the three dots at the upper right side of a chart is clicked a menu will be displayed showing three options:
+
+`H2 Analytics - Chart Options`
+
+* View as Table: this option convert the chart into a table showing the same data.
+
+`H2 Analytics - Chart Options - View as Table`
+
+* Period Filter: 
+
+`H2 Analytics - Chart Options - Period Filter`
+
+* OrgUnit Filter:
+
+`H2 Analytics - Chart Options - OrgUnit Filter`
 
 ### Table Options
 
