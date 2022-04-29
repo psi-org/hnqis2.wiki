@@ -91,57 +91,57 @@ Here you can find a detailed guide about adding a new assessment on the hnqis2 a
 
 Going back to the home when you find the list of programs, you also will find at the bottom a button to display the analytics page.
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Home.png" alt="H2 Analytics - Home" width="180px" height= "380px">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Home.png" alt="Analytics - Home" width="200px" height= "380px">
 
 ## Analytics Page
 
 On the analytics page, it is possible to find the different groups of visualization at the top and below this the visualization section
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Analytics%20Page.png" alt="H2 Analytics - Analytics Page" width="180px" height= "380px">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Analytics%20Page.png" alt="Analytics Page" width="200px" height= "380px">
 
 ### Chart Options
 
 When the three dots at the upper right side of a chart is clicked a menu will be displayed showing three options:
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Chart%20Options.png" alt="H2 Analytics - Chart Options" width="180px" height= "380px">
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Chart%20Options.png" alt="Chart Options" width="200px" height= "380px">
 
 * View as Table: this option converts the chart into a table showing the same data.
 
-`H2 Analytics - Chart Options - View as Table`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Chart%20Options%20-%20View%20as%20Table.png" alt="Chart Options - View as Table" width="200px" height= "380px">
 
 * Period Filter: this option allows to filter the chart by an specific period (daily, weekly, monthly, yearly, and other).
 
-`H2 Analytics - Chart Options - Period Filter`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Chart%20Options%20-%20Period%20Filter.png" alt="Chart Options - Period Filter" width="200px" height= "380px">
 
 * OrgUnit Filter: this option allows to filter the chart by an specific organization unit.
 
-`H2 Analytics - Chart Options - OrgUnit Filter`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Chart%20Options%20-%20OrgUnit%20Filter.png" alt="Chart Options - OrgUnit Filter" width="200px" height= "380px">
 
 ### Table Options
 
 When the three dots at the upper right side of a table is clicked a menu will be displayed showing five options:
 
-`H2 Analytics - Table Options`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Table%20Options.png" alt="Table Options" width="200px" height= "380px">
 
 * View as Bar: this option converts the table into a bar chart showing the same data.
 
-`H2 Analytics - Table Options - View as Bar`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Table%20Options%20-%20View%20as%20Bar.png" alt="Table Options - View as Bar" width="200px" height= "380px">
 
 * View as Line: this option converts the table into a line chart showing the same data.
 
-`H2 Analytics - Table Options - View as Line`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Table%20Options%20-%20View%20as%20Line.png" alt="Table Options - View as Line" width="200px" height= "380px">
 
 * View as Value: this option converts the table into a bullets chart showing the same data.
 
-`H2 Analytics - Table Options - View as Value`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Table%20Options%20-%20View%20as%20Value.png" alt="Table Options - View as Value" width="200px" height= "380px">
 
 * Period Filter: this option allows to filter the chart by an specific period (daily, weekly, monthly, yearly, and other).
 
-`H2 Analytics - Table Options - Period Filter`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Table%20Options%20-%20Period%20Filter.png" alt="Table Options - Period Filter" width="200px" height= "380px">
 
 * OrgUnit Filter: this option allows to filter the chart by an specific organization unit.
 
-`H2 Analytics - Table Options - OrgUnit Filter`
+<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/H2%20Analytics%20-%20Table%20Options%20-%20OrgUnit%20Filter.png" alt="Table Options - OrgUnit Filter" width="200px" height= "380px">
 
 
 From 2.5 versions
