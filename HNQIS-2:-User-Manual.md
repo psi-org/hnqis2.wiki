@@ -105,25 +105,43 @@ When the three dots at the upper right side of a chart is clicked a menu will be
 
 `H2 Analytics - Chart Options`
 
-* View as Table: this option convert the chart into a table showing the same data.
+* View as Table: this option converts the chart into a table showing the same data.
 
 `H2 Analytics - Chart Options - View as Table`
 
-* Period Filter: 
+* Period Filter: this option allows to filter the chart by an specific period (daily, weekly, monthly, yearly, and other).
 
 `H2 Analytics - Chart Options - Period Filter`
 
-* OrgUnit Filter:
+* OrgUnit Filter: this option allows to filter the chart by an specific organization unit.
 
 `H2 Analytics - Chart Options - OrgUnit Filter`
 
 ### Table Options
 
-* View as Bar
-* View as Line
-* View as Value
-* Period Filter
-* OrgUnit Filter
+When the three dots at the upper right side of a table is clicked a menu will be displayed showing five options:
+
+`H2 Analytics - Table Options`
+
+* View as Bar: this option converts the table into a bar chart showing the same data.
+
+`H2 Analytics - Table Options - View as Bar`
+
+* View as Line: this option converts the table into a line chart showing the same data.
+
+`H2 Analytics - Table Options - View as Line`
+
+* View as Value: this option converts the table into a bullets chart showing the same data.
+
+`H2 Analytics - Table Options - View as Value`
+
+* Period Filter: this option allows to filter the chart by an specific period (daily, weekly, monthly, yearly, and other).
+
+`H2 Analytics - Table Options - Period Filter`
+
+* OrgUnit Filter: this option allows to filter the chart by an specific organization unit.
+
+`H2 Analytics - Table Options - OrgUnit Filter`
 
 
 From 2.5 versions
