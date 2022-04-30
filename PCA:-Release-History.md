@@ -33,7 +33,7 @@
 ### ***Bug Fixes***
 - Removed [C] from critical questions form name when downloading templates
 - Fixed Legends assignment when downloading Excel templates and updating programs
-
+- Fixed a bug where the Health Area in the Excel Template Instructions Tab was always assigned to *Family Planning* instead of the real Health Area of the program.
 ### ***Download***
 Program Config App v1.3.0 _(Coming Soon)_
 
