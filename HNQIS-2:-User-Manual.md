@@ -73,7 +73,7 @@ Here you can find a detailed guide about adding a new assessment on the hnqis2 a
 
 <a href="#top"> Go to the top </a>
 
-## <a name="Feedback"> Review feedback </a> 
+## <a name="Feedback"> Feedback Tab ( Only available on Android Fork ) </a> 
 
 * User will be able to visualize the assessment feedback by clicking on the three dots of the right top screen and then select feedback.
 
