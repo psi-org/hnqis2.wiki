@@ -40,15 +40,15 @@ When the user select this option will be allow to:
 * Delete the local data
 * Restore the app data and local configuration.
 
-For more information about this features you can visit [this]() page.
+For more information about this features you can visit [this](https://docs.dhis2.org/en/use/android-app/settings.html) page.
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/setting.jpeg" alt="Fork Login" width="300" height= "568">
 
 <a href="#top"> Go to the top </a>
 
-## <a name="Create"> Create Assessment </a>
+## <a name="Create"> Creating an assessment on the DHIS2 Android App </a>
   
-Here you can find a detailed guide about adding a new assessment on the hnqis2 app.
+Here you can find a detailed guide about adding a new assessment on the DHIS2 Android app by following the next steps users won´t have any trouble adding their HNQIS2 or RDQA registers.
 
 * When the user select one program he will be able to see a another list of enrollments. 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/searching%20assessment.jpeg" alt="Fork Login" width="300" height= "568">
