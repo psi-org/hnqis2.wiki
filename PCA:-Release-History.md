@@ -12,30 +12,30 @@
 - Matomo analytcis
 
 ## v1.3.0
-> Release date: ***TBA*** (estimated early May)
+> Release date: May 10th, 2022
 
 ### ***Key Features***
 - Program export - JSON format, including core HNQIS2 metadata.
-- In-app data element management (DHIS2 + HNQIS2 metadata).
-- In-app data stage section management.
+- In-app Data Element management (DHIS2 + HNQIS2 metadata).
+- In-app Program Stage Section management.
 
 ### ***Detailed Features***
-- in-app section management: creation, editing, removing of program sections (WIP)
-- In-app data element management (DHIS2 core attributes & HNQIS2 attributes): Creation, editing, adding existing ones, removal of data elements from program (WIP)
-- Programs JSON file export functionality: Uses core export api, but removes sharing, and adds legends into a single JSON file. This allows to import a HNQIS program into any DHIS2 server.
-- Upgraded UI to Material Design
-- The PROGRAM_TYPE attribute is now assigned dynamically based on servers configuration
-- Added action notifications to improve UX
+- In-app section management: creation, editing, removing of program sections.
+- In-app data element management (DHIS2 core attributes & HNQIS2 attributes): Creation, editing, adding existing ones, removal of Data Elements from Program.
+- Programs JSON file export functionality: Uses core export api, but removes sharings, and adds Legends into a single JSON file. This allows to import a HNQIS program into any DHIS2 server.
+- Upgraded UI to Material Design.
+- The PROGRAM_TYPE attribute is now assigned dynamically based on servers configurations.
+- Added action notifications to improve UX.
 - New validations included:
-  - Feedback Order gaps
-  - Duplicated Feedback Orders
+  - Feedback Order gaps.
+  - Duplicated Feedback Orders.
 
 ### ***Bug Fixes***
-- Removed [C] from critical questions form name when downloading templates
+- Removed [C] from critical questions Form Names when downloading templates.
 - Fixed Legends assignment when downloading Excel templates and updating programs
-- Fixed a bug where the Health Area in the Excel Template Instructions Tab was always assigned to *Family Planning* instead of the real Health Area of the program.
+- Fixed a bug where the Health Area in the Excel Template Instructions Tab was always assigned to *Family Planning* instead of the real Health Area of the Program.
 ### ***Download***
-Program Config App v1.3.0 _(Coming Soon)_
+[Program Config App v1.3.0](#)
 
 
 ## v1.2.1 (PATCH)
