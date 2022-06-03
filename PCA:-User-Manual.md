@@ -35,6 +35,12 @@ The user manual documents the functionality available on this app.
 ### Edit Program
 Feature not implemented yet.
 
+### Sharing Settings
+Feature not implemented yet.
+
+### Org Unit Assign
+Feature not implemented yet.
+
 ### Export JSON Metadata (from v1.3.0)
 Allows you to export in a single Json file any listed program. It downloads every necessary metadata for the program to be imported into another DHIS2 server (even if the server doesn't have HNQIS2 base metadata). To download the program's metadata click on the "Export JSON Metadata" option in the program menu.
 
