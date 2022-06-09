@@ -53,8 +53,18 @@ After selecting this option a "Sharing Settings" Dialog box will appear.<br/>
 ![image](https://user-images.githubusercontent.com/2901204/172942042-88faa480-3b06-40c4-823c-38c64d612677.png)
 <br/>Please Note: Unlike DHIS2, here user need to click 'Apply' to save all the changes that were made.
 
-### Org Unit Assign
-Feature not implemented yet.
+### Org Unit Assignment
+Users can assign organisation units to the program thru this interface. To assign organisation units, click on the "Assign Organisation Units" option in program menu.<br/>
+![organisation_unit assignment](https://user-images.githubusercontent.com/2901204/172945004-5358d83f-6bdf-4d44-9c35-ccee6719091d.png)
+<br/>
+After selecting this option a "Organisation Unit Assignment" Dialog box will appear.<br/>
+![org_unit_dialog_box_label](https://user-images.githubusercontent.com/2901204/172945197-c9e27ebd-4970-4e10-b1fb-ca1f3361ea66.png)
+<br/>
+1. Organisation Unit Search: User can search for the desired organisation units by display name and the result will be populated in Organisation Unit Tree (2).
+2. Organisation Unit Tree: This pane will display the organisation unit tree to which the user has got the access. User can select the checkbox corresponding to the organisation unit to assign program to the organisation unit. 
+3. Select & Deselect Organisation Units: User can select/deselect organisation units based on the org unit level or org unit group.
+4. Same as 3
+5. Actions: Once the user has made the desire changes, they can apply those assignment by clicking 'Apply' button.
 
 ### Export JSON Metadata (from v1.3.0)
 Allows you to export in a single Json file any listed program. It downloads every necessary metadata for the program to be imported into another DHIS2 server (even if the server doesn't have HNQIS2 base metadata). To download the program's metadata click on the "Export JSON Metadata" option in the program menu.
