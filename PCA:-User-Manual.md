@@ -36,7 +36,22 @@ The user manual documents the functionality available on this app.
 Feature not implemented yet.
 
 ### Sharing Settings
-Feature not implemented yet.
+This interface allow users to define users and user groups access privilege related to the program. If the user has got required permission to update the program, then user will be able to update the sharing settings associated with the program. 
+To update the program sharing settings, click on the "Sharing Settings" option in program menu.
+![sharing_settings_option_menu](https://user-images.githubusercontent.com/2901204/172939258-6c30478a-4c72-462d-b574-c5a41c442874.png)
+
+After selecting this option a "Sharing Settings" Dialog box will appear.<br/>
+![sharing_settings_dialog_labeled](https://user-images.githubusercontent.com/2901204/172939323-f62ae601-67c7-469d-ab81-2759f19f02ef.png)
+1. Program Information: This section will show the Program Name selected.
+2. Creator's Information: This section shows the name of the user who created this program.
+3. Access privilege: This section will list users and user groups who have access to this program. It also shows corresponding permission each user have. 
+4. Permission Action: This section shows the permission each users have and allow users to change them. The permission icon when clicked will show another option menu where user can select users permission they want to assign to the corresponding user. Whereas, the delete icon when clicked will remove users permission from that program.<br/>
+![image](https://user-images.githubusercontent.com/2901204/172940297-b4064609-3c31-4015-bf88-7df97886d486.png)
+5. Add users and user groups: If the user needs to add new user / user group. Then user can start entering the name. The System will start auto suggesting the users / user groups. User also need to select the permission they want to provide this user/ user group and then at the end, need to click 'Assign' to assign them the access.
+6. Overwrite Existing Behavior: If this checkbox is selected, the system will remove all the other permission and replace them with the selected users/ usergroups and their corresponding permissions. Whereas, if it is not selected, the users/usergroups will be appended with the existing list.
+7. Apply the settings: User can either apply this sharing settings, just to the Program Level, or Program and Program Stages or Program, Program Stages and Data Elements level. User can select the required level by selecting the dropdown arrow in the button.<br/>
+![image](https://user-images.githubusercontent.com/2901204/172942042-88faa480-3b06-40c4-823c-38c64d612677.png)
+<br/>Please Note: Unlike DHIS2, here user need to click 'Apply' to save all the changes that were made.
 
 ### Org Unit Assign
 Feature not implemented yet.
