@@ -13,7 +13,7 @@ The Program Config App allows users to create, update and delete HNQIS programs 
 The user manual documents the functionality available on this app. 
 # <a name="Navi"> Navigating through the app </a>
 
-
+<img src="./pcaUserManualMedia/1655145478903.png">
 
 # <a name="HS"> Home Screen  </a>
 
