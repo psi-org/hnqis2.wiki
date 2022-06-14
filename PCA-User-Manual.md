@@ -1,8 +1,3 @@
-<style>
-     .img-title{ margin-bottom: 1em; font-style: italic; width: 1280px; text-align: center; }
-     img{ margin-top: 1em; min-width: 1280px; }
-</style>
-
 # Table of content
 * <a href="#About"> About</a>
 * <a href="#Navi"> Navigating through the app </a>
@@ -43,38 +38,55 @@ The user manual documents the functionalities available on this app.
 
 The main screen of the ***Program Config App*** allows users to execute different actions over the programs to which they have access to, as well as the opportunity to start with new Programs in two categories: standard **Tracker** programs or **HNQIS 2.0 checklist** programs.
 
-<img src="./media/pca-programs-overview.png">
-<p class='img-title'>Programs listing screen (Home screen)</p>
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Programs listing screen (Home screen)</p>
+
+## Navigation bar
 
 At the top of the screen a **Navigation bar** is displayed with three main components: the *Navigation breadcrumbs*, *Add program* button and the *Settings menu*.
 
-<img src="./media/pca-programs-overview-navigation-bar.png">
-<p class='img-title'>Navigation bar in the Home screen</p>
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-navigation-bar.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Navigation bar in the Home screen</p>
 
-The **Navigation breadcrumbs** displays the route or trail to the current view/page and allows to navigate back to previous pages. (while in the Home screen only the "Home" breadcrumb is displayed)  
+### **Navigation breadcrumbs**
+This section displays the route (or trail) to the current view/page and allows to navigate back to previous pages. (while in the Home screen only the "Home" breadcrumb is displayed)  
 
-The **Add Program** button allows the user to create a new Program in the current DHIS2 instance.
+### **Add Program button**
+This feature allows the user to create new Programs in the current DHIS2 instance. Both Tracker and HNQIS 2.0 programs can be configured by selecting the Program Type in the New Program Form displayed in a pop-up window.
 
-Under the **Settings Menu** users can find the following actions:
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">New Program Form displayed in a pop-up window after clicking the Add Program button</p>
+
+If the Program Type is selected as *Tracker Program*, the *Tracked Entity Type* dropdown will be enabled and a new set of fields will appear, including the *Category Combination* and *Program Tracked Entity Attributes*.
+
+...
+
+If the Program Type is selected as *HNQIS 2.0*, a new set of fields...
+
+### **Settings Menu** 
+Within this menu users can find the following options:
 
 - *About PCA*: displays a pop-up window with relevant information about the application and the DHIS2 server where the app is being used.
   
 - *HNQIS 2.0 Status*: as the app can be used to configure HNQIS2 checklists, this pop-up window shows the installed version of [*HNQIS2 Metadata Package*](). If the package has not being installed, is out of date or is corrupt (missing essential elements), the user will be able to install  it from here.
   > NOTE: Special authorities are required for installing this metadata package.  
 
-<img src="./media/pca-programs-overview-about-pca.png">
-<p class='img-title'>About PCA pop-up window displaying the current server and metadata status</p>
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-about-pca.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">About PCA pop-up window displaying the current server and metadata status</p>
 
-<img src="./media/pca-programs-overview-about-hnqis.png">
-<p class='img-title'>HNQIS 2.0 Status pop-up window displaying the current HNQIS2 Metadata status</p>
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-about-hnqis.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">HNQIS 2.0 Status pop-up window displaying the current HNQIS2 Metadata status</p>
 
 ## Program Listing
 A list of all the programs to which the user has access to are displayed in alphabetic order. The list has a pagination functionality that allows the user to navigate between the results pages and also change the page size in order to see more or less results per page. 
 
-<img src="./media/pca-programs-overview-pagination.png">
-<p class='img-title'>PCA pagination controls</p>
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-pagination.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">PCA pagination controls</p>
 
-Every Program has a three-dot menu on the far right that contains five menu options:
+Every Program has a three-dot menu on the far right that contains five menu options: *Edit Program*, *Sharing Settings*, *Assign Organisation Units*, *Export JSON Metadata* and *Delete Program*.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-three-dot.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Three-dot Menu displaying all the options for each program</p>
 
 ### **Edit Program**  
   Displays a form pre-filled with the selected program properties such as name, short name, icon and others. These properties can be edited (or removed where applies) and saved into the server.
@@ -94,23 +106,19 @@ Every Program has a three-dot menu on the far right that contains five menu opti
   
 ### **Delete Program** [*WIP*]
 
-<img src="./media/pca-programs-overview-three-dot.png">
-<p class='img-title'>Three-dot Menu displaying all the options for each program</p>
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Programs%20menu.png">
+<img style="margin-top: 1em; min-width: 100%;" src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Programs%20menu.png">
 
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20in%20menu.png">
+<img style="margin-top: 1em; min-width: 100%;" src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20in%20menu.png">
 
 After selecting the option a small window will appear for generating the necessary file:
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20file%20generation.png">
+<img style="margin-top: 1em; min-width: 100%;" src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20file%20generation.png">
 
 When the process is done you'll be notified. You'll be able to download your file by clicking "Download Now" or cancel the process by clicking "Close".
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Download%20ready.png">
+<img style="margin-top: 1em; min-width: 100%;" src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Download%20ready.png">
 
 After clicking "Download Now", the file will be downloaded using your browser as ***\<your program name\>*.json**.
 
@@ -129,7 +137,7 @@ Feature not implemented yet.
 
 The program stages listing has the same layout of the programs listing, the main difference is that the stages display a program stage sections count on the far right.
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Program%20stages.png" width="720" height="240">
+<img style="margin-top: 1em; min-width: 100%;" src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Program%20stages.png" width="720" height="240">
 
 
 You may also notice that in the PCA menu bar the name of the program appears after **Home**, this is the *Navigation Bar*. You can click on **Home** to return to the programs listing, and it can help you identify which part of the app you're currently in.
@@ -148,7 +156,7 @@ After you're familiar with the layout yo can proceed to the Assessment stage of 
 
 # <a name="PSV"> Program Stage View </a>
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/assessment%20stages.jpeg" width="720" height="240">
+<img style="margin-top: 1em; min-width: 100%;" src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/assessment%20stages.jpeg" width="720" height="240">
 
 ## Assesment's sections
 * The big red rectangle of the image above displays the sections for the previously selected program stage in the order that are going to be displayed when the program is running.
