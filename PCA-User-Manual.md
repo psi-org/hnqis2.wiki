@@ -57,10 +57,23 @@ This feature allows the user to create new Programs in the current DHIS2 instanc
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form.png">
 <p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">New Program Form displayed in a pop-up window after clicking the Add Program button</p>
 
+The required fields in this form are:
+- **Program Type**: Currently the PCA supports the creation of *Tracker Programs* and *HNQIS 2.0 Programs*.
+- **Program Data Element Prefix:** Used to avoid conflicts with the metadata generated automatically by the PCA. This prefix should be meaningful and related to the Program.
+- **Program Name:** Name assigned to the Program.
+- **Program Short Name:** Short version of the Program Name, sometimes created replacing words with acronyms.
+- **Tracked Entity Type:** The Tracked Entity Type that will be assigned to the Program. This field is disabled while creating HNQIS Programs.
+
+#### **Tracker Programs Creation**
+
 If the Program Type is selected as *Tracker Program*, the *Tracked Entity Type* dropdown will be enabled and a new set of fields will appear, including the *Category Combination* and *Program Tracked Entity Attributes*.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-tracker.png">
 <p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">New Program Form displaying additional fields for Tracker Programs</p>
+
+
+
+
 
 #### **Program Appearance Customization**
 Any Program also has the option to select an Icon and Color to identify it.
@@ -83,7 +96,20 @@ Icons can then be selected for the program. After selecting one of the options, 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-selected-icon.png">
 <p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Selected icon preview in the New Program Form</p>
 
-The color of the program can also be changed by clicking the *Select Color* button.
+The color of the program can also be changed by clicking the *Select Color* button. 
+
+After clicking the button, a color picker will appear where a color can be selected by clicking the desired color or dragging the color selection. The picker also supports color inputs by using HEX color codes.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-color-picker.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Program Color Picker feature</p>
+
+After selecting a color, it is automatically applied to the selected icon (only the color is displayed if there is not icon selected). The color can be removed bi blicking the red icon on the right of the *Select Color* button.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-color-icon-selected.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Color and Icon Selected</p>
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-color-selected.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Icon removed and Color Selected</p>
 
 If the Program Type is selected as *HNQIS 2.0*, a new set of fields...
 
