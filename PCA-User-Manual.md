@@ -1,73 +1,106 @@
+<style>
+     .img-title{ margin-bottom: 1em; font-style: italic; width: 1280px; text-align: center; }
+     img{ margin-top: 1em; min-width: 1280px; }
+</style>
+
 # Table of content
 * <a href="#About"> About</a>
 * <a href="#Navi"> Navigating through the app </a>
-* <a href="#HS"> Home Screen </a>
-* <a href="#PDV"> Program Details View </a> 
-* <a href="#PSV"> Program Stage View </a>
-
+  * <a href="#HS"> Home Screen </a>
+    * <a href="#">Program Listing</a>
+    * <a href="#">Creating a new program</a>
+    * <a href="#">Editing an existing program</a>
+    * <a href="#">Apply Sharing Settings</a>
+    * <a href="#">Assign Organisation Units</a>
+    * <a href="#">Export Program's Metadata as JSON</a>
+  * <a href="#PDV"> Program Details View </a> 
+    * <a href="#">Program Stages Listing</a> 
+    * <a href="#">Add new Program Stage (T)</a> 
+    * <a href="#">Edit a Program Stage (T)</a> 
+  * <a href="#PSV"> Program Stage Details View </a>
+    * <a href="#">Program Stage Sections</a> 
+    * <a href="#">Section Data Elements</a> 
+    * <a href="#">Sorting sections and data elements - Drag & Drop</a> 
+* <a href="#">HNQIS2 Program Elements (H2)</a>
+  * <a href="#">*Critical Step Calculations* Section</a> 
+  * <a href="#">*Scores* Section</a> 
+  * <a href="#">Metadata Validations</a> 
+  * <a href="#">Building HNQIS2 Program (Checklist Logic)</a> 
+  * <a href="#">Download Program's Template</a> 
+  * <a href="#">Import Program's Template</a> 
+> NOTE: 
+> - Chapters marked with (T) apply to Standard Tracker Programs only
+> - Chapters marked with (H2) apply to HNQIS2 programs only
 
 
 # <a name="About"> About </a>
-The Program Config App allows users to create, update and delete HNQIS programs from within a DHIS instance. As of April 2022, not all functions are available. This page is updated frequently.
+The Program Config App allows users to create, update and delete Tracker and HNQIS programs from within a DHIS2 instance. As of june 2022, not all functions are available. This page is updated frequently.
 
-The user manual documents the functionality available on this app. 
+The user manual documents the functionalities available on this app. 
 # <a name="Navi"> Navigating through the app </a>
-
-<img src="./pcaUserManualMedia/1655145478903.png">
 
 # <a name="HS"> Home Screen  </a>
 
-<img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Navigating%20through%20the%20app.jpeg" width="680" height="240">
+The main screen of the ***Program Config App*** allows users to execute different actions over the programs to which they have access to, as well as the opportunity to start with new Programs in two categories: standard **Tracker** programs or **HNQIS 2.0 checklist** programs.
 
+<img src="./media/pca-programs-overview.png">
+<p class='img-title'>Programs listing screen (Home screen)</p>
 
-* In the green rectangle user will find a control menu to navigate between pages also will be able to visualize the number of programs that are being displayed on the current page.
+At the top of the screen a **Navigation bar** is displayed with three main components: the *Navigation breadcrumbs*, *Add program* button and the *Settings menu*.
 
-* Orange rectangle al the right top is going to allow the user to add a new program directly from the app.
-* Blue rectangle is the "Home button" that allows the user to come back to this page from any other app stage.
+<img src="./media/pca-programs-overview-navigation-bar.png">
+<p class='img-title'>Navigation bar in the Home screen</p>
+
+The **Navigation breadcrumbs** displays the route or trail to the current view/page and allows to navigate back to previous pages. (while in the Home screen only the "Home" breadcrumb is displayed)  
+
+The **Add Program** button allows the user to create a new Program in the current DHIS2 instance.
+
+Under the **Settings Menu** users can find the following actions:
+
+- *About PCA*: displays a pop-up window with relevant information about the application and the DHIS2 server where the app is being used.
+  
+- *HNQIS 2.0 Status*: as the app can be used to configure HNQIS2 checklists, this pop-up window shows the installed version of [*HNQIS2 Metadata Package*](). If the package has not being installed, is out of date or is corrupt (missing essential elements), the user will be able to install  it from here.
+  > NOTE: Special authorities are required for installing this metadata package.  
+
+<img src="./media/pca-programs-overview-about-pca.png">
+<p class='img-title'>About PCA pop-up window displaying the current server and metadata status</p>
+
+<img src="./media/pca-programs-overview-about-hnqis.png">
+<p class='img-title'>HNQIS 2.0 Status pop-up window displaying the current HNQIS2 Metadata status</p>
 
 ## Program Listing
-* When the user enters to the Config Web App by default will see a program list of all the "HNQIS2" programs existing on DHIS as we can see in the big red rectangle of the image above.
+A list of all the programs to which the user has access to are displayed in alphabetic order. The list has a pagination functionality that allows the user to navigate between the results pages and also change the page size in order to see more or less results per page. 
 
-* Each program has a menu that contains three additional features: Edit Program, Export JSON Metadata and Delete Program. That menu can be opened by clicking on the three dots icon on the right of each program.
+<img src="./media/pca-programs-overview-pagination.png">
+<p class='img-title'>PCA pagination controls</p>
+
+Every Program has a three-dot menu on the far right that contains five menu options:
+
+### **Edit Program**  
+  Displays a form pre-filled with the selected program properties such as name, short name, icon and others. These properties can be edited (or removed where applies) and saved into the server.
+
+### **Sharing Settings**  
+  User (with enough authorities) is allowed to share the program with users and user groups, as well as revoke existing sharings. These settings can be applied in three levels (cascade mode):
+  - Program only
+  - Program and its program stages
+  - Program, program stages and its data elements
+  
+### **Assign Organisation Units**  
+  In the same way as the *sharing settings*, user can assign new organisation units to the program or remove the ones that no longer apply.
+
+### **Export JSON Metadata**  
+  User is allowed to export current configuration for the selected program by downloading a JSON file. The downloaded file contains the necessary structure for the program to be imported on any other DHIS2 server.
+  > NOTE: <u>Sharings settings</u> and <u>organisation units</u> **are not included** in the exported JSON file.
+  
+### **Delete Program** [*WIP*]
+
+<img src="./media/pca-programs-overview-three-dot.png">
+<p class='img-title'>Three-dot Menu displaying all the options for each program</p>
+
+<br/>
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Programs%20menu.png">
 
-### Edit Program
-Feature not implemented yet.
-
-### Sharing Settings
-This interface allow users to define users and user groups access privilege related to the program. If the user has got required permission to update the program, then user will be able to update the sharing settings associated with the program. 
-To update the program sharing settings, click on the "Sharing Settings" option in program menu.
-![sharing_settings_option_menu](https://user-images.githubusercontent.com/2901204/172939258-6c30478a-4c72-462d-b574-c5a41c442874.png)
-
-After selecting this option a "Sharing Settings" Dialog box will appear.<br/>
-![sharing_settings_dialog_labeled](https://user-images.githubusercontent.com/2901204/172939323-f62ae601-67c7-469d-ab81-2759f19f02ef.png)
-1. Program Information: This section will show the Program Name selected.
-2. Creator's Information: This section shows the name of the user who created this program.
-3. Access privilege: This section will list users and user groups who have access to this program. It also shows corresponding permission each user have. 
-4. Permission Action: This section shows the permission each users have and allow users to change them. The permission icon when clicked will show another option menu where user can select users permission they want to assign to the corresponding user. Whereas, the delete icon when clicked will remove users permission from that program.<br/>
-![image](https://user-images.githubusercontent.com/2901204/172940297-b4064609-3c31-4015-bf88-7df97886d486.png)
-5. Add users and user groups: If the user needs to add new user / user group. Then user can start entering the name. The System will start auto suggesting the users / user groups. User also need to select the permission they want to provide this user/ user group and then at the end, need to click 'Assign' to assign them the access.
-6. Overwrite Existing Behavior: If this checkbox is selected, the system will remove all the other permission and replace them with the selected users/ usergroups and their corresponding permissions. Whereas, if it is not selected, the users/usergroups will be appended with the existing list.
-7. Apply the settings: User can either apply this sharing settings, just to the Program Level, or Program and Program Stages or Program, Program Stages and Data Elements level. User can select the required level by selecting the dropdown arrow in the button.<br/>
-![image](https://user-images.githubusercontent.com/2901204/172942042-88faa480-3b06-40c4-823c-38c64d612677.png)
-<br/>Please Note: Unlike DHIS2, here user need to click 'Apply' to save all the changes that were made.
-
-### Org Unit Assignment
-Users can assign organisation units to the program thru this interface. To assign organisation units, click on the "Assign Organisation Units" option in program menu.<br/>
-![organisation_unit assignment](https://user-images.githubusercontent.com/2901204/172945004-5358d83f-6bdf-4d44-9c35-ccee6719091d.png)
-<br/>
-After selecting this option a "Organisation Unit Assignment" Dialog box will appear.<br/>
-![org_unit_dialog_box_label](https://user-images.githubusercontent.com/2901204/172945197-c9e27ebd-4970-4e10-b1fb-ca1f3361ea66.png)
-<br/>
-1. Organisation Unit Search: User can search for the desired organisation units by display name and the result will be populated in Organisation Unit Tree (2).
-2. Organisation Unit Tree: This pane will display the organisation unit tree to which the user has got the access. User can select the checkbox corresponding to the organisation unit to assign program to the organisation unit. 
-3. Select & Deselect Organisation Units: User can select/deselect organisation units based on the org unit level or org unit group.
-4. Same as 3
-5. Actions: Once the user has made the desire changes, they can apply those assignment by clicking 'Apply' button.
-
-### Export JSON Metadata (from v1.3.0)
-Allows you to export in a single Json file any listed program. It downloads every necessary metadata for the program to be imported into another DHIS2 server (even if the server doesn't have HNQIS2 base metadata). To download the program's metadata click on the "Export JSON Metadata" option in the program menu.
 
 <img src="https://raw.githubusercontent.com/psi-org/hnqis2/main/Images/Export%20in%20menu.png">
 
