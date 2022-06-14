@@ -31,7 +31,7 @@
 # <a name="About"> About </a>
 The Program Config App allows users to create, update and delete Tracker and HNQIS programs from within a DHIS2 instance. As of june 2022, not all functions are available. This page is updated frequently.
 
-The user manual documents the functionalities available on this app. 
+This User Manual documents the functionalities available on the app in the latest stable version: **v1.4.0**. 
 # <a name="Navi"> Navigating through the app </a>
 
 # <a name="HS"> Home Screen  </a>
@@ -43,7 +43,7 @@ The main screen of the ***Program Config App*** allows users to execute differen
 
 ## Navigation bar
 
-At the top of the screen a **Navigation bar** is displayed with three main components: the *Navigation breadcrumbs*, *Add program* button and the *Settings menu*.
+At the top of the screen a **Navigation bar** is displayed with three main components: the *Navigation breadcrumbs*, *Add Program* button and the *Settings menu*.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-navigation-bar.png">
 <p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Navigation bar in the Home screen</p>
@@ -59,7 +59,31 @@ This feature allows the user to create new Programs in the current DHIS2 instanc
 
 If the Program Type is selected as *Tracker Program*, the *Tracked Entity Type* dropdown will be enabled and a new set of fields will appear, including the *Category Combination* and *Program Tracked Entity Attributes*.
 
-...
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-tracker.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">New Program Form displaying additional fields for Tracker Programs</p>
+
+#### **Program Appearance Customization**
+Any Program also has the option to select an Icon and Color to identify it.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-icon-color.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Add Icon and Select Color buttons available for Tracker and HNQIS Programs</p>
+
+By clicking the *Add Icon* button a new pop-up window appears displaying all the icons available in the current DHIS2 server. 
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-icon-picker-all.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Icon Picker pop-up window displaying all the available icons in the server</p>
+
+Those icons can also be filtered by type: *All*, *Positive*, *Negative* and *Outline*. Those filters can also be combined with a name filter using the *Search bar* in the upper-right corner of the window.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-icon-picker-filtered.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Icon Picker displaying only Negative type icons related with "pills"</p>
+
+Icons can then be selected for the program. After selecting one of the options, the selected icon is highlighted and the *Select Icon* button is enabled. Clicking on it closes the pop-up window and displays a preview of the icon for the program. Icons can be changed by clicking the *Add Icon* button again or removed by clicking the red icon on the right of the *Add Icon* button.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-selected-icon.png">
+<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Selected icon preview in the New Program Form</p>
+
+The color of the program can also be changed by clicking the *Select Color* button.
 
 If the Program Type is selected as *HNQIS 2.0*, a new set of fields...
 
