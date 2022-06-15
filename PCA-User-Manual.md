@@ -36,17 +36,17 @@ This User Manual documents the functionalities available on the app in the lates
 
 # <a name="HS"> Home Screen  </a>
 
-The main screen of the ***Program Config App*** allows users to execute different actions over the programs to which they have access to, as well as the opportunity to start with new Programs in two categories: standard **Tracker** programs or **HNQIS 2.0 checklist** programs.
+The main screen of the ***Program Config App*** allows users to execute different actions over the programs to which they have access to, as well as the opportunity to create new Programs in two categories: standard **Tracker** programs or **HNQIS 2.0 checklist** programs.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Programs listing screen (Home screen)</p>
+<p style="margin-bottom: 1em;"><em>Programs listing screen (Home screen)</em></p>
 
 ## Navigation bar
 
 At the top of the screen a **Navigation bar** is displayed with three main components: the *Navigation breadcrumbs*, *Add Program* button and the *Settings menu*.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-navigation-bar.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Navigation bar in the Home screen</p>
+<p style="margin-bottom: 1em;"><em>Navigation bar in the Home screen</em></p>
 
 ### **Navigation breadcrumbs**
 This section displays the route (or trail) to the current view/page and allows to navigate back to previous pages. (while in the Home screen only the "Home" breadcrumb is displayed)  
@@ -55,63 +55,94 @@ This section displays the route (or trail) to the current view/page and allows t
 This feature allows the user to create new Programs in the current DHIS2 instance. Both Tracker and HNQIS 2.0 programs can be configured by selecting the Program Type in the New Program Form displayed in a pop-up window.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">New Program Form displayed in a pop-up window after clicking the Add Program button</p>
+<p style="margin-bottom: 1em;"><em>New Program Form displayed in a pop-up window after clicking the Add Program button</em></p>
 
 The required fields in this form are:
 - **Program Type**: Currently the PCA supports the creation of *Tracker Programs* and *HNQIS 2.0 Programs*.
-- **Program Data Element Prefix:** Used to avoid conflicts with the metadata generated automatically by the PCA. This prefix should be meaningful and related to the Program.
+- **Program Data Element Prefix:** Used to avoid conflicts with the metadata generated automatically by the PCA. This prefix should be meaningful and related to the Program, and also must be unique in the DHIS2 server.
 - **Program Name:** Name assigned to the Program.
 - **Program Short Name:** Short version of the Program Name, sometimes created replacing words with acronyms.
 - **Tracked Entity Type:** The Tracked Entity Type that will be assigned to the Program. This field is disabled while creating HNQIS Programs.
 
 #### **Tracker Programs Creation**
 
-If the Program Type is selected as *Tracker Program*, the *Tracked Entity Type* dropdown will be enabled and a new set of fields will appear, including the *Category Combination* and *Program Tracked Entity Attributes*.
+If the Program Type is selected as *Tracker Program*, the *Tracked Entity Type* dropdown will be enabled and a new set of fields will appear:
+- **Category Combination:** Only the Category Combinations for the *Attribute* Data Dimension type and available to the user will be displayed. Leaving this field empty will assign the *default* Category Combination.
+- **Program Tracked Entity Attributes:** These represent additional attributes that can be assigned to the program besides the ones linked to the selected Tracked Entity Type. All the Tracked Entity Attributes available to the user will be displayed.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-tracker.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">New Program Form displaying additional fields for Tracker Programs</p>
+<p style="margin-bottom: 1em;"><em>New Program Form displaying additional fields for Tracker Programs</em></p>
 
+A possible configuration would be the following:
 
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-tracker-filled.png">
+<p style="margin-bottom: 1em;"><em>Configuration of a new Tracker Program</em></p>
 
+Submitting this form creates the new Program in the server and filters the Programs List to highlight it.
 
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-tracker-program-created.png">
+<p style="margin-bottom: 1em;"><em>New Program displayed in the Programs List of the PCA</em></p>
+
+> **NOTE:** As the program was created with no Icon or Color, a default combination of the DHIS2 Icon and Color is displayed for the program instead. This can be customized while creating or editing programs in the PCA.
 
 #### **Program Appearance Customization**
 Any Program also has the option to select an Icon and Color to identify it.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-icon-color.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Add Icon and Select Color buttons available for Tracker and HNQIS Programs</p>
+<p style="margin-bottom: 1em;"><em>Add Icon and Select Color buttons available for both Tracker and HNQIS Programs</em></p>
 
 By clicking the *Add Icon* button a new pop-up window appears displaying all the icons available in the current DHIS2 server. 
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-icon-picker-all.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Icon Picker pop-up window displaying all the available icons in the server</p>
+<p style="margin-bottom: 1em;"><em>Icon Picker pop-up window displaying all the available icons in the server</em></p>
 
 Those icons can also be filtered by type: *All*, *Positive*, *Negative* and *Outline*. Those filters can also be combined with a name filter using the *Search bar* in the upper-right corner of the window.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-icon-picker-filtered.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Icon Picker displaying only Negative type icons related with "pills"</p>
+<p style="margin-bottom: 1em;"><em>Icon Picker displaying only Negative type icons related with "pills"</em></p>
 
 Icons can then be selected for the program. After selecting one of the options, the selected icon is highlighted and the *Select Icon* button is enabled. Clicking on it closes the pop-up window and displays a preview of the icon for the program. Icons can be changed by clicking the *Add Icon* button again or removed by clicking the red icon on the right of the *Add Icon* button.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-selected-icon.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Selected icon preview in the New Program Form</p>
+<p style="margin-bottom: 1em;"><em>Selected icon preview in the New Program Form</em></p>
 
 The color of the program can also be changed by clicking the *Select Color* button. 
 
 After clicking the button, a color picker will appear where a color can be selected by clicking the desired color or dragging the color selection. The picker also supports color inputs by using HEX color codes.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-color-picker.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Program Color Picker feature</p>
+<p style="margin-bottom: 1em;"><em>Program Color Picker feature</em></p>
 
 After selecting a color, it is automatically applied to the selected icon (only the color is displayed if there is not icon selected). The color can be removed bi blicking the red icon on the right of the *Select Color* button.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-color-icon-selected.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Color and Icon Selected</p>
+<p style="margin-bottom: 1em;"><em>Color and Icon Selected</em></p>
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-color-selected.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Icon removed and Color Selected</p>
+<p style="margin-bottom: 1em;"><em>Icon removed and Color Selected</em></p>
 
-If the Program Type is selected as *HNQIS 2.0*, a new set of fields...
+#### **HNQIS 2.0 Programs Creation**
+
+If the Program Type is selected as *HNQIS 2.0*, the *Tracked Entity Type* will automatically be selected as *Assessment HNQIS* and a new set of fields will appear:
+- **Use Competency Class:** This field will determine if the program will include Competency Classes assignment depending on the Assessment Score.
+- **Program Health Area:** This field is required and is used to identify the Health Area to which the HNQIS Program is related.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-hnqis.png">
+<p style="margin-bottom: 1em;"><em>Icon removed and Color Selected</em></p>
+
+A possible configuration of a HNQIS 2.0 program including Icon and Color customization would be the following:
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-new-program-form-hnqis-filled.png">
+<p style="margin-bottom: 1em;"><em>Configuration of a new HNQIS 2.0 Program</em></p>
+
+Submitting this form creates the new HNQIS 2.0 Program in the server and filters the Programs List to highlight it.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-hnqis-program-created.png">
+<p style="margin-bottom: 1em;"><em>New HNQIS 2.0 Program displayed in the Programs List of the PCA</em></p>
+
+
+
+
 
 ### **Settings Menu** 
 Within this menu users can find the following options:
@@ -122,21 +153,21 @@ Within this menu users can find the following options:
   > NOTE: Special authorities are required for installing this metadata package.  
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-about-pca.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">About PCA pop-up window displaying the current server and metadata status</p>
+<p style="margin-bottom: 1em;"><em>About PCA pop-up window displaying the current server and metadata status</em></p>
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-about-hnqis.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">HNQIS 2.0 Status pop-up window displaying the current HNQIS2 Metadata status</p>
+<p style="margin-bottom: 1em;"><em>HNQIS 2.0 Status pop-up window displaying the current HNQIS2 Metadata status</em></p>
 
 ## Program Listing
 A list of all the programs to which the user has access to are displayed in alphabetic order. The list has a pagination functionality that allows the user to navigate between the results pages and also change the page size in order to see more or less results per page. 
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-pagination.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">PCA pagination controls</p>
+<p style="margin-bottom: 1em;"><em>PCA pagination controls</em></p>
 
 Every Program has a three-dot menu on the far right that contains five menu options: *Edit Program*, *Sharing Settings*, *Assign Organisation Units*, *Export JSON Metadata* and *Delete Program*.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-three-dot.png">
-<p style="margin-bottom: 1em; font-style: italic; width: 100%; text-align: center;">Three-dot Menu displaying all the options for each program</p>
+<p style="margin-bottom: 1em;"><em>Three-dot Menu displaying all the options for each program</em></p>
 
 ### **Edit Program**  
   Displays a form pre-filled with the selected program properties such as name, short name, icon and others. These properties can be edited (or removed where applies) and saved into the server.
