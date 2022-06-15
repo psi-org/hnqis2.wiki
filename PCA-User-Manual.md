@@ -141,9 +141,6 @@ Submitting this form creates the new HNQIS 2.0 Program in the server and filters
 <p style="margin-bottom: 1em;"><em>New HNQIS 2.0 Program displayed in the Programs List of the PCA</em></p>
 
 
-
-
-
 ### **Settings Menu** 
 Within this menu users can find the following options:
 
@@ -163,6 +160,12 @@ A list of all the programs to which the user has access to are displayed in alph
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-pagination.png">
 <p style="margin-bottom: 1em;"><em>PCA pagination controls</em></p>
+
+Programs can also be filtered by typing a *UID*, *Name*, *Short Name* or *Code* in the Search bar on top of the Programs List and then clicking the *Search* button.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-filtered-list.png">
+<p style="margin-bottom: 1em;"><em>PCA pagination controls</em></p>
+
 
 Every Program has a three-dot menu on the far right that contains five menu options: *Edit Program*, *Sharing Settings*, *Assign Organisation Units*, *Export JSON Metadata* and *Delete Program*.
 
