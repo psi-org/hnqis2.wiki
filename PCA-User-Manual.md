@@ -175,14 +175,53 @@ Every Program has a three-dot menu on the far right that contains five menu opti
 ### **Edit Program**  
   Displays a form pre-filled with the selected program properties such as name, short name, icon and others. These properties can be edited (or removed where applies) and saved into the server.
 
+
+
+
+
+
+
 ### **Sharing Settings**  
-  User (with enough authorities) is allowed to share the program with users and user groups, as well as revoke existing sharings. These settings can be applied in three levels (cascade mode):
-  - Program only
-  - Program and its program stages
-  - Program, program stages and its data elements
+  This interface allows users to define access privileges related to the Program to *Users* and *User Groups*. If the user posseses the required permissions of the Program, the sharing settings associated with the Program can be updated in several ways. 
+  To update the program sharing settings, click on the "Sharing Settings" option in program menu.
+
+  <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-sharings-option.png">
+  <p style="margin-bottom: 1em;"><em>Sharing Settings option located in the three-dot menu for every Program.</em></p>
+
+  After selecting this option, the *Sharing Settings Dialog* will appear.
+  
+  <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-sharings-popup.png">
+  <p style="margin-bottom: 1em;"><em>Sharing Settings pop-up window.</em></p>
+
+  The window contains the following elements:
+  1. Name and creator of the selected Program.
+  2. List of Users and User Groups who have access to this program. It also displays the permissions that each user has. 
+  3. Permissions list for each User and User Group. This section allows for quick editing of the current permissions in the program. 
+     - When clicking the **permission icon** a menu is displayed where new permissions can be selected. 
+     - When clicking the **X** icon, the permission is removed from the Program.
+
+  <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-programs-overview-sharings-permissions-menu.png">
+  <p style="margin-bottom: 1em;"><em>Permissions menu displayed when changing the sharing settings of Users and User Groups.</em></p>
+
+  4. Add users and user groups: If the user needs to add new user / user group. Then user can start entering the name. The System will start auto suggesting the users / user groups. User also need to select the permission they want to provide this user/ user group and then at the end, need to click 'Assign' to assign them the access.
+  5. Overwrite Existing Behavior: If this checkbox is selected, the system will remove all the other permission and replace them with the selected users/ usergroups and their corresponding permissions. Whereas, if it is not selected, the users/usergroups will be appended with the existing list.
+  6. Apply the settings: User can either apply this sharing settings, just to the Program Level, or Program and Program Stages or Program, Program Stages and Data Elements level. User can select the required level by selecting the dropdown arrow in the button.<br/>
+  ![image](https://user-images.githubusercontent.com/2901204/172942042-88faa480-3b06-40c4-823c-38c64d612677.png)
+  <br/>
+  > Note: Unlike DHIS2, here user need to click 'Apply' to save all the changes that were made.
   
 ### **Assign Organisation Units**  
-  In the same way as the *sharing settings*, user can assign new organisation units to the program or remove the ones that no longer apply.
+  Users can assign organisation units to the program thru this interface. To assign organisation units, click on the "Assign Organisation Units" option in program menu.<br/>
+  ![organisation_unit assignment](https://user-images.githubusercontent.com/2901204/172945004-5358d83f-6bdf-4d44-9c35-ccee6719091d.png)
+  <br/>
+  After selecting this option a "Organisation Unit Assignment" Dialog box will appear.<br/>
+  ![org_unit_dialog_box_label](https://user-images.githubusercontent.com/2901204/172945197-c9e27ebd-4970-4e10-b1fb-ca1f3361ea66.png)
+  <br/>
+  1. Organisation Unit Search: User can search for the desired organisation units by display name and the result will be populated in Organisation Unit Tree (2).
+  2. Organisation Unit Tree: This pane will display the organisation unit tree to which the user has got the access. User can select the checkbox corresponding to the organisation unit to assign program to the organisation unit. 
+  3. Select & Deselect Organisation Units: User can select/deselect organisation units based on the org unit level or org unit group.
+  4. Same as 3
+  5. Actions: Once the user has made the desire changes, they can apply those assignment by clicking 'Apply' button.
 
 ### **Export JSON Metadata**  
   User is allowed to export current configuration for the selected program by downloading a JSON file. The downloaded file contains the necessary structure for the program to be imported on any other DHIS2 server.
