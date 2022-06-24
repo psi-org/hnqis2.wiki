@@ -12,8 +12,6 @@
 
 ## Step by step guide
 
-## Flowcharts and Diagrams
-
 # Local Analytics (Jonathan)
 
 
