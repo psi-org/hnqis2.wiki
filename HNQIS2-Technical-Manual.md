@@ -49,86 +49,88 @@ The PCA includes a Metadata Package with the minimum required Metadata, as well 
     <tr>
         <td rowspan="2">Attributes</td>
         <td>FeedbackOrder *</td>
-        <td>-</td>
+        <td>Attribute used to store the Feedback Order (previously known as Compositive Indicator in HNQIS 1.X) of a HNQIS Data Element.</td>
     </tr>
     <tr>
         <td>FeedbackText *</td>
-        <td>-</td>
+        <td>Attribute used to store the Feedback Text (displayed in the Feedback Module in the Android App) of a HNQIS Question or Label Data Element.</td>
     </tr>
     <tr>
         <td rowspan="6">Data Elements</td>
         <td>HNQIS2 - Competency Class *</td>
-        <td>-</td>
+        <td>Data Element used to store the Competency Class value defined by the Competency Calculations Program Rules of each HNQIS 2.0 Program.</td>
     </tr>
     <tr>
         <td>HNQIS2 - Critical Steps *</td>
-        <td>-</td>
+        <td>Data Element used to store the Critical Questions Score value defined by the <strong>Calculated - Critical Questions</strong>  Program Rule of each HNQIS 2.0 Program.</td>
     </tr>
     <tr>
         <td>HNQIS2 - Non-critical Steps *</td>
-        <td>-</td>
+        <td>Data Element used to store the Non-Critical Questions Score value defined by the <strong>Calculated - Non-Critical Questions</strong> Program Rule of each HNQIS 2.0 Program.</td>
     </tr>
     <tr>
         <td>HNQIS2 -AP-Action *</td>
-        <td>-</td>
+        <td>Data Element used to store the Agreed Actions from the Action Plan Stages of HNQIS 2.0 Programs.</td>
     </tr>
     <tr>
         <td>HNQIS2 -AP-DUE_DATE *</td>
-        <td>-</td>
+        <td>Data Element used to store the Due Date of the Agreed Actions from the Action Plan Stages of HNQIS 2.0 Programs.</td>
     </tr>
     <tr>
         <td>HNQIS2 -AP-RESPONSIBLE *</td>
-        <td>-</td>
+        <td>Data Element used to store the person Responsible of the Agreed Actions from the Action Plan Stages of HNQIS 2.0 Programs.</td>
     </tr>
     <tr>
         <td rowspan="5">Tracked Entity Attributes</td>
         <td>HNQIS - Health Area *</td>
-        <td>-</td>
+        <td>Attribute used to store the Health Area corresponding to a particular HNQIS Program. The value is automatically set by the <strong>Attributes - Assign Health Area</strong> Program Rule of each HNQIS 2.0 Program.</td>
     </tr>
     <tr>
         <td>HNQIS - Global Score *</td>
-        <td>-</td>
+        <td>Attribute used to store the Assessment Score corresponding to a particular HNQIS Program. The value is automatically set by the <strong>Attributes - Assign Global Score</strong> Program Rule of each HNQIS 2.0 Program.</td>
     </tr>
     <tr>
         <td>HNQIS - Organization Unit *</td>
-        <td>-</td>
+        <td>Attribute used to store the code corresponding to the selected Organisation Unit for the HNQIS Assessment. The value is automatically set by the <strong>Attributes - Assign OU</strong> Program Rule of each HNQIS 2.0 Program. This requires a Organisation Unit to have a Code configured in DHIS2, otherwise the attribute will be left empty.</td>
     </tr>
     <tr>
         <td>HNQIS - Assessment Date *</td>
-        <td>-</td>
+        <td>Attribute used to store the Enrollment Date (which represents the Assessment Date) of the HNQIS Assessment. The value is automatically set by the <strong>Attributes - Assign Enrollment Date</strong> Program Rule of each HNQIS 2.0 Program.</td>
     </tr>
     <tr>
         <td>HNQIS - Competency Class *</td>
-        <td>-</td>
+        <td>Attribute used to store the Competency Class of the HNQIS Assessment depending on the Competency Classification conditions based on the Critical and Non-Critical Scores. The value is automatically set by the <strong>Attributes - Assign Competency</strong> Program Rule of each HNQIS 2.0 Program. If the program is configured not to use Competency Class, this attribute is removed. </td>
     </tr>
     <tr>
         <td rowspan="1">Tracked Entity Types</td>
         <td>Assessment HNQIS *</td>
-        <td>-</td>
+        <td>Used to represent a HNQIS Assessment in the Tracker Program structure of DHIS2. It contains the Tracked Entity Attributes mentioned previously.</td>
     </tr>
     <tr>
         <td rowspan="2">User Groups</td>
         <td>HNQIS2 - Admins</td>
-        <td>-</td>
+        <td>Sample User group for HNQIS2 administrators (configurators). Usually, Users within this User Group would be able to view/edit Metadata and also capture/view Data.</td>
     </tr>
     <tr>
         <td>HNQIS2 - Users</td>
-        <td>-</td>
+        <td>Sample User group for HNQIS2 users (supervisors). Usually, Users within this User Group would be able to only view Metadata and also capture/view Data.</td>
     </tr>
     <tr>
         <td rowspan="2">Legend Sets</td>
         <td>HNQIS - YesNo *</td>
-        <td>-</td>
+        <td>Basic Legend Set that links the values between 0.5 and 10 (correct answer) with the color green and the values lower than 0.5 (incorrect answer) with the color red.</td>
     </tr>
     <tr>
         <td>HNQIS - YesPartialNo</td>
-        <td>-</td>
+        <td>Variation of the <strong>HNQIS - YesNo</strong> Legend Set that links the values between 0.6 and 10 (correct answer) with the color green, values between 0.4 and 0.6 (partially incorrect answer) with the color orange and the values lower than 0.4 (incorrect answer) with the color red.</td>
     </tr>
 </table>
 
-> **NOTE:** Some components are part of the minimum required Metadata Package, those are highlighted by an asterisk (*).
+> **NOTE:** 
+> - Some components are part of the minimum required Metadata Package, those are highlighted by an asterisk (*).
+> - The Program Rules mentioned are generated automatically using the **Set Up Program** button of the PCA when in HNQIS Mode.
 
-## Setup using the Program Config App
+## Setup HNQIS 2.0 using the Program Config App
 
 # Configuration Process
 
