@@ -1,28 +1,28 @@
 # Table of content
-* <a href="#About"> About</a>
-* <a href="#Navi"> Navigating through the app </a>
-  * <a href="#HS"> Home Screen </a>
-    * <a href="#">Program Listing</a>
-    * <a href="#">Creating a new program</a>
-    * <a href="#">Editing an existing program</a>
-    * <a href="#">Apply Sharing Settings</a>
-    * <a href="#">Assign Organisation Units</a>
-    * <a href="#">Export Program's Metadata as JSON</a>
-  * <a href="#PDV"> Program Details View </a> 
-    * <a href="#">Program Stages Listing</a> 
-    * <a href="#">Add new Program Stage (T)</a> 
-    * <a href="#">Edit a Program Stage (T)</a> 
-  * <a href="#PSV"> Program Stage Details View </a>
-    * <a href="#">Program Stage Sections</a> 
-    * <a href="#">Section Data Elements</a> 
-    * <a href="#">Sorting sections and data elements - Drag & Drop</a> 
-* <a href="#">HNQIS2 Program Elements (H2)</a>
-  * <a href="#">*Critical Step Calculations* Section</a> 
-  * <a href="#">*Scores* Section</a> 
-  * <a href="#">Metadata Validations</a> 
-  * <a href="#">Building HNQIS2 Program (Checklist Logic)</a> 
-  * <a href="#">Download Program's Template</a> 
-  * <a href="#">Import Program's Template</a> 
+* [ About ](#About)
+* [ Navigating through the app ](#Navi)
+  * [ Home Screen ](#HS)
+    * [ Program Listing ](#)
+    * [ Creating a new program ](#)
+    * [ Editing an existing program ](#)
+    * [ Apply Sharing Settings ](#)
+    * [ Assign Organisation Units ](#)
+    * [ Export Program's Metadata as JSON ](#)
+  * [ Program Details View ](#PDV)
+    * [ Program Stages Listing ](#)
+    * [ Add new Program Stage (T) ](#)
+    * [ Edit a Program Stage (T) ](#)
+  * [ Program Stage Details View ](#PSV)
+    * [ Program Stage Sections ](#)
+    * [ Section Data Elements ](#)
+    * [ Sorting sections and data elements - Drag & Drop ](#)
+* [ HNQIS2 Program Elements (H2) ](#)
+  * [ *Critical Step Calculations* Section ](#)
+  * [ *Scores* Section ](#)
+  * [ Metadata Validations ](#)
+  * [ Building HNQIS2 Program (Checklist Logic) ](#)
+  * [ Download Program's Template ](#)
+  * [ Import Program's Template ](#)
 > NOTE: 
 > - Chapters marked with (T) apply to Standard Tracker Programs only
 > - Chapters marked with (H2) apply to HNQIS2 programs only

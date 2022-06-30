@@ -206,33 +206,40 @@ This error can be fixed by reinstalling the Metadata Package using the **Install
 [Go to the top](#Top)
 
 # <a name="H2Scoring"> Scoring in HNQIS 2.0 </a>
+
+Assessment scores in HNQIS are calculated using a weighted arithmetic mean of all the answered questions grouped by Compositive Indicators (Also referred as Feedback Orders). The basic formula for the score in a section is the following:
+
+<img style="margin-top: 1em;" src="./media/pca-eq-scoring-base.png">
+
 Why as DEs with assign rule, instead of Prg Indicators
+
 Scoring logic PR
+
 WIP
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 [Go to the top](#Top)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # <a name="H2Competency"> Competency Classes in HNQIS 2.0 </a>
 Competency conditions
