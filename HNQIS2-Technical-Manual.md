@@ -1,21 +1,27 @@
 # <a name="Top"> Table of content </a>
 
-* [About](#About) 
-* [HNQIS 2.0 Setup](#H2Setup)
-  * [Metadata Requirements](#MetadataReq) 
-    * [Package Components](#PackageComponents) 
-  * [Set up HNQIS 2.0 using the Program Config App](#SetUpH2PCA)
-    * [Setup Process](#SetupProcess)
-* [Scoring in HNQIS 2.0](#H2Scoring)
-* [Competency Classes in HNQIS 2.0](#H2Competency) 
-* [Set Up Button Metadata Generation](#SetUpBtnMetadataGen)
+* [ About ](#About) 
+* [ HNQIS 2.0 Setup ](#H2Setup)
+  * [ Metadata Requirements ](#MetadataReq) 
+    * [ Package Components ](#PackageComponents) 
+  * [ Set up HNQIS 2.0 using the Program Config App ](#SetUpH2PCA)
+    * [ Setup Process ](#SetupProcess)
+* [ Scoring in HNQIS 2.0 ](#H2Scoring)
+  * [ Calculating a Score Containing Only Questions ](#H2ScoringCalc1) 
+  * [ Calculating a Score Containing Multiple Sub-scores ](#H2ScoringCalc2) 
+  * [ Scoring Limitations ](#H2ScoringCalc3)
+    * [ Combining Scores and Questions ](#H2ScoringCalc3-1)
+    * [ Leaving Gaps in the Feedback Order ](#H2ScoringCalc3-2)
+  * [ Calculating the Assessment Score ](#H2ScoringCalc4)
+* [ Competency Classes in HNQIS 2.0 ](#H2Competency) 
+* [ Set Up Button Metadata Generation ](#SetUpBtnMetadataGen)
   * [ Scores Check ](#SetupCheckingScores)
   * [ Assessment Questions Check ](#SetupReadingQuestions)
   * [ New Metadata Construction ](#SetupBuildingMeta)
   * [ Old Metadata Deletion ](#SetupDeletingOldMeta)
   * [ New Metadata Import ](#SetupImportingNewMeta)
-* [Local Analytics](#LocalAnalytics)
-* [FAQ](#FAQ) 
+* [ Local Analytics ](#LocalAnalytics)
+* [ FAQ ](#FAQ) 
 
 # <a name="About"> About </a>
 
@@ -209,25 +215,286 @@ This error can be fixed by reinstalling the Metadata Package using the **Install
 
 Assessment scores in HNQIS are calculated using a weighted arithmetic mean of all the answered questions grouped by Compositive Indicators (Also referred as Feedback Orders). The basic formula for the score in a section is the following:
 
-<img style="margin-top: 1em;" src="./media/pca-eq-scoring-base.png">
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-base.png">
+
+The formula is applied for every score and its nested subscores. To explain this further let's create the structure of an example HNQIS 2.0 Checklist.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-hnqis2-technical-scoring-structure.png">
+<p style="margin-bottom: 1em;" align="center"><em>Example HNQIS 2.0 Checklist with multiple nested scores. Q means Question.</em></p>
+
+In HNQIS 2.0 you're able to nest scores inside other scores and even combine those nested scores, let's proceed to explain how every score is calculated. You can see that the scoring follows a hierarchy based on how the Assessment is structured, the most important part here is that scores formulas are defined from the lowest level of the hierarchy to the top (from the innermost part of the **Assessment Tree** to the exterior).
+
+> **Assessment Tree:** Name of the structure of the Assessment, it's called  *Tree* because the branching structure resembles a tree.
+
+This means that, in the given example, the first scores formulas that will be defined are Score 1.1, Score 1.2, Score 2.1, Score 3 and Score 4.1. Also, every score is split in two parts: Numerator and Denominator. This is due to the following reason.
+
+You may think that Score 1 is calculated by performing an average of Sccore 1.1 and Score 1.2, but that's not the case. All of the scores are only defined by the questions contained in each score. So, in this case, the value of Score 1 is determined solely by applying the *Scoring Formula* to questions Q1, Q2, Q3, Q4, Q5, Q6 and Q7; ignoring the independent values of Score 1.1 and Score 1.2.
+
+This is the reason why every subscore is split between Numerator and Denominator, so that those values can be re-used in the Scoring Formulas of the upper scores.
+
+## <a name="H2ScoringCalc1"> Calculating a Score Containing Only Questions </a>
+
+Let's use the Scoring Formula to define the values of Score 1.1 and Score 1.2, which contain only questions:
+
+>**NOTE:** To simplify this example, every question will have a Numerator and Denominator value of 2.
+
+Splitting the main Scoring Formula in the Numerator and Denominator formulas results in the following set of formulas:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-split.png">
+
+Now, the Score 1.1 which contains questions Q1, Q2 and Q3 would have the following set of formulas:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-section1-1.png">
+
+For Score 1.2 containing questions Q4, Q5, Q6 and Q7 the set of formulas would be the following:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-section1-2.png">
+
+The same process would be repeated for Score 2.1 and Score 3, that also only contains questions.
+
+## <a name="H2ScoringCalc2"> Calculating a Score Containing Multiple Sub-scores </a>
+
+In order to define the value of Score 1, which contains multiple sub-scores, the Numerators and Denominators of each sub-score are used instead of calculating the average of each section:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-section1.png">
+
+This means that, if a score contains more than two sub-scores, the formula would make use of the sub-scores Numerators and Denominators like this:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-section-containing-sections.png">
+
+This formula applies even if a sub-score contains more sub-scores, there are no limits for the amount of nested scores.
+
+## <a name="H2ScoringCalc3"> Scoring Limitations </a>
+
+As powerful as the scoring generation may seem, there are some important limitations to consider.
+
+### <a name="H2ScoringCalc3-1"> Combining Scores and Questions </a>
+
+Scores and questions cannot be grouped together. This means that if a score contains a sub-score, it cannot contain questions like this:
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-hnqis2-technical-scoring-structure-error.png">
+<p style="margin-bottom: 1em;" align="center"><em>A new score added that contains a sub-score and more questions.</em></p>
+
+This cannot be handled by the PCA as of v1.4.0, and will prevent the **Set Up Program** functionality from completing the process. To fix the issue in this example, questions Q15, Q16 and Q17 must be stored in another score like this:
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-hnqis2-technical-scoring-structure-error-fix.png">
+<p style="margin-bottom: 1em;" align="center"><em>Adding Score 4.2 to contain questions Q15, Q16 and Q17 would fix the issue.</em></p>
+
+### <a name="H2ScoringCalc3-2"> Leaving Gaps in the Feedback Order </a>
+
+Another important limitation is the consistency while using Feedback Orders. Feedback Order gaps are not allowed as those may present issues while using the Feedback Module in the Android App, so the PCA validates the Feedback Order of each question to ensure that those are continuous while also presenting recommended fixes.
+
+>**NOTE:** Remember that Feedback Order is the same as Compositive Indicator.
+
+In the current example, defining the Score 6 would create a Feedback Order gap as all the scores would follow the sequence [ 1, 1.1, 1.2, 2, 2.1, 3, 4, 4.1, 4.2, **6** ], where the Score 5 is missing. 
+
+Many other scores can generate gaps, but you may be asking why isn't the jump from score 1.2 to 2 considered as a gap. Gaps at the end of a sub-sequence don't affect the Android App, but adding a score like 1.4 would generate a gap in the sub-sequence [ 1.1, 1.2, **1.4** ] as the Score 1.3 would be missing.
+
+>**NOTE:** Nested scores are considered sub-sequences, in this example the nested scores 1.1 and 1.2 are a sub-sequence of Score 1.
+
+Below you'll find a table with many examples of correct and incorrect Feedback Order sequences, that may help clarify this concept.
+
+<table style="width: 100%">
+    <tr>
+        <th>Example</th>
+        <th>Validity</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <li>2</li>
+                <li>3</li>
+                <li>4</li>
+                <li>5</li>
+            </ul>
+        </td>
+        <td align="center">✅</td>
+        <td>Integer sequences are valid.</td>
+    </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <li>3</li>
+                <li>4</li>
+                <li>5</li>
+            </ul>
+        </td>
+        <td align="center">❌</td>
+        <td>The Score 2 has been skipped, generating a gap.</td>
+    </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <li>2</li>
+                <li>2</li>
+                <li>2</li>
+                <li>3</li>
+                <li>4</li>
+            </ul>
+        </td>
+        <td align="center">❌</td>
+        <td>Scores cannot be duplicated, in this case Score 2 is repeated several times.</td>
+    </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <ul>
+                    <li>1.1</li>
+                    <li>1.2</li>
+                    <li>1.3</li>
+                    <li>1.4</li>
+                </ul>
+                <li>2</li>
+                <li>3</li>
+                <li>4</li>
+                <li>5</li>
+                <ul>
+                    <li>5.1</li>
+                    <li>5.2</li>
+                    <li>5.3</li>
+                </ul>
+            </ul>
+        </td>
+        <td align="center">✅</td>
+        <td>Combining integer sequences with sub-sequences is valid.</td>
+    </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <ul>
+                    <li>1.1</li>
+                    <li>1.2</li>
+                    <li>1.3</li>
+                    <li>1.4</li>
+                    <li>1.9</li>
+                </ul>
+                <li>2</li>
+                <li>3</li>
+            </ul>
+        </td>
+        <td align="center">❌</td>
+        <td>Scores 1.5, 1.6, 1.7 and 1.8 have been skipped, generating a gap.</td>
+    </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <ul>
+                    <li>1.1</li>
+                    <ul>
+                        <li>1.1.1</li>
+                        <ul>
+                            <li>1.1.1.1</li>
+                            <li>1.1.1.2</li>
+                        </ul>
+                        <li>1.1.2</li>
+                        <ul>
+                            <li>1.1.2.1</li>
+                            <li>1.1.2.2</li>
+                        </ul>
+                    </ul>
+                    <li>1.2</li>
+                    <li>1.3</li>
+                    <li>1.4</li>
+                </ul>
+            </ul>
+        </td>
+        <td align="center">✅</td>
+        <td>Sub-sequences inside sub-sequences are valid.</td>
+    </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <ul>
+                    <li>1.1</li>
+                    <ul>
+                        <li>1.1.1</li>
+                        <ul>
+                            <li>1.1.1.2</li>
+                            <li>1.1.1.3</li>
+                        </ul>
+                    </ul>
+                    <li>1.2</li>
+                    <li>1.3</li>
+                    <li>1.4</li>
+                </ul>
+            </ul>
+        </td>
+        <td align="center">❌</td>
+        <td>Score 1.1.1.1 has been skipped, generating a gap.</td>
+    </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <ul>
+                    <li>1.1</li>
+                    <ul>
+                        <li>1.1.1.1</li>
+                        <li>1.1.1.2</li>
+                        <li>1.1.2</li>
+                        <ul>
+                            <li>1.1.2.1</li>
+                            <li>1.1.2.2</li>
+                        </ul>
+                    </ul>
+                    <li>1.2</li>
+                    <li>1.3</li>
+                    <li>1.4</li>
+                </ul>
+            </ul>
+        </td>
+        <td align="center">❌</td>
+        <td>Skipping a level in a sub-sequence is invalid. The Score 1.1.1 is missing.</td>
+    </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <ul>
+                    <li>1.1</li>
+                    <ul>
+                        <li>1.1.1</li>
+                        <ul>
+                            <li>1.1.1.1</li>
+                            <ul>
+                                <li>1.1.1.1.1</li>
+                                <ul>
+                                    <li>1.1.1.1.1.1</li>
+                                    <li>...</li>
+                                </ul>
+                            </ul>
+                        </ul>
+                    </ul>
+                </ul>
+            </ul>
+        </td>
+        <td align="center">✅</td>
+        <td>There's no limit in the amount of nested sub-sequences. Just ensure that there are no gaps present.</td>
+    </tr>
+</table>
+
+## <a name="H2ScoringCalc4"> Calculating the Assessment Score </a>
+
+
+
+
+
+
+
 
 Why as DEs with assign rule, instead of Prg Indicators
 
 Scoring logic PR
 
 WIP
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
