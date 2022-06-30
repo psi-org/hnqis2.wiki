@@ -1,17 +1,37 @@
-# Table of content 
+# <a name="Top"> Table of content </a>
 
-# HNQIS 2.0 Setup
+* [About](#About) 
+* [HNQIS 2.0 Setup](#H2Setup)
+  * [Metadata Requirements](#MetadataReq) 
+    * [Package Components](#PackageComponents) 
+  * [Set up HNQIS 2.0 using the Program Config App](#SetUpH2PCA)
+    * [Setup Process](#SetupProcess)
+* [Scoring in HNQIS 2.0](#H2Scoring)
+* [Competency Classes in HNQIS 2.0](#H2Competency) 
+* [Set Up Button Metadata Generation](#SetUpBtnMetadataGen)
+  * [ Scores Check ](#SetupCheckingScores)
+  * [ Assessment Questions Check ](#SetupReadingQuestions)
+  * [ New Metadata Construction ](#SetupBuildingMeta)
+  * [ Old Metadata Deletion ](#SetupDeletingOldMeta)
+  * [ New Metadata Import ](#SetupImportingNewMeta)
+* [Local Analytics](#LocalAnalytics)
+* [FAQ](#FAQ) 
+
+# <a name="About"> About </a>
 
 The Program Config App (PCA) allows for an easy and simple way of managing HNQIS Checklist. Currently the PCA is able to install the Metadata required in the DHIS2 server instance, as well as validate and generate HNQIS 2.0 specific metadata.
 
-This manual details the technical aspects of the HNQIS 2.0 features of the PCA, as well as some background processes that allow the generation of metadata based on the users configurations. This documentation is directed to those users that provide support or participate in the checklists configurations.
+This manual details the technical aspects of the HNQIS 2.0 features of the PCA, as well as some background processes that allow the generation of metadata based on the users configurations. This documentation is directed to those users that provide support or participate in the checklists configurations and are looking to understand the background processes that make HNQIS 2.0 a reality.
 
-## Metadata Requirements
+[Go to the top](#Top)
+# <a name="H2Setup"> HNQIS 2.0 Setup </a>
+
+## <a name="MetadataReq"> Metadata Requirements </a>
 The HNQIS 2.0 features of the Program Config App are enabled only if the necessary Metadata Packages has been installed in the server. This package is included as part of the source code of the PCA and the app itself includes an *Install* feature that will also be explained.
 
 >**IMPORTANT:** If one or more components of the minimum required Metadata Package are missing from the server, some HNQIS 2.0 features will be automatically disabled until the files are installed/restored.
 
-### Package Components
+### <a name="PackageComponents"> Package Components </a>
 The PCA includes a Metadata Package with the minimum required Metadata, as well as some other components that are useful while creating HNQIS checklists. Each component of the Metadata Package is detailed below:
 
 <table style="width: 100%">
@@ -130,19 +150,251 @@ The PCA includes a Metadata Package with the minimum required Metadata, as well 
 > - Some components are part of the minimum required Metadata Package, those are highlighted by an asterisk (*).
 > - The Program Rules mentioned are generated automatically using the **Set Up Program** button of the PCA when in HNQIS Mode.
 
-## Setup HNQIS 2.0 using the Program Config App
+[Go to the top](#Top)
 
-# Configuration Process
+## <a name="SetUpH2PCA"> Set up HNQIS 2.0 using the Program Config App </a>
+To ensure the integrity of the HNQIS Metadata Package in the DHIS2 server, the PCA includes a Metadata Checker that also allows for quick repairs in case the Metadata is somehow damaged or lost.
 
-## HNQIS Elements
+This install/repair option basically performs an import with *Replace strategy* of all the metadata described in the previous section. 
 
-## Step by step guide
+### <a name="SetupProcess"> Setup Process </a>
 
-# Set Up Button Metadata Generation
+To set up HNQIS 2.0 while using the PCA first you have to load the app in the Programs Listing and then open the *Settings Menu*.
 
-# Local Analytics (Jonathan)
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-overview-main-settings.png">
+<p style="margin-bottom: 1em;" align="center"><em>Settings Menu visible from the Programs Listing in the PCA.</em></p>
+
+To access the *Metadata Checker* click on the *HNQIS 2.0 Status* option. This will open a pop-up window detailing the current status of the HNQIS 2.0 Metadata Package in the server.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-overview-hnqis2-status-not-found.png">
+<p style="margin-bottom: 1em;" align="center"><em>HNQIS 2.0 status window displaying that the Metadata Package is not installed.</em></p>
+
+In this case, the Metadata Package is not available in the server so it must be installed by clicking the **Install Metadata** button. Doing so will start the installation process which, once completed, will change the information displayed in the window.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-overview-hnqis2-status-installed.png">
+<p style="margin-bottom: 1em;" align="center"><em>HNQIS 2.0 Metadata Package successful installation.</em></p>
+
+Naturally, this requires some degree of permissions due to the interaction with various Metadata Objects. The required authorities for this action would be the following:
+- Option Sets Add/Update Public
+- Attributes Add/Update Public
+- Data Elements Add/Update Public
+- User Groups Add/Update Public
+- Legend Sets Add/Update Public
+- Tracked Entity Add/Update Public
+- Tracked Entity Attribute Add/Update Public
+
+Lacking any of those authorities will prevent the installation process from completing and will display errors according to the user's permissions.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-overview-hnqis2-status-auth-error.png">
+<p style="margin-bottom: 1em;" align="center"><em>Errors displayed when installing the HNQIS 2.0 Metadata with a user that lacks the required authorities.</em></p>
+
+If the HNQIS 2.0 Metadata Package has been installed but somehow any of its contents are lost or damaged, a message will be displayed indicating that the Metadata is incomplete. 
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-overview-hnqis2-status-package-incomplete.png">
+<p style="margin-bottom: 1em;" align="center"><em>Error displayed when the Minimum Metadata Package is incomplete or damaged.</em></p>
+
+This will also disable the option to create HNQIS 2.0 Programs from the **Add Program** button and also will prevent access to any HNQIS 2.0 Programs in the server.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-overview-create-program-package-incomplete.png">
+<p style="margin-bottom: 1em;" align="center"><em>New HNQIS 2.0 Program option disabled due to the incomplete Minimum Metadata Package.</em></p>
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-overview-open-program-package-incomplete.png">
+<p style="margin-bottom: 1em;" align="center"><em>Message displayed when accessing a HNQIS 2.0 Program while the Minimum Metadata Package is incomplete or out of date.</em></p>
+
+This error can be fixed by reinstalling the Metadata Package using the **Install Metadata** button in the HNQIS 2.0 Status window.
+
+[Go to the top](#Top)
+
+# <a name="H2Scoring"> Scoring in HNQIS 2.0 </a>
+Why as DEs with assign rule, instead of Prg Indicators
+Scoring logic PR
+WIP
+
+[Go to the top](#Top)
 
 
-# FAQ
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# <a name="H2Competency"> Competency Classes in HNQIS 2.0 </a>
+Competency conditions
+Competency logic PR
+WIP
+
+[Go to the top](#Top)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# <a name="SetUpBtnMetadataGen"> Set Up Button Metadata Generation </a>
+
+After a HNQIS 2.0 Program has been Validated and Saved, the **Set Up Program** button is enabled. This button creates all the necessary Program Rules for the Program to behave as an Assessment tool, this includes the Scores Calculations, Parent-Child Questions logic and more.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-hnqis2-programs-save-completed.png">
+<p style="margin-bottom: 1em;" align="center"><em>Message displayed after saving changes in a HNQIS 2.0 Program.</em></p>
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-hnqis2-programs-set-up-button-enabled.png">
+<p style="margin-bottom: 1em;" align="center"><em>Set up Program button enabled.</em></p>
+
+Clicking this button starts the Metadata Building process that consists of five main steps:
+
+1. Checking Scores
+2. Reading assesment's questions
+3. Building new metadata
+4. Deleting old metadata
+5. Importing new metadata
+
+A window appears detailing the progress in the setup process in the form of a checklist of tasks.
+
+<img style="margin-top: 1em; min-width: 100%;" src="./media/pca-hnqis2-programs-set-up-button-progress.png">
+<p style="margin-bottom: 1em;" align="center"><em>Setup task progress checklist displayed in a pop-up window.</em></p>
+
+Each step will be detailed in the following sections.
+## <a name="SetupCheckingScores"> Scores Check </a>
+WIP
+
+[Go to the top](#Top)
+
+
+
+
+
+
+
+
+
+
+## <a name="SetupReadingQuestions"> Assessment Questions Check </a>
+WIP
+
+[Go to the top](#Top)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## <a name="SetupBuildingMeta"> New Metadata Construction </a>
+WIP
+
+[Go to the top](#Top)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## <a name="SetupDeletingOldMeta"> Old Metadata Deletion </a>
+WIP
+
+[Go to the top](#Top)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## <a name="SetupImportingNewMeta"> New Metadata Import </a>
+WIP
+
+[Go to the top](#Top)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# <a name="LocalAnalytics"> Local Analytics </a>
+WIP
+
+[Go to the top](#Top)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# <a name="FAQ"> FAQ </a>
+WIP
 
