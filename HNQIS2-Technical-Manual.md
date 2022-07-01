@@ -9,10 +9,10 @@
 * [ Scoring in HNQIS 2.0 ](#H2Scoring)
   * [ Calculating a Score Containing Only Questions ](#H2ScoringCalc1) 
   * [ Calculating a Score Containing Multiple Sub-scores ](#H2ScoringCalc2) 
+  * [ Calculating the Assessment Score ](#H2ScoringCalc4)
   * [ Scoring Limitations ](#H2ScoringCalc3)
     * [ Combining Scores and Questions ](#H2ScoringCalc3-1)
     * [ Leaving Gaps in the Feedback Order ](#H2ScoringCalc3-2)
-  * [ Calculating the Assessment Score ](#H2ScoringCalc4)
 * [ Competency Classes in HNQIS 2.0 ](#H2Competency) 
 * [ Set Up Button Metadata Generation ](#SetUpBtnMetadataGen)
   * [ Scores Check ](#SetupCheckingScores)
@@ -232,6 +232,8 @@ You may think that Score 1 is calculated by performing an average of Sccore 1.1 
 
 This is the reason why every subscore is split between Numerator and Denominator, so that those values can be re-used in the Scoring Formulas of the upper scores.
 
+[Go to the top](#Top)
+
 ## <a name="H2ScoringCalc1"> Calculating a Score Containing Only Questions </a>
 
 Let's use the Scoring Formula to define the values of Score 1.1 and Score 1.2, which contain only questions:
@@ -252,6 +254,8 @@ For Score 1.2 containing questions Q4, Q5, Q6 and Q7 the set of formulas would b
 
 The same process would be repeated for Score 2.1 and Score 3, that also only contains questions.
 
+[Go to the top](#Top)
+
 ## <a name="H2ScoringCalc2"> Calculating a Score Containing Multiple Sub-scores </a>
 
 In order to define the value of Score 1, which contains multiple sub-scores, the Numerators and Denominators of each sub-score are used instead of calculating the average of each section:
@@ -263,6 +267,39 @@ This means that, if a score contains more than two sub-scores, the formula would
 <img style="margin: 1em 0;" src="./media/pca-eq-scoring-section-containing-sections.png">
 
 This formula applies even if a sub-score contains more sub-scores, there are no limits for the amount of nested scores.
+
+[Go to the top](#Top)
+
+## <a name="H2ScoringCalc4"> Calculating the Assessment Score </a>
+
+>**IMPORTANT:** The Assessment Score (also referred to as Global Score) is determined by the score of the Critical Questions in the checklist. If a HNQIS 2.0 Checklist doesn't contain Critical Questions, the score will be determined by the Non-critical Questions. In this example we will assume that every question is Critical.
+
+After all the main scores are defined (Score 1, Score 2 and Score 3 for this example), now is time to define the Assessment Score Formula, which basically is calculated in the same way as a Score containing multiple sub-scores.
+
+The only important consideration is that this formula only includes Critical Questions (while the other ones included both Critical and Non-critical questions). Remember that if a checklist contains only Non-critical Questions, the Assessment Score will be based on those questions instead of the Critical Questions.
+
+The Numerators and Denominators for each score in the example are the following:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-all-sections.png">
+
+Now, using the formula defined in the [ previous section ](#H2ScoringCalc2) the Assessment Score of this example ends up being:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-assessment.png">
+
+The formula for the Assessment Score in this example ended up including all the questions in the checklist due to the assumption made at the beginning of this section. Imagine for a moment that the only Critical Questions in the checklist were Q1, Q2, Q3, Q8 and Q9; in that case the Assessment Score formula would be the following:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-assessment-variation.png">
+
+The PCA will automatically manage all the Critical and Non-critical Questions, so you don't have to worry about dealing with those tedious calculations. By the way, this is how the last equation looks like for DHIS2:
+
+```
+((((#{_S1Q1}*2+#{_S1Q2}*2+#{_S1Q3}*2)+(#{_S3Q1}*2+#{_S3Q2}*2)))) / 
+(((d2:countIfZeroPos('_S1Q1')*2+d2:countIfZeroPos('_S1Q2')*2+d2:countIfZeroPos('_S1Q3')*2)+(d2:countIfZeroPos('_S3Q1')*2+d2:countIfZeroPos('_S3Q2')*2)))
+```
+
+You're welcome!
+
+[Go to the top](#Top)
 
 ## <a name="H2ScoringCalc3"> Scoring Limitations </a>
 
@@ -279,6 +316,8 @@ This cannot be handled by the PCA as of v1.4.0, and will prevent the **Set Up Pr
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-hnqis2-technical-scoring-structure-error-fix.png">
 <p style="margin-bottom: 1em;" align="center"><em>Adding Score 4.2 to contain questions Q15, Q16 and Q17 would fix the issue.</em></p>
+
+[Go to the top](#Top)
 
 ### <a name="H2ScoringCalc3-2"> Leaving Gaps in the Feedback Order </a>
 
@@ -479,12 +518,47 @@ Below you'll find a table with many examples of correct and incorrect Feedback O
         <td align="center">✅</td>
         <td>There's no limit in the amount of nested sub-sequences. Just ensure that there are no gaps present.</td>
     </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <ul>
+                    <li>1.1</li>
+                    <li>1.2</li>
+                </ul>
+                <li>2</li>
+                    <ul>
+                        <li>2.1</li>
+                        <li>2.2</li>
+                        <li>1.3</li>
+                        <li>1.4</li>
+                    </ul>
+                <li>3</li>
+                    <ul>
+                        <li>1.5</li>
+                        <li>3.1</li>
+                    </ul>
+            </ul>
+        </td>
+        <td align="center">✅</td>
+        <td>Scores can be mixed with other scores. Just ensure that there are no gaps present.</td>
+    </tr>
+    <tr>
+        <td>
+            <ul>
+                <li>1</li>
+                <li>4</li>
+                <li>2</li>
+                <li>5</li>
+                <li>3</li>
+            </ul>
+        </td>
+        <td align="center">✅</td>
+        <td>Scores are not bound to follow a specific order, those can be defined in any order. Just ensure that there are no gaps present. This also extends to sub-scores.</td>
+    </tr>
 </table>
 
-## <a name="H2ScoringCalc4"> Calculating the Assessment Score </a>
-
-
-
+[Go to the top](#Top)
 
 
 
