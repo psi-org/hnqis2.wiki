@@ -9,10 +9,11 @@
 * [ Scoring in HNQIS 2.0 ](#H2Scoring)
   * [ Calculating a Score Containing Only Questions ](#H2ScoringCalc1) 
   * [ Calculating a Score Containing Multiple Sub-scores ](#H2ScoringCalc2) 
-  * [ Calculating the Assessment Score ](#H2ScoringCalc4)
-  * [ Scoring Limitations ](#H2ScoringCalc3)
-    * [ Combining Scores and Questions ](#H2ScoringCalc3-1)
-    * [ Leaving Gaps in the Feedback Order ](#H2ScoringCalc3-2)
+  * [ Calculating the Assessment Score ](#H2ScoringCalc3)
+    * [ Calculating the Critical and Non-critical Scores ](#H2ScoringCalc3-1)
+  * [ Scoring Limitations ](#H2ScoringCalc4)
+    * [ Combining Scores and Questions ](#H2ScoringCalc4-1)
+    * [ Leaving Gaps in the Feedback Order ](#H2ScoringCalc4-2)
 * [ Competency Classes in HNQIS 2.0 ](#H2Competency) 
 * [ Set Up Button Metadata Generation ](#SetUpBtnMetadataGen)
   * [ Scores Check ](#SetupCheckingScores)
@@ -161,7 +162,7 @@ The PCA includes a Metadata Package with the minimum required Metadata, as well 
 ## <a name="SetUpH2PCA"> Set up HNQIS 2.0 using the Program Config App </a>
 To ensure the integrity of the HNQIS Metadata Package in the DHIS2 server, the PCA includes a Metadata Checker that also allows for quick repairs in case the Metadata is somehow damaged or lost.
 
-This install/repair option basically performs an import with *Replace strategy* of all the metadata described in the previous section. 
+This install/repair option basically performs an import with *Replace strategy* of all the metadata described in the [previous section](#PackageComponents). 
 
 ### <a name="SetupProcess"> Setup Process </a>
 
@@ -217,7 +218,7 @@ Assessment scores in HNQIS are calculated using a weighted arithmetic mean of al
 
 <img style="margin: 1em 0;" src="./media/pca-eq-scoring-base.png">
 
-The formula is applied for every score and its nested subscores. To explain this further let's create the structure of an example HNQIS 2.0 Checklist.
+The formula is applied for every score and its nested sub-scores. To explain this further let's create the structure of an example HNQIS 2.0 Checklist.
 
 <img style="margin-top: 1em; min-width: 100%;" src="./media/pca-hnqis2-technical-scoring-structure.png">
 <p style="margin-bottom: 1em;" align="center"><em>Example HNQIS 2.0 Checklist with multiple nested scores. Q means Question.</em></p>
@@ -226,11 +227,11 @@ In HNQIS 2.0 you're able to nest scores inside other scores and even combine tho
 
 > **Assessment Tree:** Name of the structure of the Assessment, it's called  *Tree* because the branching structure resembles a tree.
 
-This means that, in the given example, the first scores formulas that will be defined are Score 1.1, Score 1.2, Score 2.1, Score 3 and Score 4.1. Also, every score is split in two parts: Numerator and Denominator. This is due to the following reason.
+This means that, in the given example, the first score formulas that will be defined are Score 1.1, Score 1.2, Score 2.1 and Score 3. Also, every score is split in two parts: Numerator and Denominator. This is due to the following reason.
 
 You may think that Score 1 is calculated by performing an average of Sccore 1.1 and Score 1.2, but that's not the case. All of the scores are only defined by the questions contained in each score. So, in this case, the value of Score 1 is determined solely by applying the *Scoring Formula* to questions Q1, Q2, Q3, Q4, Q5, Q6 and Q7; ignoring the independent values of Score 1.1 and Score 1.2.
 
-This is the reason why every subscore is split between Numerator and Denominator, so that those values can be re-used in the Scoring Formulas of the upper scores.
+This is the reason why every score is split between Numerator and Denominator, so that those values can be re-used in the Scoring Formulas of the upper scores.
 
 [Go to the top](#Top)
 
@@ -243,6 +244,16 @@ Let's use the Scoring Formula to define the values of Score 1.1 and Score 1.2, w
 Splitting the main Scoring Formula in the Numerator and Denominator formulas results in the following set of formulas:
 
 <img style="margin: 1em 0;" src="./media/pca-eq-scoring-split.png">
+
+>#### <a name="H2ScoringNumDen"> About the Numerator and Denominator </a>
+>
+>In reality, both the Numerator and Denominator are also split in two parts: Critical and Non-critical. The sum of Critical Numerator and Non-critical Numerator equals the Numerator of the score, the same applies for the Denominator of the score. This separation of Critical and Non-critical is mainly used for the Assessment Score and the Competency Class calculations, every other score uses the combination of Critical and Non-critical questions. 
+>
+><img style="margin: 1em 0;" src="./media/pca-eq-scoring-num-den.png">
+>
+>The use of this distinction will be further explained in the [Calculating the Critical and Non-critical Scores](#H2ScoringCalc3-1) section.
+>
+>**In this example we will assume that every question is Critical**.
 
 Now, the Score 1.1 which contains questions Q1, Q2 and Q3 would have the following set of formulas:
 
@@ -270,9 +281,9 @@ This formula applies even if a sub-score contains more sub-scores, there are no 
 
 [Go to the top](#Top)
 
-## <a name="H2ScoringCalc4"> Calculating the Assessment Score </a>
+## <a name="H2ScoringCalc3"> Calculating the Assessment Score </a>
 
->**IMPORTANT:** The Assessment Score (also referred to as Global Score) is determined by the score of the Critical Questions in the checklist. If a HNQIS 2.0 Checklist doesn't contain Critical Questions, the score will be determined by the Non-critical Questions. In this example we will assume that every question is Critical.
+>**IMPORTANT:** The Assessment Score (also referred to as Global Score) is determined by the score of the Critical Questions in the checklist. If a HNQIS 2.0 Checklist doesn't contain Critical Questions, the score will be determined by the Non-critical Questions.
 
 After all the main scores are defined (Score 1, Score 2 and Score 3 for this example), now is time to define the Assessment Score Formula, which basically is calculated in the same way as a Score containing multiple sub-scores.
 
@@ -301,11 +312,35 @@ You're welcome!
 
 [Go to the top](#Top)
 
-## <a name="H2ScoringCalc3"> Scoring Limitations </a>
+### <a name="H2ScoringCalc3-1"> Calculating the Critical and Non-critical Scores </a>
+
+Previously, a special condition was presented to demonstrate the Assessment Score calculation. This condition was to assume that every question in the assessment was Critical, but in most cases, HNQIS Checklists contain a combination of Critical and Non-critical questions.
+
+The Assessment Score will always be defined by the **Critical Score**, unless there are no Critical Questions in the Assessment. In the case that there are no Critical Questions, the Assesment Score will be defined by the **Non-critical Score**. Even if the Non-critical score is not always needed for the Assessment Score calculation, it's still used for the [Competency Class Calculation](#H2Competency).
+
+Now, to define both formulas, the formula for [Scores with multiple sub-scores](#H2ScoringCalc2) is used as the base:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-section-containing-sections.png">
+
+Then, taking into account that both the Numerator and Denominator can be split into Critical and Non-critical as briefly described [previously](#H2ScoringNumDen), the **Critical Score** and **Non-critical Score** are defined as follows:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-section-crit-noncrit.png">
+
+In the the [Calculating the Assessment Score](#H2ScoringCalc3) section, a new example was proposed were questions Q1, Q2, Q3, Q8 and Q9 were Critical and the others were Non-critical. This would result in the following Critical and Non-critical scores:
+
+<img style="margin: 1em 0;" src="./media/pca-eq-scoring-section-crit-noncrit-example.png">
+
+This surely is confusing, but don't worry, the PCA got you covered! Just keep in mind that all the other scores don't make a distinction between Critical and Non-critical questions, this is only used for the Assessment Score and the Competency Classification.
+
+>**PRO TIP:** The key to understand how these calculations work is to notice that all the formulas are basically the same. If a question is Critical, it'll be grouped with the Critical Numerators and Denominators, and if a question is Non-critical, it'll be grouped with the Non-critical Numerators and Denominators. Everything else is still the same.
+
+[Go to the top](#Top)
+
+## <a name="H2ScoringCalc4"> Scoring Limitations </a>
 
 As powerful as the scoring generation may seem, there are some important limitations to consider.
 
-### <a name="H2ScoringCalc3-1"> Combining Scores and Questions </a>
+### <a name="H2ScoringCalc4-1"> Combining Scores and Questions </a>
 
 Scores and questions cannot be grouped together. This means that if a score contains a sub-score, it cannot contain questions like this:
 
@@ -319,7 +354,7 @@ This cannot be handled by the PCA as of v1.4.0, and will prevent the **Set Up Pr
 
 [Go to the top](#Top)
 
-### <a name="H2ScoringCalc3-2"> Leaving Gaps in the Feedback Order </a>
+### <a name="H2ScoringCalc4-2"> Leaving Gaps in the Feedback Order </a>
 
 Another important limitation is the consistency while using Feedback Orders. Feedback Order gaps are not allowed as those may present issues while using the Feedback Module in the Android App, so the PCA validates the Feedback Order of each question to ensure that those are continuous while also presenting recommended fixes.
 
