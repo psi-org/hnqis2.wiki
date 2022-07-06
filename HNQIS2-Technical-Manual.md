@@ -34,12 +34,12 @@ The Program Config App (PCA) allows for an easy and simple way of managing HNQIS
 # <a name="H2Setup"> HNQIS 2.0 Setup </a>
 
 ## <a name="MetadataReq"> Metadata Requirements </a>
-The HNQIS 2.0 features of the Program Config App are enabled only if the necessary Metadata Packages has been installed in the server. This package is included as part of the source code of the PCA and the app itself includes an *Install* feature that will also be explained.
+HNQIS 2.0 requires varios standardized DHIS2 options, data elements, attributes and other objects so a HNQIS checklist can be run on a given DHIS2 instance. The required metadata is either included on a HNQIS 2 export created on another server, or installed by the PCA (Program Configuration APP) - the dedicated DHIS2 web-app that allow you to configure HNQIS checklist. The Program Config App will enable H2 functionality only if the necessary Metadata required has been installed in the server. The necessary metadata package can installed from the PCA itself - see how to install it here.
 
 >**IMPORTANT:** If one or more components of the minimum required Metadata Package are missing from the server, some HNQIS 2.0 features will be automatically disabled until the files are installed/restored.
 
 ### <a name="PackageComponents"> Package Components </a>
-The PCA includes a Metadata Package with the minimum required Metadata, as well as some other components that are useful while creating HNQIS checklists. Each component of the Metadata Package is detailed below:
+The PCA includes a Metadata Package with the minimum required Metadata, as well as some other components that are required while creating HNQIS checklists. Each component of the Metadata Package is detailed below:
 
 <table style="width: 100%">
     <tr>
