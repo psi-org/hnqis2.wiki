@@ -26,9 +26,9 @@
 
 # <a name="About"> About </a>
 
-The Program Config App (PCA) allows for an easy and simple way of managing HNQIS Checklist. Currently the PCA is able to install the Metadata required in the DHIS2 server instance, as well as validate and generate HNQIS 2.0 specific metadata.
+This manual details the way that DHIS2 tracker features are used to implement the various concepts in HNQIS. It covers the standardized metadata (Options sets, Data ELements, Tracker Attribute and System Attributes) that the data models uses, as well as how scores and other classifications are calculated. This documentation is directed to administrators that provide support or participate in the checklists configuration process, and are looking to understand the background processes that make HNQIS 2.0 work.
 
-This manual details the technical aspects of the HNQIS 2.0 features of the PCA, as well as some background processes that allow the generation of metadata based on the users configurations. This documentation is directed to those users that provide support or participate in the checklists configurations and are looking to understand the background processes that make HNQIS 2.0 a reality.
+The Program Config App (PCA) allows for an easy and simple way of managing HNQIS Checklist. Currently the PCA is able to install the Metadata required in the DHIS2 server instance, as well as validate and generate HNQIS 2.0 specific metadata.
 
 [Go to the top](#Top)
 # <a name="H2Setup"> HNQIS 2.0 Setup </a>
