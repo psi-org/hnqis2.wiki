@@ -301,14 +301,13 @@ The formula for the Assessment Score in this example ended up including all the 
 
 <img style="margin: 1em 0;" src="./media/pca-eq-scoring-assessment-variation.png">
 
-The PCA will automatically manage all the Critical and Non-critical Questions, so you don't have to worry about dealing with those tedious calculations. By the way, this is how the last equation looks like for DHIS2:
+The PCA will automatically manage all the Critical and Non-critical Questions, so you don't have to worry about dealing with those tedious calculations. This is how the last equation looks like for DHIS2:
 
 ```
 ((((#{_S1Q1}*2+#{_S1Q2}*2+#{_S1Q3}*2)+(#{_S3Q1}*2+#{_S3Q2}*2)))) / 
 (((d2:countIfZeroPos('_S1Q1')*2+d2:countIfZeroPos('_S1Q2')*2+d2:countIfZeroPos('_S1Q3')*2)+(d2:countIfZeroPos('_S3Q1')*2+d2:countIfZeroPos('_S3Q2')*2)))
 ```
 
-You're welcome!
 
 [Go to the top](#Top)
 
