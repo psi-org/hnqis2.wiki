@@ -229,7 +229,7 @@ In HNQIS 2.0 you're able to nest scores inside other scores and even combine tho
 
 This means that, in the given example, the first score formulas that will be defined are Score 1.1, Score 1.2, Score 2.1 and Score 3. Also, every score is split in two parts: Numerator and Denominator. This is due to the following reason.
 
-You may think that Score 1 is calculated by performing an average of Sccore 1.1 and Score 1.2, but that's not the case. All of the scores are only defined by the questions contained in each score. So, in this case, the value of Score 1 is determined solely by applying the *Scoring Formula* to questions Q1, Q2, Q3, Q4, Q5, Q6 and Q7; ignoring the independent values of Score 1.1 and Score 1.2.
+You may think that Score 1 is calculated by performing an average of Score 1.1 and Score 1.2, but that's not the case. All of the scores are only defined by the questions contained in each score. So, in this case, the value of Score 1 is determined solely by applying the *Scoring Formula* to questions Q1, Q2, Q3, Q4, Q5, Q6 and Q7; ignoring the independent values of Score 1.1 and Score 1.2.
 
 This is the reason why every score is split between Numerator and Denominator, so that those values can be re-used in the Scoring Formulas of the upper scores.
 
